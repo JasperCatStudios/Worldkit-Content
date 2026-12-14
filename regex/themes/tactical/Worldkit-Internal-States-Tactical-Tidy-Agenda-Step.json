@@ -1,0 +1,17 @@
+{
+  "id": "bbf22ac4-71f9-4403-a07b-0b74499d2e37",
+  "scriptName": "Worldkit - Internal States Tactical Tidy Agenda Step",
+  "findRegex": "/[ \\t]*\\|[ \\t]*(\\(\\s*Step\\b[^)]*\\))/gi",
+  "replaceString": " $1",
+  "trimStrings": [],
+  "placement": [
+    2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+}

@@ -70,14 +70,14 @@
       "name": "Activity sounds",
       "file": "sounds/activities/map.json",
       "description": "88 sounds (8 loops), with a map for the Sound module. Optional.",
-      "size": 1877136
+      "size": 1877131
     },
     {
       "type": "sounds",
       "name": "Common sounds",
       "file": "sounds/common/map.json",
       "description": "99 sounds (20 loops), with a map for the Sound module. Optional.",
-      "size": 10068687
+      "size": 10067731
     },
     {
       "type": "regex",
@@ -233,6 +233,54 @@
     },
     {
       "type": "regex",
+      "name": "Worldkit - Internal States Tidy Agenda Fields",
+      "file": "regex/internal-states/Worldkit-Internal-States-Tidy-Agenda-Fields.json",
+      "group": "Internal States (default look)",
+      "description": "",
+      "size": 448
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Internal States Tidy Agenda Step",
+      "file": "regex/internal-states/Worldkit-Internal-States-Tidy-Agenda-Step.json",
+      "group": "Internal States (default look)",
+      "description": "",
+      "size": 406
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Internal States Tidy Chekhov Bullets",
+      "file": "regex/internal-states/Worldkit-Internal-States-Tidy-Chekhov-Bullets.json",
+      "group": "Internal States (default look)",
+      "description": "",
+      "size": 578
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Internal States Tidy Entry Lines",
+      "file": "regex/internal-states/Worldkit-Internal-States-Tidy-Entry-Lines.json",
+      "group": "Internal States (default look)",
+      "description": "",
+      "size": 527
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Internal States Tidy Sub Lines",
+      "file": "regex/internal-states/Worldkit-Internal-States-Tidy-Sub-Lines.json",
+      "group": "Internal States (default look)",
+      "description": "",
+      "size": 515
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Internal States Tidy Thoughts",
+      "file": "regex/internal-states/Worldkit-Internal-States-Tidy-Thoughts.json",
+      "group": "Internal States (default look)",
+      "description": "",
+      "size": 621
+    },
+    {
+      "type": "regex",
       "name": "Worldkit - Bonds Parchment (Negative)",
       "file": "regex/themes/parchment/Worldkit-Bonds-Parchment-(Negative).json",
       "group": "Cozy Parchment look",
@@ -278,6 +326,54 @@
       "group": "Cozy Parchment look",
       "description": "",
       "size": 1061
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Internal States Parchment Tidy Agenda Fields",
+      "file": "regex/themes/parchment/Worldkit-Internal-States-Parchment-Tidy-Agenda-Fields.json",
+      "group": "Cozy Parchment look",
+      "description": "",
+      "size": 458
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Internal States Parchment Tidy Agenda Step",
+      "file": "regex/themes/parchment/Worldkit-Internal-States-Parchment-Tidy-Agenda-Step.json",
+      "group": "Cozy Parchment look",
+      "description": "",
+      "size": 416
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Internal States Parchment Tidy Chekhov Bullets",
+      "file": "regex/themes/parchment/Worldkit-Internal-States-Parchment-Tidy-Chekhov-Bullets.json",
+      "group": "Cozy Parchment look",
+      "description": "",
+      "size": 588
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Internal States Parchment Tidy Entry Lines",
+      "file": "regex/themes/parchment/Worldkit-Internal-States-Parchment-Tidy-Entry-Lines.json",
+      "group": "Cozy Parchment look",
+      "description": "",
+      "size": 537
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Internal States Parchment Tidy Sub Lines",
+      "file": "regex/themes/parchment/Worldkit-Internal-States-Parchment-Tidy-Sub-Lines.json",
+      "group": "Cozy Parchment look",
+      "description": "",
+      "size": 525
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Internal States Parchment Tidy Thoughts",
+      "file": "regex/themes/parchment/Worldkit-Internal-States-Parchment-Tidy-Thoughts.json",
+      "group": "Cozy Parchment look",
+      "description": "",
+      "size": 631
     },
     {
       "type": "regex",
@@ -393,6 +489,54 @@
     },
     {
       "type": "regex",
+      "name": "Worldkit - Internal States Persona Tidy Agenda Fields",
+      "file": "regex/themes/persona/Worldkit-Internal-States-Persona-Tidy-Agenda-Fields.json",
+      "group": "Persona HUD look",
+      "description": "",
+      "size": 456
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Internal States Persona Tidy Agenda Step",
+      "file": "regex/themes/persona/Worldkit-Internal-States-Persona-Tidy-Agenda-Step.json",
+      "group": "Persona HUD look",
+      "description": "",
+      "size": 414
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Internal States Persona Tidy Chekhov Bullets",
+      "file": "regex/themes/persona/Worldkit-Internal-States-Persona-Tidy-Chekhov-Bullets.json",
+      "group": "Persona HUD look",
+      "description": "",
+      "size": 586
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Internal States Persona Tidy Entry Lines",
+      "file": "regex/themes/persona/Worldkit-Internal-States-Persona-Tidy-Entry-Lines.json",
+      "group": "Persona HUD look",
+      "description": "",
+      "size": 535
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Internal States Persona Tidy Sub Lines",
+      "file": "regex/themes/persona/Worldkit-Internal-States-Persona-Tidy-Sub-Lines.json",
+      "group": "Persona HUD look",
+      "description": "",
+      "size": 523
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Internal States Persona Tidy Thoughts",
+      "file": "regex/themes/persona/Worldkit-Internal-States-Persona-Tidy-Thoughts.json",
+      "group": "Persona HUD look",
+      "description": "",
+      "size": 629
+    },
+    {
+      "type": "regex",
       "name": "Worldkit - Inventory Persona Frame",
       "file": "regex/themes/persona/Worldkit-Inventory-Persona-Frame.json",
       "group": "Persona HUD look",
@@ -505,6 +649,54 @@
     },
     {
       "type": "regex",
+      "name": "Worldkit - Internal States Tactical Tidy Agenda Fields",
+      "file": "regex/themes/tactical/Worldkit-Internal-States-Tactical-Tidy-Agenda-Fields.json",
+      "group": "Tactical Glass Telemetry look",
+      "description": "",
+      "size": 457
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Internal States Tactical Tidy Agenda Step",
+      "file": "regex/themes/tactical/Worldkit-Internal-States-Tactical-Tidy-Agenda-Step.json",
+      "group": "Tactical Glass Telemetry look",
+      "description": "",
+      "size": 415
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Internal States Tactical Tidy Chekhov Bullets",
+      "file": "regex/themes/tactical/Worldkit-Internal-States-Tactical-Tidy-Chekhov-Bullets.json",
+      "group": "Tactical Glass Telemetry look",
+      "description": "",
+      "size": 587
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Internal States Tactical Tidy Entry Lines",
+      "file": "regex/themes/tactical/Worldkit-Internal-States-Tactical-Tidy-Entry-Lines.json",
+      "group": "Tactical Glass Telemetry look",
+      "description": "",
+      "size": 536
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Internal States Tactical Tidy Sub Lines",
+      "file": "regex/themes/tactical/Worldkit-Internal-States-Tactical-Tidy-Sub-Lines.json",
+      "group": "Tactical Glass Telemetry look",
+      "description": "",
+      "size": 524
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Internal States Tactical Tidy Thoughts",
+      "file": "regex/themes/tactical/Worldkit-Internal-States-Tactical-Tidy-Thoughts.json",
+      "group": "Tactical Glass Telemetry look",
+      "description": "",
+      "size": 630
+    },
+    {
+      "type": "regex",
       "name": "Worldkit - Inventory Tactical Frame",
       "file": "regex/themes/tactical/Worldkit-Inventory-Tactical-Frame.json",
       "group": "Tactical Glass Telemetry look",
@@ -562,7 +754,7 @@
       "name": "Selfie Character Sheet Qwen21 Fast",
       "file": "workflows/selfie-character-sheet-qwen21-fast.workflow.json",
       "description": "A ComfyUI workflow for the Phone. Copy it, then paste it into the Phone's ComfyUI workflow box.",
-      "size": 28923
+      "size": 28500
     },
     {
       "type": "workflow",

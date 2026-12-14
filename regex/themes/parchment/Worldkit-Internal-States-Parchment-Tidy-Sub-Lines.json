@@ -1,0 +1,17 @@
+{
+  "id": "c4da4913-b34f-4b21-a2ee-ed9a4d63e921",
+  "scriptName": "Worldkit - Internal States Parchment Tidy Sub Lines",
+  "findRegex": "/(?<=\\S)(?<!<br\\s*\\/?>|<\\/summary>|<details\\b[^>]*>|<div\\b[^>]*>|<\\/div>|<\\/?p>|<\\/?li>|<ul>|<\\/ul>|&nbsp;)[ \\t]*\\n[ \\t]*(?=•)/g",
+  "replaceString": "<br>&nbsp;&nbsp;",
+  "trimStrings": [],
+  "placement": [
+    2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+}

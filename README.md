@@ -56,7 +56,7 @@ Things to know:
 
 ## 3. Regex scripts
 
-`regex/` holds every regex the extension uses to dress its blocks under a reply: the Bond Tracker's bars (positive and negative affection), the bond context saver, the Vitals bars (health, hunger and mood), the Inventory rows, and `themes/` with three full looks (Cozy Parchment, Persona HUD, Tactical Glass Telemetry) for Bonds, Vitals, Inventory and Internal States. In SillyTavern open Extensions, Regex, press the import arrow and pick the files. `regex/README.md` says what each one matches.
+`regex/` holds every regex the extension uses to dress its blocks under a reply: the Bond Tracker's bars (positive and negative affection), the bond context saver, the Vitals bars (health, hunger and mood), the Inventory rows, the Internal States menus and Tidy scripts (each agenda field, Chekhov bullet and thought field on its own line), and `themes/` with three full looks (Cozy Parchment, Persona HUD, Tactical Glass Telemetry) for Bonds, Vitals, Inventory and Internal States. In SillyTavern open Extensions, Regex, press the import arrow and pick the files. `regex/README.md` says what each one matches.
 
 ## 4. Artwork (optional)
 

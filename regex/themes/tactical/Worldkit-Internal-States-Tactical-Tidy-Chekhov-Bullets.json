@@ -1,0 +1,17 @@
+{
+  "id": "a3e0a7f4-7cbe-4139-a20f-52424348a709",
+  "scriptName": "Worldkit - Internal States Tactical Tidy Chekhov Bullets",
+  "findRegex": "/(?<!•\\s*|<br\\s*\\/?>|<\\/summary>|<details\\b[^>]*>|<div\\b[^>]*>|<\\/div>|<\\/?p>|<\\/?li>|<ul>|<\\/ul>)(?<=\\S)[ \\t]*(?:[,;]|-(?=[ \\t]*\\[))?[ \\t]*\\n?[ \\t]*(?=\\[(?:BULLET|SEED)\\b)/gi",
+  "replaceString": "<br>&nbsp;&nbsp;• ",
+  "trimStrings": [],
+  "placement": [
+    2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+}
