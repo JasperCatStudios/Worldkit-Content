@@ -1,0 +1,17 @@
+{
+  "id": "bb414a5f-a75c-4a6a-a66d-f5a627a7c174",
+  "scriptName": "Worldkit - Internal States Tactical Tidy Sub Lines",
+  "findRegex": "/(?<=\\S)(?<!<br\\s*\\/?>|<\\/summary>|<details\\b[^>]*>|<div\\b[^>]*>|<\\/div>|<\\/?p>|<\\/?li>|<ul>|<\\/ul>|&nbsp;)[ \\t]*\\n[ \\t]*(?=•)/g",
+  "replaceString": "<br>&nbsp;&nbsp;",
+  "trimStrings": [],
+  "placement": [
+    2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+}

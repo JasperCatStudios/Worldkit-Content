@@ -1,0 +1,17 @@
+{
+  "id": "58f4186b-b5fa-421c-a36b-ded7b9529ecf",
+  "scriptName": "Worldkit - Internal States Persona Tidy Sub Lines",
+  "findRegex": "/(?<=\\S)(?<!<br\\s*\\/?>|<\\/summary>|<details\\b[^>]*>|<div\\b[^>]*>|<\\/div>|<\\/?p>|<\\/?li>|<ul>|<\\/ul>|&nbsp;)[ \\t]*\\n[ \\t]*(?=•)/g",
+  "replaceString": "<br>&nbsp;&nbsp;",
+  "trimStrings": [],
+  "placement": [
+    2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c372e189-74be-49bb-a57e-17869b03db0a",
+  "scriptName": "Worldkit - Internal States Parchment Tidy Entry Lines",
+  "findRegex": "/(?<=\\S)(?<!<br\\s*\\/?>|<\\/summary>|<details\\b[^>]*>|<div\\b[^>]*>|<\\/div>|<\\/?p>|<\\/?li>|<ul>|<\\/ul>)([ \\t]*\\n?[ \\t]*)(?=-[ \\t]*(?:<b>|\\[[RTD]\\]))/g",
+  "replaceString": "<br>$1",
+  "trimStrings": [],
+  "placement": [
+    2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+}

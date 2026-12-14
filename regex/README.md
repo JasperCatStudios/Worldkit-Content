@@ -13,7 +13,7 @@ This is the look chosen by **Default - Freaky Frankenstein** in a tracker's Look
 | `bonds/` | Bonds Frame, Bond Bars (Positive), Bond Bars (Negative), Bond Tracker Context Saver | The menu row, then bars for Affection, Trust, Respect and the optional Desire, red when affection is negative |
 | `vitals/` | Vitals Frame, Vitals Bars, Vitals Context Saver | The menu row, then health, hunger, energy and mood bars |
 | `inventory/` | Inventory Frame (Menu Gold), Inventory Person, Inventory Item, Inventory Context Saver | The panel, a header with money and item count per person, and a row per item |
-| `internal-states/` | Frame, four section menus, Collapse Spacing, Context Saver | The navy header, the collapsed menu rows (teal agendas, locations, factions and bonds; purple quests, Chekhov, thoughts and the GM notebook; orange world sim and physics; pink body scale), and a tidy-up of the gaps between rows |
+| `internal-states/` | Frame, four section menus, Collapse Spacing, six Tidy scripts, Context Saver | The navy header, the collapsed menu rows (teal agendas, locations, factions and bonds; purple quests, Chekhov, thoughts and the GM notebook; orange world sim and physics; pink body scale), a tidy-up of the gaps between rows, and the Tidy scripts that put each line in its own row (see below) |
 
 The lines they match, for reference:
 
@@ -25,6 +25,12 @@ The lines they match, for reference:
 `DESIRE` is optional and its bar hides when it is missing. `MONEY` is `--` when money tracking is off. A vital that is switched off shows `--` and an empty bar.
 
 The `Worldkit - Menu Gold (Inventory)` frame is the owner's own script. The older `Worldkit - Inventory Owner` script (a `CARRY` and `GOLD` header) no longer matches the Inventory block; `Inventory Person` replaces it, so delete the old one.
+
+## Tidy lines (Internal States)
+
+The six `Worldkit - Internal States Tidy ...` scripts put every NPC agenda field (Agenda, Aware, Fibs, Circle, Goal, Plan) on its own line with the step count kept beside its agenda, every Chekhov bullet on its own line, every Body/Mood, Thought and Stance Lock field on its own line, and split entries a model ran together. They are the same rules as the **Tidy Lines** switch in Trackers, Internal States (`src/internal-states-format.js` in the extension), so the two cannot drift apart.
+
+You only need them when Internal States writes its block **inside the reply** (In The Reply mode), because SillyTavern's regexes draw that block. When it writes after the reply, Worldkit tidies the block itself with Tidy Lines and nothing has to be imported. Each rule leaves an already tidy block unchanged, so running the scripts and Tidy Lines together does no harm. They only change what is shown; the message text is left as written. Each look in `themes/` has its own copy (for example `Worldkit - Internal States Persona Tidy Thoughts`), so import the set that matches the look you use.
 
 ## Context savers
 
@@ -42,7 +48,7 @@ The Look menu has **Custom (my own regexes)** for people who write their own. It
 
 Three complete looks for the Bond, Vitals and Inventory blocks, and for Internal States: **Cozy Parchment**, **Persona HUD** and **Tactical Glass Telemetry**. Each has its own folder:
 
-- `themes/<look>/Worldkit-<Tracker>-<Look>-*.json` regex scripts. Import every file in the look's folder and keep them enabled. Each tracker has a *Frame* script that turns the block's `<details>` into the card, and line scripts that turn each line into a row (Bonds has a Positive and a Negative one; Inventory has Person and Item). Use one look at a time, and do not run it together with the default scripts above.
+- `themes/<look>/Worldkit-<Tracker>-<Look>-*.json` regex scripts. Import every file in the look's folder and keep them enabled. Each tracker has a *Frame* script that turns the block's `<details>` into the card, and line scripts that turn each line into a row (Bonds has a Positive and a Negative one; Inventory has Person and Item; Internal States has the six Tidy scripts described above). Use one look at a time, and do not run it together with the default scripts above.
 - `themes/<look>/Worldkit-Internal-States-<look>-template.html` the Internal States template for that look. It is inline-styled HTML, so it needs no regex: paste it over the template part of the Internal States instructions (Prompts, Tracker prompts). Every entry (each NPC under Agendas, Locations and Internal Thoughts, each character under Body Scale) is its own line ending in `<br>`, repeating the example line once per entry.
 
 You do not have to import anything to use these: in the extension, the **Look** choice at the top of the Internal States, Bonds, Vitals and Inventory menus applies the same looks itself, and picking one picks it for all four so they match. The files are for people who prefer regexes, or use the blocks outside the extension. They are generated from the extension's own definitions (`tools/export-theme-regexes.mjs` in the extension), so the two cannot drift apart.
