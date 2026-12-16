@@ -81,38 +81,6 @@
     },
     {
       "type": "regex",
-      "name": "Worldkit - Bond Bars (Negative)",
-      "file": "regex/bonds/Worldkit-Bond-Bars-Negative.json",
-      "group": "Bonds (default look)",
-      "description": "",
-      "size": 3570
-    },
-    {
-      "type": "regex",
-      "name": "Worldkit - Bond Bars (Positive)",
-      "file": "regex/bonds/Worldkit-Bond-Bars-Positive.json",
-      "group": "Bonds (default look)",
-      "description": "",
-      "size": 3573
-    },
-    {
-      "type": "regex",
-      "name": "Worldkit - Bond Tracker Context Saver",
-      "file": "regex/bonds/Worldkit-Bond-Context-Saver.json",
-      "group": "Bonds (default look)",
-      "description": "",
-      "size": 508
-    },
-    {
-      "type": "regex",
-      "name": "Worldkit - Bonds Frame",
-      "file": "regex/bonds/Worldkit-Bonds-Frame.json",
-      "group": "Bonds (default look)",
-      "description": "",
-      "size": 947
-    },
-    {
-      "type": "regex",
       "name": "Worldkit - Vitals Bars",
       "file": "regex/vitals/Worldkit-Vitals-Bars.json",
       "group": "Vitals (default look)",
@@ -281,30 +249,6 @@
     },
     {
       "type": "regex",
-      "name": "Worldkit - Bonds Parchment (Negative)",
-      "file": "regex/themes/parchment/Worldkit-Bonds-Parchment-(Negative).json",
-      "group": "Cozy Parchment look",
-      "description": "",
-      "size": 3151
-    },
-    {
-      "type": "regex",
-      "name": "Worldkit - Bonds Parchment (Positive)",
-      "file": "regex/themes/parchment/Worldkit-Bonds-Parchment-(Positive).json",
-      "group": "Cozy Parchment look",
-      "description": "",
-      "size": 3154
-    },
-    {
-      "type": "regex",
-      "name": "Worldkit - Bonds Parchment Frame",
-      "file": "regex/themes/parchment/Worldkit-Bonds-Parchment-Frame.json",
-      "group": "Cozy Parchment look",
-      "description": "",
-      "size": 846
-    },
-    {
-      "type": "regex",
       "name": "Worldkit - Internal States Parchment Entry Breaks",
       "file": "regex/themes/parchment/Worldkit-Internal-States-Parchment-Entry-Breaks.json",
       "group": "Cozy Parchment look",
@@ -414,30 +358,6 @@
       "group": "Cozy Parchment look",
       "description": "",
       "size": 3057
-    },
-    {
-      "type": "regex",
-      "name": "Worldkit - Bonds Persona (Negative)",
-      "file": "regex/themes/persona/Worldkit-Bonds-Persona-(Negative).json",
-      "group": "Persona HUD look",
-      "description": "",
-      "size": 3141
-    },
-    {
-      "type": "regex",
-      "name": "Worldkit - Bonds Persona (Positive)",
-      "file": "regex/themes/persona/Worldkit-Bonds-Persona-(Positive).json",
-      "group": "Persona HUD look",
-      "description": "",
-      "size": 3144
-    },
-    {
-      "type": "regex",
-      "name": "Worldkit - Bonds Persona Frame",
-      "file": "regex/themes/persona/Worldkit-Bonds-Persona-Frame.json",
-      "group": "Persona HUD look",
-      "description": "",
-      "size": 923
     },
     {
       "type": "regex",
@@ -574,30 +494,6 @@
       "group": "Persona HUD look",
       "description": "",
       "size": 3191
-    },
-    {
-      "type": "regex",
-      "name": "Worldkit - Bonds Tactical (Negative)",
-      "file": "regex/themes/tactical/Worldkit-Bonds-Tactical-(Negative).json",
-      "group": "Tactical Glass Telemetry look",
-      "description": "",
-      "size": 3167
-    },
-    {
-      "type": "regex",
-      "name": "Worldkit - Bonds Tactical (Positive)",
-      "file": "regex/themes/tactical/Worldkit-Bonds-Tactical-(Positive).json",
-      "group": "Tactical Glass Telemetry look",
-      "description": "",
-      "size": 3170
-    },
-    {
-      "type": "regex",
-      "name": "Worldkit - Bonds Tactical Frame",
-      "file": "regex/themes/tactical/Worldkit-Bonds-Tactical-Frame.json",
-      "group": "Tactical Glass Telemetry look",
-      "description": "",
-      "size": 859
     },
     {
       "type": "regex",

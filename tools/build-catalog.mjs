@@ -95,7 +95,7 @@ const regexItem = (rel, group) => {
     });
 };
 // the default look: one folder per tracker, one file per script
-const TRACKERS = { bonds: 'Bonds', vitals: 'Vitals', inventory: 'Inventory', 'internal-states': 'Internal States' };
+const TRACKERS = { vitals: 'Vitals', inventory: 'Inventory', 'internal-states': 'Internal States' };
 for (const [dir, label] of Object.entries(TRACKERS)) {
     for (const f of list(`regex/${dir}`, n => n.endsWith('.json'))) regexItem(`regex/${dir}/${f}`, `${label} (default look)`);
 }

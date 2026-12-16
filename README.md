@@ -14,7 +14,7 @@ Worldkit-Content/
   lorebooks/     a SillyTavern lorebook for the sample world
   characters/    character packs, each with combat sheets filled in
   items/         item databases for the Inventory tab (items and presets); import from the Content Kit under Item databases
-  regex/         SillyTavern regex scripts that dress the bond, vitals and inventory blocks under replies, plus three looks (parchment, persona, tactical)
+  regex/         SillyTavern regex scripts that dress the vitals, inventory and internal states blocks under replies, plus three looks (parchment, persona, tactical)
   art/           optional Fire Emblem artwork: house banners, weapon icons and crest icons
   narrator-cards/ an example narrator card (one card that voices a whole cast) with original names; import it in SillyTavern like any character card
   presets/       SillyTavern Chat Completion presets (a simple "Assistant" preset for use with the modules); import it from the Content Kit under Presets
@@ -56,7 +56,7 @@ Things to know:
 
 ## 3. Regex scripts
 
-`regex/` holds every regex the extension uses to dress its blocks under a reply: the Bond Tracker's bars (positive and negative affection), the bond context saver, the Vitals bars (health, hunger and mood), the Inventory rows, the Internal States menus and Tidy scripts (each agenda field, Chekhov bullet and thought field on its own line), and `themes/` with three full looks (Cozy Parchment, Persona HUD, Tactical Glass Telemetry) for Bonds, Vitals, Inventory and Internal States. In SillyTavern open Extensions, Regex, press the import arrow and pick the files. `regex/README.md` says what each one matches.
+`regex/` holds every regex the extension uses to dress its blocks under a reply: the Vitals bars (health, hunger and mood), the Inventory rows, the Internal States menus and Tidy scripts (each agenda field, Chekhov bullet and thought field on its own line), and `themes/` with three full looks (Cozy Parchment, Persona HUD, Tactical Glass Telemetry) for Vitals, Inventory and Internal States. In SillyTavern open Extensions, Regex, press the import arrow and pick the files. `regex/README.md` says what each one matches.
 
 ## 4. Artwork (optional)
 
