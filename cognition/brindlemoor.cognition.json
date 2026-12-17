@@ -824,7 +824,7 @@
       "holder": "c_wren",
       "event_id": "ev_levee",
       "title": "The night the levee broke",
-      "type": "moment",
+      "type": "loss",
       "summary": "Wren Halloway pulled neighbours off the rooftops while Silas Marrow tried to save his cargo first.",
       "narrative": "Wren Halloway remembers the cold most, and Silas Marrow's hand on the crates instead of on the rope. Wren Halloway shouted at Silas Marrow to leave the cargo, and Silas Marrow did, too late for the Fenwick family.",
       "importance": 95,
@@ -865,7 +865,7 @@
       "holder": "c_wren",
       "event_id": "",
       "title": "Leaving Silas",
-      "type": "moment",
+      "type": "conflict",
       "summary": "Wren Halloway left Silas Marrow a week after the flood and gave back the wedding ring.",
       "narrative": "",
       "importance": 80,
@@ -929,7 +929,7 @@
       "holder": "c_wren",
       "event_id": "ev_arrival",
       "title": "A stranger on the last ferry",
-      "type": "moment",
+      "type": "experience",
       "summary": "Wren Halloway ferried the newcomer across on the last crossing before the flood and noticed the newcomer held the rail without being told twice.",
       "narrative": "",
       "importance": 45,
@@ -966,7 +966,7 @@
       "holder": "c_aldous",
       "event_id": "ev_affair",
       "title": "Marta",
-      "type": "moment",
+      "type": "revelation",
       "summary": "Aldous Halloway remembers the spring with Marta Vey and the day Marta Vey told Aldous Halloway the child was his.",
       "narrative": "",
       "importance": 100,
@@ -1000,7 +1000,7 @@
       "holder": "c_aldous",
       "event_id": "ev_eleanor",
       "title": "Eleanor's last winter",
-      "type": "moment",
+      "type": "loss",
       "summary": "Aldous Halloway could not cure Eleanor Halloway's fen fever with every remedy in the Hall.",
       "narrative": "",
       "importance": 90,
@@ -1071,7 +1071,7 @@
       "holder": "c_tamsin",
       "event_id": "ev_crates",
       "title": "The last two runs",
-      "type": "moment",
+      "type": "goal",
       "summary": "Tamsin Vey hid the crates for Silas Marrow and learned only two more runs are owed.",
       "narrative": "",
       "importance": 75,
@@ -1110,7 +1110,7 @@
       "holder": "c_tamsin",
       "event_id": "",
       "title": "The grey streak",
-      "type": "moment",
+      "type": "revelation",
       "summary": "Tamsin Vey noticed Wren Halloway has the same grey streak, and so does every Halloway in the old portraits.",
       "narrative": "",
       "importance": 70,
@@ -1144,7 +1144,7 @@
       "holder": "c_corin",
       "event_id": "ev_levee",
       "title": "Holding the bridge",
-      "type": "moment",
+      "type": "achievement",
       "summary": "Corin Ashdown held the stilt-bridge until it fell, and was made captain for it.",
       "narrative": "",
       "importance": 85,
@@ -1177,7 +1177,7 @@
       "holder": "c_corin",
       "event_id": "ev_crates",
       "title": "A lantern by the cellars",
-      "type": "moment",
+      "type": "experience",
       "summary": "Corin Ashdown saw a lantern moving near the eel market cellars after curfew and lost it in the fog.",
       "narrative": "",
       "importance": 60,
@@ -1209,7 +1209,7 @@
       "holder": "c_corin",
       "event_id": "ev_manifest",
       "title": "Six missing crates",
-      "type": "moment",
+      "type": "revelation",
       "summary": "Corin Ashdown found six crates on the ferry manifest that never reached the market, and knew Silas Marrow had lied.",
       "narrative": "",
       "importance": 70,
@@ -1242,7 +1242,7 @@
       "holder": "c_silas",
       "event_id": "ev_levee",
       "title": "What the flood cost",
-      "type": "moment",
+      "type": "loss",
       "summary": "Silas Marrow lost the cargo, the ferry and Wren Halloway in one night.",
       "narrative": "",
       "importance": 90,
@@ -1276,7 +1276,7 @@
       "holder": "c_silas",
       "event_id": "ev_lie",
       "title": "Barrels, Captain",
-      "type": "moment",
+      "type": "belief",
       "summary": "Silas Marrow lied to Corin Ashdown about the crates and thought Corin Ashdown believed it.",
       "narrative": "",
       "importance": 50,
@@ -1303,6 +1303,109 @@
       "date": "",
       "pinned": false,
       "story_order": 200,
+      "source": {
+        "type": "hand"
+      },
+      "created_at": 1797465600000,
+      "updated_at": 1797465600000
+    },
+    {
+      "id": "mem_wren_count",
+      "holder": "c_wren",
+      "event_id": "",
+      "title": "Counting twice",
+      "type": "routine",
+      "summary": "Wren Halloway counts every passenger twice before casting off, every crossing, since the flood.",
+      "narrative": "",
+      "importance": 40,
+      "emotional_intensity": 30,
+      "emotions": [
+        "resolve"
+      ],
+      "triggers": [
+        "count",
+        "passengers",
+        "cast off"
+      ],
+      "quotes": [],
+      "covers": [],
+      "impact": "Wren Halloway will not leave the landing until the count is right twice.",
+      "span": null,
+      "place": "",
+      "date": "",
+      "pinned": false,
+      "story_order": 55,
+      "source": {
+        "type": "hand"
+      },
+      "created_at": 1797465600000,
+      "updated_at": 1797465600000
+    },
+    {
+      "id": "mem_corin_wren",
+      "holder": "c_corin",
+      "event_id": "",
+      "title": "The ring on the ferry rail",
+      "type": "bond",
+      "summary": "Corin Ashdown asked Wren Halloway to marry on the ferry, and Wren Halloway said yes before Corin Ashdown finished asking.",
+      "narrative": "",
+      "importance": 55,
+      "emotional_intensity": 30,
+      "emotions": [
+        "love",
+        "joy"
+      ],
+      "triggers": [
+        "wedding",
+        "ring",
+        "proposal"
+      ],
+      "quotes": [
+        {
+          "speaker": "Wren Halloway",
+          "text": "Yes. Now hold the rail."
+        }
+      ],
+      "covers": [],
+      "impact": "Corin Ashdown trusts Wren Halloway with anything except the Watch's secrets.",
+      "span": null,
+      "place": "",
+      "date": "",
+      "pinned": false,
+      "story_order": 40,
+      "source": {
+        "type": "hand"
+      },
+      "created_at": 1797465600000,
+      "updated_at": 1797465600000
+    },
+    {
+      "id": "mem_tamsin_found",
+      "holder": "c_tamsin",
+      "event_id": "ev_crates",
+      "title": "If Corin finds out",
+      "type": "fear",
+      "summary": "Tamsin Vey is afraid that Corin Ashdown will trace the crates to Tamsin Vey and that Wren Halloway will never speak to Tamsin Vey again.",
+      "narrative": "",
+      "importance": 50,
+      "emotional_intensity": 30,
+      "emotions": [
+        "fear",
+        "shame"
+      ],
+      "triggers": [
+        "crates",
+        "watch",
+        "caught"
+      ],
+      "quotes": [],
+      "covers": [],
+      "impact": "Tamsin Vey avoids the Fen Watch house and changes the subject when crates come up.",
+      "span": null,
+      "place": "",
+      "date": "",
+      "pinned": false,
+      "story_order": 110,
       "source": {
         "type": "hand"
       },
@@ -1931,5 +2034,184 @@
       "updated_at": 1797465600000
     }
   ],
-  "lastDate": "The 4th of Thaw-month"
+  "lastDate": "The 4th of Thaw-month",
+  "loops": [
+    {
+      "id": "lp_debt",
+      "kind": "debt",
+      "text": "Tamsin Vey owes Silas Marrow two more night runs to clear Marta Vey's debt.",
+      "quote": "Two more runs and Marta's debt is paid.",
+      "owes": "c_tamsin",
+      "to": "c_silas",
+      "aware": [
+        "c_silas",
+        "c_tamsin"
+      ],
+      "everyone": false,
+      "about": "",
+      "due": "",
+      "status": "open",
+      "why": "",
+      "pinned": true,
+      "touched": 115,
+      "closed_order": 0,
+      "story_order": 115,
+      "source": {
+        "type": "hand"
+      },
+      "created_at": 1797465600000,
+      "updated_at": 1797465600000
+    },
+    {
+      "id": "lp_threat",
+      "kind": "threat",
+      "text": "Silas Marrow warned Tamsin Vey that the debt goes to the Reed Knives if Tamsin Vey talks to the Watch.",
+      "quote": "Say a word to the Watch and I sell the debt to the Knives.",
+      "owes": "c_silas",
+      "to": "c_tamsin",
+      "aware": [
+        "c_silas",
+        "c_tamsin"
+      ],
+      "everyone": false,
+      "about": "",
+      "due": "",
+      "status": "open",
+      "why": "",
+      "pinned": false,
+      "touched": 116,
+      "closed_order": 0,
+      "story_order": 116,
+      "source": {
+        "type": "hand"
+      },
+      "created_at": 1797465600000,
+      "updated_at": 1797465600000
+    },
+    {
+      "id": "lp_promise",
+      "kind": "promise",
+      "text": "Wren Halloway promised the newcomer the first crossing when the water drops.",
+      "quote": "First crossing when the water drops is yours.",
+      "owes": "c_wren",
+      "to": "player:default",
+      "aware": [
+        "c_wren",
+        "player:default"
+      ],
+      "everyone": false,
+      "about": "",
+      "due": "When the flood water drops",
+      "status": "open",
+      "why": "",
+      "pinned": false,
+      "touched": 101,
+      "closed_order": 0,
+      "story_order": 101,
+      "source": {
+        "type": "hand"
+      },
+      "created_at": 1797465600000,
+      "updated_at": 1797465600000
+    },
+    {
+      "id": "lp_question",
+      "kind": "question",
+      "text": "Corin Ashdown wants to know where the six missing crates went.",
+      "quote": "",
+      "owes": "c_corin",
+      "to": "",
+      "aware": [
+        "c_corin",
+        "c_wren"
+      ],
+      "everyone": false,
+      "about": "",
+      "due": "",
+      "status": "open",
+      "why": "",
+      "pinned": false,
+      "touched": 125,
+      "closed_order": 0,
+      "story_order": 125,
+      "source": {
+        "type": "hand"
+      },
+      "created_at": 1797465600000,
+      "updated_at": 1797465600000
+    },
+    {
+      "id": "lp_plan",
+      "kind": "plan",
+      "text": "Aldous Halloway means to tell Tamsin Vey the truth about Marta Vey before the Thaw Festival.",
+      "quote": "",
+      "owes": "c_aldous",
+      "to": "",
+      "aware": [
+        "c_aldous"
+      ],
+      "everyone": false,
+      "about": "",
+      "due": "Before the Thaw Festival",
+      "status": "open",
+      "why": "",
+      "pinned": false,
+      "touched": 90,
+      "closed_order": 0,
+      "story_order": 90,
+      "source": {
+        "type": "hand"
+      },
+      "created_at": 1797465600000,
+      "updated_at": 1797465600000
+    },
+    {
+      "id": "lp_deadline",
+      "kind": "deadline",
+      "text": "The levee has to be mended before the spring flood peaks.",
+      "quote": "",
+      "owes": "",
+      "to": "",
+      "aware": [],
+      "everyone": true,
+      "about": "the Town Council",
+      "due": "Before the spring flood peaks",
+      "status": "open",
+      "why": "",
+      "pinned": false,
+      "touched": 95,
+      "closed_order": 0,
+      "story_order": 95,
+      "source": {
+        "type": "hand"
+      },
+      "created_at": 1797465600000,
+      "updated_at": 1797465600000
+    },
+    {
+      "id": "lp_kept",
+      "kind": "promise",
+      "text": "Corin Ashdown promised the Town Council a full count of the ferry manifests.",
+      "quote": "",
+      "owes": "c_corin",
+      "to": "",
+      "aware": [
+        "c_corin"
+      ],
+      "everyone": false,
+      "about": "",
+      "due": "",
+      "status": "kept",
+      "why": "Corin Ashdown handed the count to the Town Council, six crates short.",
+      "pinned": false,
+      "touched": 80,
+      "closed_order": 124,
+      "story_order": 80,
+      "source": {
+        "type": "hand"
+      },
+      "created_at": 1797465600000,
+      "updated_at": 1797465600000
+    }
+  ]
 }
