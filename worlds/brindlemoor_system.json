@@ -1,0 +1,982 @@
+{
+    "version": "2.1.0",
+    "metadata": {
+        "name": "Brindlemoor",
+        "description": "A small fen town for trying Cognition, family trees and circles: five characters, six relatives with no card, six circles. The Cognition file in cognition/ fills a chat with memories, secrets, lies and open loops.",
+        "author": "WorldKit"
+    },
+    "config": {
+        "applyColors": true,
+        "menuFontScale": 1,
+        "trackerFontScale": 1,
+        "menuStyle": "default",
+        "dividerStyle": "subtle",
+        "avatarShape": "rounded",
+        "avatarSize": "medium",
+        "colorStyle": "text",
+        "defaultWorld": "",
+        "customRegexPrefix": "Custom - ",
+        "contentKitUrl": "https://github.com/JasperCatStudios/Worldkit-Content.git",
+        "promptPicks": {},
+        "dialogueFormatEnabled": true,
+        "dialogueFormatPrompt": "### DIALOGUE FORMAT\n- Spoken dialogue: start a new paragraph for each speaker with the speaker tag ⟦Name⟧, then the line in quotes:\n  ⟦Character Name⟧ \"Dialogue goes here.\"\n- Internal thoughts: the same tag, with the thought in parentheses (never in quotes):\n  ⟦Character Name⟧ (Internal thought goes here.)\n- The tag is plain text. Never bold it, italicise it, or add a colon. Use the exact same name for a character every time.\n- Actions, expressions, body language and environment go in separate paragraphs with no tag.\n- Never mix two characters' dialogue or actions in the same paragraph.",
+        "dialogueFormatDepth": 0,
+        "deliveryTagsEnabled": false,
+        "deliveryTagsPrompt": "",
+        "deliveryInject": {},
+        "deliveryStyles": {},
+        "deliveryMeanings": {},
+        "deliveryInline": {},
+        "deliveryTestVoice": "",
+        "deliveryTestLine": "",
+        "deliverySaverOn": true,
+        "deliverySaverDepth": 2,
+        "findSort": "scene",
+        "recentJoiners": [],
+        "dialogueFormatInPromptList": false,
+        "resultInjection": {},
+        "leveling": {},
+        "identity": {},
+        "sceneHeader": {},
+        "sound": {},
+        "knivesPrompt": "",
+        "banListEnabled": false,
+        "banList": [],
+        "banScanDepth": 50,
+        "banScanProfileId": "",
+        "autoColorUnknownSpeakers": true,
+        "hideSpeakerNames": false,
+        "caseInsensitive": true,
+        "speakerDetection": "marker",
+        "speakerMarkerOpen": "⟦",
+        "speakerMarkerClose": "⟧",
+        "moduleContext": {},
+        "combat": {
+            "enabled": false,
+            "activeType": "",
+            "reviewGrowth": true,
+            "playDifficulty": "",
+            "playStakes": "",
+            "trackerMap": {
+                "health": "",
+                "condition": ""
+            },
+            "migrations": []
+        },
+        "contextPersonaMaxChars": 3000,
+        "contextMemoryKeys": "3_vectfox, summaryception, worldkit_cognition",
+        "contextMemoryMaxChars": 6000,
+        "alltalkUrl": "http://localhost:7851",
+        "alltalkLanguage": "en",
+        "ttsEngine": "alltalk",
+        "elevenModel": "eleven_v4",
+        "elevenStability": 0.5,
+        "elevenSimilarity": 0.75,
+        "elevenSpeed": 1,
+        "ttsToneTags": true,
+        "ttsToneTable": {},
+        "ttsVoiceDefault": "",
+        "ttsVoicePlayer": "",
+        "ttsVoiceFemale": "",
+        "ttsVoiceMale": "",
+        "phonePromptSelfie": "",
+        "phonePictureStyle": "",
+        "phoneTimeDawn": "",
+        "phoneTimeMorning": "",
+        "phoneTimeMidday": "",
+        "phoneTimeAfternoon": "",
+        "phoneTimeEvening": "",
+        "phoneTimeNight": "",
+        "phonePromptDrawing": "",
+        "phonePromptObject": "",
+        "ttsEnabled": false,
+        "ttsAutoSpeak": false,
+        "ttsSpeakModules": true,
+        "ttsSpeakThoughts": false,
+        "ttsSpeakNarration": false,
+        "imagePromptInject": false,
+        "imagePromptInjectDepth": 1,
+        "imagePromptInjectTemplate": "",
+        "mimoMigrated": 1,
+        "internalStatesMode": "after",
+        "internalStatesMaxTokens": 3000,
+        "internalStatesContextMessages": 2,
+        "internalStatesPrompt": "",
+        "internalStatesInject": true,
+        "internalStatesInjectDepth": 1,
+        "defaultImages": [],
+        "defaultPortraitRunGap": 12,
+        "devMode": false,
+        "defaultImageFit": "contain",
+        "portraitFraming": "top",
+        "speechPadY": 6,
+        "scanLorebooks": [],
+        "defaultLorebook": "",
+        "contextMessages": 15,
+        "loreCharBudget": 40000,
+        "loreUseDataBank": false,
+        "combatGear": {},
+        "historyInject": {},
+        "vitals": {},
+        "inventory": {},
+        "itemDatabase": {},
+        "trackerThemes": {},
+        "factions": {},
+        "vectors": {},
+        "scene": {},
+        "worldKin": {
+            "Brindlemoor": {
+                "people": [
+                    {
+                        "key": "c:e02bcfe1-dfbe-4d23-a18a-d2108e95dd0e",
+                        "id": "e02bcfe1-dfbe-4d23-a18a-d2108e95dd0e",
+                        "name": "Wren Halloway",
+                        "died": false,
+                        "words": "f",
+                        "note": ""
+                    },
+                    {
+                        "key": "c:0f54b67b-de84-4b82-a298-52ccb7ca2f49",
+                        "id": "0f54b67b-de84-4b82-a298-52ccb7ca2f49",
+                        "name": "Aldous Halloway",
+                        "died": false,
+                        "words": "m",
+                        "note": ""
+                    },
+                    {
+                        "key": "c:8ee4ed62-b3a9-49e8-8ffd-804dd952028f",
+                        "id": "8ee4ed62-b3a9-49e8-8ffd-804dd952028f",
+                        "name": "Tamsin Vey",
+                        "died": false,
+                        "words": "f",
+                        "note": ""
+                    },
+                    {
+                        "key": "c:5f51575e-9b9f-4aa3-b8b8-9d7c1f565a9d",
+                        "id": "5f51575e-9b9f-4aa3-b8b8-9d7c1f565a9d",
+                        "name": "Corin Ashdown",
+                        "died": false,
+                        "words": "n",
+                        "note": ""
+                    },
+                    {
+                        "key": "c:af9e7865-655b-478c-a5d8-326dd2cff687",
+                        "id": "af9e7865-655b-478c-a5d8-326dd2cff687",
+                        "name": "Silas Marrow",
+                        "died": false,
+                        "words": "m",
+                        "note": ""
+                    },
+                    {
+                        "key": "n:eleanor halloway",
+                        "id": "",
+                        "name": "Eleanor Halloway",
+                        "died": true,
+                        "words": "f",
+                        "note": "Wren's mother. Died of fen fever eleven winters ago."
+                    },
+                    {
+                        "key": "n:marta vey",
+                        "id": "",
+                        "name": "Marta Vey",
+                        "died": true,
+                        "words": "f",
+                        "note": "Tamsin's mother, a herb seller. Died three years ago."
+                    },
+                    {
+                        "key": "n:ivo vey",
+                        "id": "",
+                        "name": "Ivo Vey",
+                        "died": false,
+                        "words": "m",
+                        "note": "A net mender. Raised Tamsin as his own."
+                    },
+                    {
+                        "key": "n:pip ashdown",
+                        "id": "",
+                        "name": "Pip Ashdown",
+                        "died": false,
+                        "words": "m",
+                        "note": "Wren and Corin's son, seven years old."
+                    },
+                    {
+                        "key": "n:odile marrow",
+                        "id": "",
+                        "name": "Odile Marrow",
+                        "died": false,
+                        "words": "f",
+                        "note": "Runs the eel market. Hears every rumour first."
+                    },
+                    {
+                        "key": "n:bram marrow",
+                        "id": "",
+                        "name": "Bram Marrow",
+                        "died": false,
+                        "words": "m",
+                        "note": "A watchman in the Fen Watch."
+                    }
+                ],
+                "parents": [
+                    {
+                        "id": "kp_mxrkwfh7074m",
+                        "parent": "c:0f54b67b-de84-4b82-a298-52ccb7ca2f49",
+                        "child": "c:e02bcfe1-dfbe-4d23-a18a-d2108e95dd0e",
+                        "kind": "birth",
+                        "secret": {
+                            "on": false,
+                            "knownBy": [],
+                            "cover": ""
+                        },
+                        "note": ""
+                    },
+                    {
+                        "id": "kp_mxrkwfh7080e",
+                        "parent": "n:eleanor halloway",
+                        "child": "c:e02bcfe1-dfbe-4d23-a18a-d2108e95dd0e",
+                        "kind": "birth",
+                        "secret": {
+                            "on": false,
+                            "knownBy": [],
+                            "cover": ""
+                        },
+                        "note": ""
+                    },
+                    {
+                        "id": "kp_mxrkwfh8094u",
+                        "parent": "n:marta vey",
+                        "child": "c:8ee4ed62-b3a9-49e8-8ffd-804dd952028f",
+                        "kind": "birth",
+                        "secret": {
+                            "on": false,
+                            "knownBy": [],
+                            "cover": ""
+                        },
+                        "note": ""
+                    },
+                    {
+                        "id": "kp_mxrkwfh80abd",
+                        "parent": "c:0f54b67b-de84-4b82-a298-52ccb7ca2f49",
+                        "child": "c:8ee4ed62-b3a9-49e8-8ffd-804dd952028f",
+                        "kind": "birth",
+                        "secret": {
+                            "on": true,
+                            "knownBy": [
+                                "c:0f54b67b-de84-4b82-a298-52ccb7ca2f49",
+                                "n:marta vey"
+                            ],
+                            "cover": "Tamsin Vey's father was a sailor lost at sea."
+                        },
+                        "note": "From a short affair while Eleanor was alive."
+                    },
+                    {
+                        "id": "kp_mxrkwfh80bif",
+                        "parent": "n:ivo vey",
+                        "child": "c:8ee4ed62-b3a9-49e8-8ffd-804dd952028f",
+                        "kind": "step",
+                        "secret": {
+                            "on": false,
+                            "knownBy": [],
+                            "cover": ""
+                        },
+                        "note": "Married Marta when Tamsin was four."
+                    },
+                    {
+                        "id": "kp_mxrkwfh80cd6",
+                        "parent": "c:e02bcfe1-dfbe-4d23-a18a-d2108e95dd0e",
+                        "child": "n:pip ashdown",
+                        "kind": "birth",
+                        "secret": {
+                            "on": false,
+                            "knownBy": [],
+                            "cover": ""
+                        },
+                        "note": ""
+                    },
+                    {
+                        "id": "kp_mxrkwfh80div",
+                        "parent": "c:5f51575e-9b9f-4aa3-b8b8-9d7c1f565a9d",
+                        "child": "n:pip ashdown",
+                        "kind": "birth",
+                        "secret": {
+                            "on": false,
+                            "knownBy": [],
+                            "cover": ""
+                        },
+                        "note": ""
+                    },
+                    {
+                        "id": "kp_mxrkwfh80er7",
+                        "parent": "n:odile marrow",
+                        "child": "c:af9e7865-655b-478c-a5d8-326dd2cff687",
+                        "kind": "birth",
+                        "secret": {
+                            "on": false,
+                            "knownBy": [],
+                            "cover": ""
+                        },
+                        "note": ""
+                    },
+                    {
+                        "id": "kp_mxrkwfh80f2b",
+                        "parent": "n:odile marrow",
+                        "child": "n:bram marrow",
+                        "kind": "birth",
+                        "secret": {
+                            "on": false,
+                            "knownBy": [],
+                            "cover": ""
+                        },
+                        "note": ""
+                    }
+                ],
+                "partners": [
+                    {
+                        "id": "kr_mxrkwfh80gf1",
+                        "a": "c:0f54b67b-de84-4b82-a298-52ccb7ca2f49",
+                        "b": "n:eleanor halloway",
+                        "kind": "widowed",
+                        "secret": {
+                            "on": false,
+                            "knownBy": [],
+                            "cover": ""
+                        },
+                        "note": ""
+                    },
+                    {
+                        "id": "kr_mxrkwfh80hwo",
+                        "a": "n:ivo vey",
+                        "b": "n:marta vey",
+                        "kind": "widowed",
+                        "secret": {
+                            "on": false,
+                            "knownBy": [],
+                            "cover": ""
+                        },
+                        "note": ""
+                    },
+                    {
+                        "id": "kr_mxrkwfh80i7e",
+                        "a": "c:e02bcfe1-dfbe-4d23-a18a-d2108e95dd0e",
+                        "b": "c:5f51575e-9b9f-4aa3-b8b8-9d7c1f565a9d",
+                        "kind": "spouse",
+                        "secret": {
+                            "on": false,
+                            "knownBy": [],
+                            "cover": ""
+                        },
+                        "note": "Married eight years."
+                    },
+                    {
+                        "id": "kr_mxrkwfh80jlw",
+                        "a": "c:e02bcfe1-dfbe-4d23-a18a-d2108e95dd0e",
+                        "b": "c:af9e7865-655b-478c-a5d8-326dd2cff687",
+                        "kind": "ex",
+                        "secret": {
+                            "on": false,
+                            "knownBy": [],
+                            "cover": ""
+                        },
+                        "note": "Married young. Wren left Silas a week after the levee failed."
+                    }
+                ],
+                "circles": [
+                    {
+                        "id": "kc_mxrkwfh701o1",
+                        "name": "Town Council",
+                        "kind": "council",
+                        "parentId": "",
+                        "about": "Seven seats that decide the levee money.",
+                        "aliases": [],
+                        "secret": false,
+                        "members": [
+                            {
+                                "key": "c:0f54b67b-de84-4b82-a298-52ccb7ca2f49",
+                                "role": "elder",
+                                "secret": false,
+                                "note": ""
+                            },
+                            {
+                                "key": "c:e02bcfe1-dfbe-4d23-a18a-d2108e95dd0e",
+                                "role": "councillor",
+                                "secret": false,
+                                "note": ""
+                            }
+                        ]
+                    },
+                    {
+                        "id": "kc_mxrkwfh702l5",
+                        "name": "Fen Watch",
+                        "kind": "watch",
+                        "parentId": "kc_mxrkwfh701o1",
+                        "about": "The town guard, answerable to the council.",
+                        "aliases": [
+                            "the Watch"
+                        ],
+                        "secret": false,
+                        "members": [
+                            {
+                                "key": "c:5f51575e-9b9f-4aa3-b8b8-9d7c1f565a9d",
+                                "role": "captain",
+                                "secret": false,
+                                "note": ""
+                            }
+                        ]
+                    },
+                    {
+                        "id": "kc_mxrkwfh703ob",
+                        "name": "Night Patrol",
+                        "kind": "patrol",
+                        "parentId": "kc_mxrkwfh702l5",
+                        "about": "The watchmen who walk the stilt-walks after curfew.",
+                        "aliases": [],
+                        "secret": false,
+                        "members": [
+                            {
+                                "key": "n:bram marrow",
+                                "role": "watchman",
+                                "secret": false,
+                                "note": ""
+                            }
+                        ]
+                    },
+                    {
+                        "id": "kc_mxrkwfh7043j",
+                        "name": "Ferry Guild",
+                        "kind": "guild",
+                        "parentId": "",
+                        "about": "Every ferry and pole-boat on the river.",
+                        "aliases": [],
+                        "secret": false,
+                        "members": [
+                            {
+                                "key": "c:e02bcfe1-dfbe-4d23-a18a-d2108e95dd0e",
+                                "role": "guild master",
+                                "secret": false,
+                                "note": ""
+                            },
+                            {
+                                "key": "c:af9e7865-655b-478c-a5d8-326dd2cff687",
+                                "role": "former ferryman",
+                                "secret": false,
+                                "note": "Left after the levee failed."
+                            }
+                        ]
+                    },
+                    {
+                        "id": "kc_mxrkwfh705mb",
+                        "name": "Apothecaries' Hall",
+                        "kind": "hall",
+                        "parentId": "",
+                        "about": "The healers and herb sellers.",
+                        "aliases": [
+                            "the Hall"
+                        ],
+                        "secret": false,
+                        "members": [
+                            {
+                                "key": "c:0f54b67b-de84-4b82-a298-52ccb7ca2f49",
+                                "role": "retired master",
+                                "secret": false,
+                                "note": ""
+                            },
+                            {
+                                "key": "c:8ee4ed62-b3a9-49e8-8ffd-804dd952028f",
+                                "role": "apprentice",
+                                "secret": false,
+                                "note": ""
+                            }
+                        ]
+                    },
+                    {
+                        "id": "kc_mxrkwfh706oq",
+                        "name": "The Reed Knives",
+                        "kind": "smuggling ring",
+                        "parentId": "",
+                        "about": "Smugglers who move goods under the eel trade.",
+                        "aliases": [
+                            "the Knives"
+                        ],
+                        "secret": true,
+                        "members": [
+                            {
+                                "key": "c:af9e7865-655b-478c-a5d8-326dd2cff687",
+                                "role": "leader",
+                                "secret": false,
+                                "note": ""
+                            },
+                            {
+                                "key": "c:8ee4ed62-b3a9-49e8-8ffd-804dd952028f",
+                                "role": "runner",
+                                "secret": true,
+                                "note": "Working off Marta Vey's debt."
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        "debugLogging": false,
+        "loreMaxTokens": 1200,
+        "usage": {},
+        "generationPrompt": "Write a Lorebook entry for \"{{name}}\".\n\nEstablished facts - treat these as true and do not contradict them:\n{{facts}}\n\nSetting reference:\n{{world}}\n\nExisting entry:\n{{lore}}\n\nRecent story:\n{{context}}\n\nCover these sections, in this order. Keep each one short.\n\n- Role: one plain sentence. Who this person is in ordinary terms. Not a title and not an epithet.\n- Wants: one sentence. Something concrete they are trying to get, keep or avoid.\n- Method: one or two sentences on how this person solve things.\n- Limits: one or two sentences. What this person cannot do, does not know, has no authority over, or would refuse to do. Required. Do not leave it vague.\n- Standing with the {{user}}: one or two sentences on how they actually treat {{user}} day to day, where they stand to it.\n- Ties: one sentence on anyone else who matters to them.\n- History: two or three sentences. Where they came from and what has happened to them recently.\n\nRules:\n- Revise the existing entry rather than starting over. Keep what still holds, drop what the story has overtaken.\n- Weigh the whole history, not the most recent scene. A character who was frightened, angry or hurt in the last few messages is not permanently that way. \n- Write what is generally true of them, not what was true five minutes ago.\n- Do NOT invent affiliations, factions, agendas, hidden links, secret knowledge or people they answer to.\n- Do NOT describe their age, their appearance, their personality or how they speak.\n- Do NOT list their spells, items, skills or numbers.\n- Invent nothing. If neither the facts nor the story supports a detail, leave it out.\n- An entry that is short because little has happened is correct.\n- Third person. No preamble and no closing remark.\n\nTAGS - read this carefully, it matters more than the rest:\n- Tags are not topic labels. They are lorebook ACTIVATION KEYS for SillyTavern. Any tag that is an ordinary word will load this entry into unrelated scenes.\n- Use ONLY: the character's given name, surname, full name, and nicknames actually used for them in the story.\n- NEVER use job titles.\n- NEVER use roles or types.\n- NEVER use place names.\n- NEVER use adjectives or states.\n- Do not wrap tags in square brackets.\n\nReply in exactly this format:\nTags: comma separated keywords\nContent: the entry",
+        "imgGenContextMessages": 10,
+        "imageHashes": {},
+        "portraitShape": "3:4",
+        "imgGenPrompt": "",
+        "imgGenReferencePreamble": "[Reference Image Directive]\nUse the attached image(s) strictly as a visual anchor for character identity. Maintain precise consistency with their facial anatomy, eye shape and color, hair color and style, skin tone, and permanent bodily features. \n\nApply the attire, pose, and lighting specified in the main description above. Do not copy any background elements, text, or visual artifacts from the reference image. \n\nGenerate the image now. Do not output text, descriptions, explanations, or commentary: return only the generated image.",
+        "imgGenNegativePrompt": "speech bubbles, text, logo, watermark, username, signature, frames, panels, comic, multiple characters, crowd, busy background, character sheet, grid, reference sheet",
+        "categories": [
+            "Brindlemoor"
+        ],
+        "categoryRenames": {},
+        "speakerIgnoreList": "",
+        "cognitionMemoryKeyAdded": true,
+        "cognition": {
+            "enabled": true,
+            "familyTrees": true,
+            "circles": true
+        },
+        "threadsToCognition": true,
+        "banScanMoved": true,
+        "statusTracker": {
+            "showOnlyAtBottom": false,
+            "globalStats": [],
+            "npcStats": [],
+            "playerStats": [],
+            "collections": [],
+            "historyDepth": 25,
+            "castMode": "speakers",
+            "castGraceMessages": 3,
+            "hudScale": 1,
+            "hud": {
+                "position": {
+                    "x": null,
+                    "y": null
+                }
+            },
+            "template": "<div class=\"sillynpc-status-box\">\n    <div class=\"sillynpc-status-header\">{{globals}}</div>\n    <div class=\"sillynpc-status-divider\"></div>\n    <div class=\"sillynpc-status-player\">{{player}}</div>\n    <div class=\"sillynpc-status-characters\">\n        {{#characters}}\n        <div class=\"sillynpc-status-char\">👤 {{name}} — {{fields}}</div>\n        {{/characters}}\n    </div>\n</div>",
+            "sceneBindingStat": ""
+        }
+    },
+    "world": {
+        "characters": [
+            {
+                "id": "e02bcfe1-dfbe-4d23-a18a-d2108e95dd0e",
+                "name": "Wren Halloway",
+                "imageUrl": "",
+                "images": [],
+                "color": "#3E7C7B",
+                "category": "Brindlemoor",
+                "imageFit": "",
+                "aliases": [
+                    {
+                        "pattern": "Wren",
+                        "isRegex": false
+                    }
+                ],
+                "lorebook": null,
+                "statusOverrides": {},
+                "imagePrompt": "woman in her thirties, wind-reddened cheeks, dark braid with one grey streak, oilskin coat, ferry pole",
+                "imageNegative": "",
+                "colorText": "",
+                "colorBorder": "",
+                "colorBg": "",
+                "gradient": null,
+                "identity": null,
+                "ties": [
+                    {
+                        "to": "",
+                        "name": "Aldous Halloway",
+                        "label": "father",
+                        "note": ""
+                    },
+                    {
+                        "to": "",
+                        "name": "Corin Ashdown",
+                        "label": "spouse",
+                        "note": "Married eight years."
+                    }
+                ],
+                "knives": [
+                    {
+                        "id": "kmxrkwfh11pv",
+                        "text": "Wren finds Silas Marrow's old ring hidden in the ferry's tiller box.",
+                        "used": false,
+                        "theme": "old love"
+                    }
+                ],
+                "prefs": {
+                    "version": 1,
+                    "likes": {
+                        "tea": [
+                            "smoked black tea"
+                        ],
+                        "food": [
+                            "eel pie"
+                        ],
+                        "activity": [
+                            "night fishing"
+                        ],
+                        "gift": [
+                            "good rope"
+                        ],
+                        "topic": [
+                            "river weather"
+                        ]
+                    },
+                    "dislikes": {
+                        "tea": [],
+                        "food": [
+                            "anything sweet"
+                        ],
+                        "activity": [],
+                        "gift": [],
+                        "topic": [
+                            "the levee"
+                        ]
+                    },
+                    "favoriteMeal": "eel pie with brown bread",
+                    "feedback": {},
+                    "note": "Never talks about the levee unless someone else brings it up first."
+                },
+                "colorText2": "",
+                "colorGradient": false,
+                "ttsVoice": "",
+                "tags": []
+            },
+            {
+                "id": "0f54b67b-de84-4b82-a298-52ccb7ca2f49",
+                "name": "Aldous Halloway",
+                "imageUrl": "",
+                "images": [],
+                "color": "#7A6A4F",
+                "category": "Brindlemoor",
+                "imageFit": "",
+                "aliases": [
+                    {
+                        "pattern": "Aldous",
+                        "isRegex": false
+                    },
+                    {
+                        "pattern": "Old Halloway",
+                        "isRegex": false
+                    }
+                ],
+                "lorebook": null,
+                "statusOverrides": {},
+                "imagePrompt": "elderly man, silver hair with a darker streak, round spectacles, apothecary apron stained green",
+                "imageNegative": "",
+                "colorText": "",
+                "colorBorder": "",
+                "colorBg": "",
+                "gradient": null,
+                "identity": null,
+                "ties": [
+                    {
+                        "to": "",
+                        "name": "Wren Halloway",
+                        "label": "daughter",
+                        "note": ""
+                    },
+                    {
+                        "to": "",
+                        "name": "Tamsin Vey",
+                        "label": "apprentice",
+                        "note": "Took her on after Marta Vey died."
+                    }
+                ],
+                "knives": [
+                    {
+                        "id": "kmxrkwfh42ev",
+                        "text": "A letter Marta Vey wrote before she died turns up in the Apothecaries' Hall archive.",
+                        "used": false,
+                        "theme": "secret"
+                    }
+                ],
+                "prefs": {
+                    "version": 1,
+                    "likes": {
+                        "tea": [
+                            "jasmine"
+                        ],
+                        "food": [
+                            "honeyed figs"
+                        ],
+                        "activity": [
+                            "pressing flowers"
+                        ],
+                        "gift": [
+                            "old books"
+                        ],
+                        "topic": [
+                            "remedies",
+                            "Eleanor"
+                        ]
+                    },
+                    "dislikes": {
+                        "tea": [
+                            "smoked black tea"
+                        ],
+                        "food": [],
+                        "activity": [],
+                        "gift": [],
+                        "topic": [
+                            "Marta Vey"
+                        ]
+                    },
+                    "favoriteMeal": "",
+                    "feedback": {},
+                    "note": ""
+                },
+                "colorText2": "",
+                "colorGradient": false,
+                "ttsVoice": "",
+                "tags": []
+            },
+            {
+                "id": "8ee4ed62-b3a9-49e8-8ffd-804dd952028f",
+                "name": "Tamsin Vey",
+                "imageUrl": "",
+                "images": [],
+                "color": "#8C4F7A",
+                "category": "Brindlemoor",
+                "imageFit": "",
+                "aliases": [
+                    {
+                        "pattern": "Tamsin",
+                        "isRegex": false
+                    },
+                    {
+                        "pattern": "Tam",
+                        "isRegex": false
+                    }
+                ],
+                "lorebook": null,
+                "statusOverrides": {},
+                "imagePrompt": "young woman, early twenties, ink-black hair with one grey streak, herb satchel, rolled sleeves",
+                "imageNegative": "",
+                "colorText": "",
+                "colorBorder": "",
+                "colorBg": "",
+                "gradient": null,
+                "identity": null,
+                "ties": [
+                    {
+                        "to": "",
+                        "name": "Aldous Halloway",
+                        "label": "teacher",
+                        "note": ""
+                    }
+                ],
+                "knives": [
+                    {
+                        "id": "kmxrkwfh438e",
+                        "text": "Tamsin is asked to brew a sleeping draught for the whole Fen Watch.",
+                        "used": false,
+                        "theme": "loyalty"
+                    }
+                ],
+                "prefs": {
+                    "version": 1,
+                    "likes": {
+                        "tea": [
+                            "mint"
+                        ],
+                        "food": [
+                            "fried smelt"
+                        ],
+                        "activity": [
+                            "climbing the old mill"
+                        ],
+                        "gift": [
+                            "seeds"
+                        ],
+                        "topic": [
+                            "who her father was"
+                        ]
+                    },
+                    "dislikes": {
+                        "tea": [],
+                        "food": [],
+                        "activity": [
+                            "sitting still"
+                        ],
+                        "gift": [
+                            "jewellery"
+                        ],
+                        "topic": []
+                    },
+                    "favoriteMeal": "",
+                    "feedback": {},
+                    "note": ""
+                },
+                "colorText2": "",
+                "colorGradient": false,
+                "ttsVoice": "",
+                "tags": []
+            },
+            {
+                "id": "5f51575e-9b9f-4aa3-b8b8-9d7c1f565a9d",
+                "name": "Corin Ashdown",
+                "imageUrl": "",
+                "images": [],
+                "color": "#4F5E8C",
+                "category": "Brindlemoor",
+                "imageFit": "",
+                "aliases": [
+                    {
+                        "pattern": "Corin",
+                        "isRegex": false
+                    },
+                    {
+                        "pattern": "Captain Ashdown",
+                        "isRegex": false
+                    }
+                ],
+                "lorebook": null,
+                "statusOverrides": {},
+                "imagePrompt": "tall adult, close-cropped hair, weathered watch coat with a brass reed badge, lantern on a pole",
+                "imageNegative": "",
+                "colorText": "",
+                "colorBorder": "",
+                "colorBg": "",
+                "gradient": null,
+                "identity": null,
+                "ties": [
+                    {
+                        "to": "",
+                        "name": "Wren Halloway",
+                        "label": "spouse",
+                        "note": ""
+                    }
+                ],
+                "knives": [
+                    {
+                        "id": "kmxrkwfh548o",
+                        "text": "Corin's watchman Bram Marrow is caught carrying a Reed Knives token.",
+                        "used": false,
+                        "theme": "duty"
+                    }
+                ],
+                "prefs": {
+                    "version": 1,
+                    "likes": {
+                        "tea": [
+                            "strong nettle"
+                        ],
+                        "food": [
+                            "barley stew"
+                        ],
+                        "activity": [
+                            "whittling"
+                        ],
+                        "gift": [
+                            "a good knife"
+                        ],
+                        "topic": [
+                            "Pip"
+                        ]
+                    },
+                    "dislikes": {
+                        "tea": [],
+                        "food": [
+                            "eel pie"
+                        ],
+                        "activity": [],
+                        "gift": [],
+                        "topic": [
+                            "bribes"
+                        ]
+                    },
+                    "favoriteMeal": "",
+                    "feedback": {},
+                    "note": ""
+                },
+                "colorText2": "",
+                "colorGradient": false,
+                "ttsVoice": "",
+                "tags": []
+            },
+            {
+                "id": "af9e7865-655b-478c-a5d8-326dd2cff687",
+                "name": "Silas Marrow",
+                "imageUrl": "",
+                "images": [],
+                "color": "#5E7A3E",
+                "category": "Brindlemoor",
+                "imageFit": "",
+                "aliases": [
+                    {
+                        "pattern": "Silas",
+                        "isRegex": false
+                    }
+                ],
+                "lorebook": null,
+                "statusOverrides": {},
+                "imagePrompt": "man in his forties, charming smile, reed-green scarf, silver rings, mud on expensive boots",
+                "imageNegative": "",
+                "colorText": "",
+                "colorBorder": "",
+                "colorBg": "",
+                "gradient": null,
+                "identity": null,
+                "ties": [
+                    {
+                        "to": "",
+                        "name": "Wren Halloway",
+                        "label": "former wife",
+                        "note": "Married young. Wren left after the levee failed."
+                    }
+                ],
+                "knives": [
+                    {
+                        "id": "kmxrkwfh55i5",
+                        "text": "Silas offers Wren the money to rebuild the levee, if she carries one cargo for him.",
+                        "used": false,
+                        "theme": "temptation"
+                    }
+                ],
+                "prefs": {
+                    "version": 1,
+                    "likes": {
+                        "tea": [
+                            "jasmine"
+                        ],
+                        "food": [
+                            "oysters"
+                        ],
+                        "activity": [
+                            "cards"
+                        ],
+                        "gift": [
+                            "silver"
+                        ],
+                        "topic": [
+                            "old times with Wren"
+                        ]
+                    },
+                    "dislikes": {
+                        "tea": [],
+                        "food": [],
+                        "activity": [
+                            "honest work"
+                        ],
+                        "gift": [],
+                        "topic": [
+                            "the Fen Watch"
+                        ]
+                    },
+                    "favoriteMeal": "",
+                    "feedback": {},
+                    "note": ""
+                },
+                "colorText2": "",
+                "colorGradient": false,
+                "ttsVoice": "",
+                "tags": []
+            }
+        ],
+        "personaData": {},
+        "master_items": {}
+    }
+}
