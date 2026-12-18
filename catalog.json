@@ -289,6 +289,14 @@
     },
     {
       "type": "regex",
+      "name": "Worldkit - Cognition Context Saver",
+      "file": "regex/cognition/Worldkit-Cognition-Context-Saver.json",
+      "group": "Cognition (default look)",
+      "description": "",
+      "size": 502
+    },
+    {
+      "type": "regex",
       "name": "Worldkit - Cognition Frame",
       "file": "regex/cognition/Worldkit-Cognition-Frame.json",
       "group": "Cognition (default look)",

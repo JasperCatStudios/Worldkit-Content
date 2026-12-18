@@ -14,7 +14,7 @@ This is the look chosen by **Default - Freaky Frankenstein** in a tracker's Look
 | `vitals/` | Vitals Frame, Vitals Bars, Vitals Context Saver | The menu row, then health, hunger, energy and mood bars |
 | `inventory/` | Inventory Frame (Menu Gold), Inventory Person, Inventory Item, Inventory Context Saver | The panel, a header with money and item count per person, and a row per item |
 | `internal-states/` | Frame, four section menus, Collapse Spacing, six Tidy scripts, Context Saver | The navy header, the collapsed menu rows (teal agendas, locations, factions and bonds; purple quests, Chekhov, thoughts and the GM notebook; orange world sim and physics; pink body scale), a tidy-up of the gaps between rows, and the Tidy scripts that put each line in its own row (see below) |
-| `cognition/` | Cognition Frame, Closed, Opened, Groups, Row, Note | The Cognition tracker under a reply: a purple card, a coloured line per group (green for loops closed that turn, gold for loops opened, blue for the rest) and a row per thing kept |
+| `cognition/` | Cognition Frame, Closed, Opened, Groups, Row, Note, Cognition Context Saver | The Cognition tracker under a reply: a purple card, a coloured line per group (green for loops closed that turn, gold for loops opened, blue for the rest) and a row per thing kept |
 
 The lines they match, for reference:
 
@@ -27,7 +27,7 @@ The lines they match, for reference:
     - COGROW: Ichigo | called Orihime on speaker | REF: 0
     - COGNOTE: Reina asked Ichigo to call Orihime: kept | REF: 1
 
-The Cognition block is drawn by the extension, never written by the story model. `KIND` is one of closed, loop, memory, event, knowledge, views, moment or story. A row with no one in front is a `COGNOTE`. `REF` is the row's number; the Row and Note scripts leave an empty `<span class="snpc-cog-undo" data-cog-ref="...">` where the extension puts that row's undo button, so a script of your own keeps the undo buttons if it keeps that span. Cognition needs no context saver, since its block is never in the message text.
+The Cognition block is drawn by the extension, never written by the story model. `KIND` is one of closed, loop, memory, event, knowledge, views, moment or story. A row with no one in front is a `COGNOTE`. `REF` is the row's number; the Row and Note scripts leave an empty `<span class="snpc-cog-undo" data-cog-ref="...">` where the extension puts that row's undo button, so a script of your own keeps the undo buttons if it keeps that span. The extension draws the Cognition block under the reply and never puts it in the message text, so its context saver only matters if a Cognition block ends up in a message's text some other way. The Cognition tracker and its Look choice are on the extension's cognition branch for now.
 
 `DESIRE` is optional and its bar hides when it is missing. `MONEY` is `--` when money tracking is off. A vital that is switched off shows `--` and an empty bar.
 
@@ -41,7 +41,7 @@ You only need them when Internal States writes its block **inside the reply** (I
 
 ## Context savers
 
-A context saver removes a block from older messages in the prompt that goes to the story model (prompt only, depth 2 and older), so the block does not cost tokens every turn. There is one for each tracker: Bonds, Vitals, Inventory and Internal States. They are adapted, with permission, from the context saver of the Freaky Frankenstein preset, and each does the same job for its own tracker. The Internal States one is the same script as that preset's, so you only need one of them; Advanced in Worldkit lists ours.
+A context saver removes a block from older messages in the prompt that goes to the story model (prompt only, depth 2 and older), so the block does not cost tokens every turn. There is one for each tracker: Bonds, Vitals, Inventory, Internal States and Cognition. They are adapted, with permission, from the context saver of the Freaky Frankenstein preset, and each does the same job for its own tracker. The Internal States one is the same script as that preset's, so you only need one of them; Advanced in Worldkit lists ours.
 
 They only matter when that tracker's block is written **inside the reply** (Bonds set to "With the reply", Internal States set to write in the reply, or a preset that asks for the block). When a tracker writes its block after the reply, the block is kept on the message's metadata and never in its text, so it never reaches the prompt and its saver does nothing. They are harmless to leave on.
 
