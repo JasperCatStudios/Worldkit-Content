@@ -1,0 +1,17 @@
+{
+  "id": "717da2ba-4ebd-463d-aa1a-10685adaf8ea",
+  "scriptName": "Worldkit - Cognition Tactical Note",
+  "findRegex": "/-?[ \\t]{0,8}COGNOTE:\\s{0,8}([^\\n<]{1,800}?)\\s{0,8}\\|\\s{0,8}REF:\\s{0,8}(\\d{1,4})\\s{0,8}(?=\\n|$|<)/gi",
+  "replaceString": "<div style=\"display:flex;align-items:flex-start;gap:6px;background:rgba(30,41,59,.65);border:1px solid rgba(148,163,184,.18);border-radius:6px;padding:4px 8px;margin-bottom:4px;font-family:'Inter',sans-serif;font-size:.82em;line-height:1.4;color:#f8fafc;\"><span style=\"flex:1;min-width:0;overflow-wrap:anywhere;\">$1</span><span class=\"snpc-cog-undo\" data-cog-ref=\"$2\"></span></div>",
+  "trimStrings": [],
+  "placement": [
+    2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+}

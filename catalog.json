@@ -281,6 +281,54 @@
     },
     {
       "type": "regex",
+      "name": "Worldkit - Cognition Closed",
+      "file": "regex/cognition/Worldkit-Cognition-Closed.json",
+      "group": "Cognition (default look)",
+      "description": "",
+      "size": 974
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Frame",
+      "file": "regex/cognition/Worldkit-Cognition-Frame.json",
+      "group": "Cognition (default look)",
+      "description": "",
+      "size": 831
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Groups",
+      "file": "regex/cognition/Worldkit-Cognition-Groups.json",
+      "group": "Cognition (default look)",
+      "description": "",
+      "size": 1009
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Note",
+      "file": "regex/cognition/Worldkit-Cognition-Note.json",
+      "group": "Cognition (default look)",
+      "description": "",
+      "size": 796
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Opened",
+      "file": "regex/cognition/Worldkit-Cognition-Opened.json",
+      "group": "Cognition (default look)",
+      "description": "",
+      "size": 972
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Row",
+      "file": "regex/cognition/Worldkit-Cognition-Row.json",
+      "group": "Cognition (default look)",
+      "description": "",
+      "size": 866
+    },
+    {
+      "type": "regex",
       "name": "Worldkit - Bonds Parchment (Negative)",
       "file": "regex/themes/parchment/Worldkit-Bonds-Parchment-(Negative).json",
       "group": "Cozy Parchment look",
@@ -302,6 +350,54 @@
       "group": "Cozy Parchment look",
       "description": "",
       "size": 846
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Parchment Closed",
+      "file": "regex/themes/parchment/Worldkit-Cognition-Parchment-Closed.json",
+      "group": "Cozy Parchment look",
+      "description": "",
+      "size": 838
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Parchment Frame",
+      "file": "regex/themes/parchment/Worldkit-Cognition-Parchment-Frame.json",
+      "group": "Cozy Parchment look",
+      "description": "",
+      "size": 847
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Parchment Groups",
+      "file": "regex/themes/parchment/Worldkit-Cognition-Parchment-Groups.json",
+      "group": "Cozy Parchment look",
+      "description": "",
+      "size": 873
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Parchment Note",
+      "file": "regex/themes/parchment/Worldkit-Cognition-Parchment-Note.json",
+      "group": "Cozy Parchment look",
+      "description": "",
+      "size": 865
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Parchment Opened",
+      "file": "regex/themes/parchment/Worldkit-Cognition-Parchment-Opened.json",
+      "group": "Cozy Parchment look",
+      "description": "",
+      "size": 836
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Parchment Row",
+      "file": "regex/themes/parchment/Worldkit-Cognition-Parchment-Row.json",
+      "group": "Cozy Parchment look",
+      "description": "",
+      "size": 957
     },
     {
       "type": "regex",
@@ -438,6 +534,54 @@
       "group": "Persona HUD look",
       "description": "",
       "size": 923
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Persona Closed",
+      "file": "regex/themes/persona/Worldkit-Cognition-Persona-Closed.json",
+      "group": "Persona HUD look",
+      "description": "",
+      "size": 833
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Persona Frame",
+      "file": "regex/themes/persona/Worldkit-Cognition-Persona-Frame.json",
+      "group": "Persona HUD look",
+      "description": "",
+      "size": 924
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Persona Groups",
+      "file": "regex/themes/persona/Worldkit-Cognition-Persona-Groups.json",
+      "group": "Persona HUD look",
+      "description": "",
+      "size": 868
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Persona Note",
+      "file": "regex/themes/persona/Worldkit-Cognition-Persona-Note.json",
+      "group": "Persona HUD look",
+      "description": "",
+      "size": 834
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Persona Opened",
+      "file": "regex/themes/persona/Worldkit-Cognition-Persona-Opened.json",
+      "group": "Persona HUD look",
+      "description": "",
+      "size": 831
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Persona Row",
+      "file": "regex/themes/persona/Worldkit-Cognition-Persona-Row.json",
+      "group": "Persona HUD look",
+      "description": "",
+      "size": 926
     },
     {
       "type": "regex",
@@ -598,6 +742,54 @@
       "group": "Tactical Glass Telemetry look",
       "description": "",
       "size": 859
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Tactical Closed",
+      "file": "regex/themes/tactical/Worldkit-Cognition-Tactical-Closed.json",
+      "group": "Tactical Glass Telemetry look",
+      "description": "",
+      "size": 843
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Tactical Frame",
+      "file": "regex/themes/tactical/Worldkit-Cognition-Tactical-Frame.json",
+      "group": "Tactical Glass Telemetry look",
+      "description": "",
+      "size": 860
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Tactical Groups",
+      "file": "regex/themes/tactical/Worldkit-Cognition-Tactical-Groups.json",
+      "group": "Tactical Glass Telemetry look",
+      "description": "",
+      "size": 878
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Tactical Note",
+      "file": "regex/themes/tactical/Worldkit-Cognition-Tactical-Note.json",
+      "group": "Tactical Glass Telemetry look",
+      "description": "",
+      "size": 848
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Tactical Opened",
+      "file": "regex/themes/tactical/Worldkit-Cognition-Tactical-Opened.json",
+      "group": "Tactical Glass Telemetry look",
+      "description": "",
+      "size": 841
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Tactical Row",
+      "file": "regex/themes/tactical/Worldkit-Cognition-Tactical-Row.json",
+      "group": "Tactical Glass Telemetry look",
+      "description": "",
+      "size": 940
     },
     {
       "type": "regex",

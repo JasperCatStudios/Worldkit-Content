@@ -1,0 +1,17 @@
+{
+  "id": "c128d3e7-95cf-47d2-a3ff-c44f947eb6ec",
+  "scriptName": "Worldkit - Cognition Parchment Row",
+  "findRegex": "/-?[ \\t]{0,8}COGROW:\\s{0,8}([^|\\n<]{1,120}?)\\s{0,8}\\|\\s{0,8}([^\\n<]{1,800}?)\\s{0,8}\\|\\s{0,8}REF:\\s{0,8}(\\d{1,4})\\s{0,8}(?=\\n|$|<)/gi",
+  "replaceString": "<div style=\"display:flex;align-items:flex-start;gap:6px;background:#ece0c8;border:1px solid #7a5c3c;border-left:3px solid #7a5c3c;border-radius:4px;padding:4px 8px;margin-bottom:4px;font-family:'Crimson Pro','Georgia',serif;font-size:.92em;line-height:1.4;color:#2c1d11;\"><span style=\"flex:1;min-width:0;overflow-wrap:anywhere;\"><span style=\"color:#8c2d19;font-weight:700;\">$1</span> $2</span><span class=\"snpc-cog-undo\" data-cog-ref=\"$3\"></span></div>",
+  "trimStrings": [],
+  "placement": [
+    2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+}

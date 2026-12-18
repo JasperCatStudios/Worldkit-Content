@@ -1,0 +1,17 @@
+{
+  "id": "f93956d8-ec01-4ae0-ade6-2530639a76ef",
+  "scriptName": "Worldkit - Cognition Parchment Note",
+  "findRegex": "/-?[ \\t]{0,8}COGNOTE:\\s{0,8}([^\\n<]{1,800}?)\\s{0,8}\\|\\s{0,8}REF:\\s{0,8}(\\d{1,4})\\s{0,8}(?=\\n|$|<)/gi",
+  "replaceString": "<div style=\"display:flex;align-items:flex-start;gap:6px;background:#ece0c8;border:1px solid #7a5c3c;border-left:3px solid #7a5c3c;border-radius:4px;padding:4px 8px;margin-bottom:4px;font-family:'Crimson Pro','Georgia',serif;font-size:.92em;line-height:1.4;color:#2c1d11;\"><span style=\"flex:1;min-width:0;overflow-wrap:anywhere;\">$1</span><span class=\"snpc-cog-undo\" data-cog-ref=\"$2\"></span></div>",
+  "trimStrings": [],
+  "placement": [
+    2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+}

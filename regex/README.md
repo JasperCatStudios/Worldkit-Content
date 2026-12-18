@@ -14,6 +14,7 @@ This is the look chosen by **Default - Freaky Frankenstein** in a tracker's Look
 | `vitals/` | Vitals Frame, Vitals Bars, Vitals Context Saver | The menu row, then health, hunger, energy and mood bars |
 | `inventory/` | Inventory Frame (Menu Gold), Inventory Person, Inventory Item, Inventory Context Saver | The panel, a header with money and item count per person, and a row per item |
 | `internal-states/` | Frame, four section menus, Collapse Spacing, six Tidy scripts, Context Saver | The navy header, the collapsed menu rows (teal agendas, locations, factions and bonds; purple quests, Chekhov, thoughts and the GM notebook; orange world sim and physics; pink body scale), a tidy-up of the gaps between rows, and the Tidy scripts that put each line in its own row (see below) |
+| `cognition/` | Cognition Frame, Closed, Opened, Groups, Row, Note | The Cognition tracker under a reply: a purple card, a coloured line per group (green for loops closed that turn, gold for loops opened, blue for the rest) and a row per thing kept |
 
 The lines they match, for reference:
 
@@ -21,6 +22,12 @@ The lines they match, for reference:
     - <b>Ana</b> | HEALTH: 55 | HUNGER: 20 | MOOD: Anxious | MOODLEVEL: 60 | ENERGY: 70 | NOTE: health -25
     - <b>Ana</b> | MONEY: 230 | UNIT: Gold | ITEMS: 2 | NOTE: +30 Gold, +Healing Potion
     - ITEM: Iron Sword | QTY: 1 | KIND: Weapon | NOTE: Chipped near the hilt
+    <details><summary>COGNITION</summary>
+    - COGGROUP: Closed this turn | KIND: closed | COUNT: 1
+    - COGROW: Ichigo | called Orihime on speaker | REF: 0
+    - COGNOTE: Reina asked Ichigo to call Orihime: kept | REF: 1
+
+The Cognition block is drawn by the extension, never written by the story model. `KIND` is one of closed, loop, memory, event, knowledge, views, moment or story. A row with no one in front is a `COGNOTE`. `REF` is the row's number; the Row and Note scripts leave an empty `<span class="snpc-cog-undo" data-cog-ref="...">` where the extension puts that row's undo button, so a script of your own keeps the undo buttons if it keeps that span. Cognition needs no context saver, since its block is never in the message text.
 
 `DESIRE` is optional and its bar hides when it is missing. `MONEY` is `--` when money tracking is off. A vital that is switched off shows `--` and an empty bar.
 
@@ -42,15 +49,15 @@ The Freaky Frankenstein menu scripts (`FF5 UI - ...`) are that preset's own and 
 
 ## Your own look (Custom)
 
-The Look menu has **Custom (my own regexes)** for people who write their own. It runs only the scripts in SillyTavern's Regex menu whose name starts with `Custom - ` (the prefix can be changed in the Look menu), **even if they are switched off there**. Keep them switched off and they cannot touch the Default look or your chats, while Worldkit still draws them. With Custom picked, SillyTavern's other regexes (the Freaky Frankenstein set) and the built-in default stay out of the way, so it is only yours. Every `Custom - ` script runs on every tracker's block, in list order, so write each find regex to match only the block you mean (the line formats are above). Picking Custom picks it for Internal States, Bonds, Vitals and Inventory together; pick Default again to go back, nothing is lost.
+The Look menu has **Custom (my own regexes)** for people who write their own. It runs only the scripts in SillyTavern's Regex menu whose name starts with `Custom - ` (the prefix can be changed in the Look menu), **even if they are switched off there**. Keep them switched off and they cannot touch the Default look or your chats, while Worldkit still draws them. With Custom picked, SillyTavern's other regexes (the Freaky Frankenstein set) and the built-in default stay out of the way, so it is only yours. Every `Custom - ` script runs on every tracker's block, in list order, so write each find regex to match only the block you mean (the line formats are above). Picking Custom picks it for Internal States, Bonds, Vitals, Inventory and Cognition together; pick Default again to go back, nothing is lost.
 
 ## Looks (`themes/`)
 
-Three complete looks for the Bond, Vitals and Inventory blocks, and for Internal States: **Cozy Parchment**, **Persona HUD** and **Tactical Glass Telemetry**. Each has its own folder:
+Three complete looks for the Bond, Vitals, Inventory and Cognition blocks, and for Internal States: **Cozy Parchment**, **Persona HUD** and **Tactical Glass Telemetry**. Each has its own folder:
 
-- `themes/<look>/Worldkit-<Tracker>-<Look>-*.json` regex scripts. Import every file in the look's folder and keep them enabled. Each tracker has a *Frame* script that turns the block's `<details>` into the card, and line scripts that turn each line into a row (Bonds has a Positive and a Negative one; Inventory has Person and Item; Internal States has the six Tidy scripts described above). Use one look at a time, and do not run it together with the default scripts above.
+- `themes/<look>/Worldkit-<Tracker>-<Look>-*.json` regex scripts. Import every file in the look's folder and keep them enabled. Each tracker has a *Frame* script that turns the block's `<details>` into the card, and line scripts that turn each line into a row (Bonds has a Positive and a Negative one; Inventory has Person and Item; Cognition has Closed, Opened and Groups for the group lines and Row and Note for the rows; Internal States has the six Tidy scripts described above). Use one look at a time, and do not run it together with the default scripts above.
 - `themes/<look>/Worldkit-Internal-States-<look>-template.html` the Internal States template for that look. It is inline-styled HTML, so it needs no regex: paste it over the template part of the Internal States instructions (Prompts, Tracker prompts). Every entry (each NPC under Agendas, Locations and Internal Thoughts, each character under Body Scale) is its own line ending in `<br>`, repeating the example line once per entry.
 
-You do not have to import anything to use these: in the extension, the **Look** choice at the top of the Internal States, Bonds, Vitals and Inventory menus applies the same looks itself, and picking one picks it for all four so they match. The files are for people who prefer regexes, or use the blocks outside the extension. They are generated from the extension's own definitions (`tools/export-theme-regexes.mjs` in the extension), so the two cannot drift apart.
+You do not have to import anything to use these: in the extension, the **Look** choice at the top of the Internal States, Bonds, Vitals and Inventory menus, and in Cognition's Reading the story box, applies the same looks itself, and picking one picks it for all of them so they match. The files are for people who prefer regexes, or use the blocks outside the extension. They are generated from the extension's own definitions (`tools/export-theme-regexes.mjs` in the extension), so the two cannot drift apart.
 
 The looks use the Anton, Crimson Pro, Inter and JetBrains Mono fonts from Google Fonts and fall back to system fonts without them. The Bonds looks keep Worldkit's own bond lines (Affection, Trust, Respect, Desire, Level); only the visual style was taken from the mock-ups.

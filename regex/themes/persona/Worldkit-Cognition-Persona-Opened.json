@@ -1,0 +1,17 @@
+{
+  "id": "6bbc5ea0-bcbb-44d7-a98b-8e58031f2215",
+  "scriptName": "Worldkit - Cognition Persona Opened",
+  "findRegex": "/-?[ \\t]{0,8}COGGROUP:\\s{0,8}([^|\\n<]{1,60}?)\\s{0,8}\\|\\s{0,8}KIND:\\s{0,8}(loop)\\s{0,8}\\|\\s{0,8}COUNT:\\s{0,8}(\\d{1,4})\\s{0,8}(?=\\n|$|<)/gi",
+  "replaceString": "<div style=\"margin:8px 0 4px;\"><span style=\"font-family:'Anton',sans-serif;letter-spacing:.8px;font-size:.9em;background:#ffea00;color:#0d0d10;padding:1px 10px;transform:skewX(-8deg);display:inline-block;\"><span style=\"display:inline-block;transform:skewX(8deg);\">$1 <span style=\"opacity:.7;\">$3</span></span></span></div>",
+  "trimStrings": [],
+  "placement": [
+    2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+}

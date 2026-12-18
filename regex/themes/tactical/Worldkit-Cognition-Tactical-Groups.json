@@ -1,0 +1,17 @@
+{
+  "id": "5c4cbd33-2330-4116-a10d-05cf4700612d",
+  "scriptName": "Worldkit - Cognition Tactical Groups",
+  "findRegex": "/-?[ \\t]{0,8}COGGROUP:\\s{0,8}([^|\\n<]{1,60}?)\\s{0,8}\\|\\s{0,8}KIND:\\s{0,8}(memory|event|knowledge|views|moment|story)\\s{0,8}\\|\\s{0,8}COUNT:\\s{0,8}(\\d{1,4})\\s{0,8}(?=\\n|$|<)/gi",
+  "replaceString": "<div style=\"display:flex;align-items:center;gap:6px;margin:8px 0 4px;font-family:'JetBrains Mono',monospace;font-size:.72em;letter-spacing:.08em;text-transform:uppercase;color:#38bdf8;\"><span>$1</span><span style=\"background:rgba(56,189,248,.14);border:1px solid rgba(56,189,248,.35);border-radius:999px;padding:0 7px;\">$3</span></div>",
+  "trimStrings": [],
+  "placement": [
+    2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+}

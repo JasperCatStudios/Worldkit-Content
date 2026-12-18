@@ -1,0 +1,17 @@
+{
+  "id": "0d1b4063-3a16-4f52-a34e-e4a8a2d84dce",
+  "scriptName": "Worldkit - Cognition Persona Row",
+  "findRegex": "/-?[ \\t]{0,8}COGROW:\\s{0,8}([^|\\n<]{1,120}?)\\s{0,8}\\|\\s{0,8}([^\\n<]{1,800}?)\\s{0,8}\\|\\s{0,8}REF:\\s{0,8}(\\d{1,4})\\s{0,8}(?=\\n|$|<)/gi",
+  "replaceString": "<div style=\"display:flex;align-items:flex-start;gap:6px;background:#17171c;border:1px solid #3f3f46;border-left:4px solid #ffffff;padding:4px 8px;margin-bottom:4px;font-family:'Inter',sans-serif;font-size:.8em;line-height:1.45;color:#ffffff;\"><span style=\"flex:1;min-width:0;overflow-wrap:anywhere;\"><span style=\"color:#ffea00;font-weight:800;\">$1</span> $2</span><span class=\"snpc-cog-undo\" data-cog-ref=\"$3\"></span></div>",
+  "trimStrings": [],
+  "placement": [
+    2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+}
