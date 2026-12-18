@@ -70,14 +70,21 @@
       "name": "Activity sounds",
       "file": "sounds/activities/map.json",
       "description": "88 sounds (8 loops), with a map for the Sound module. Optional.",
-      "size": 1877131
+      "size": 1877136
     },
     {
       "type": "sounds",
       "name": "Common sounds",
       "file": "sounds/common/map.json",
       "description": "99 sounds (20 loops), with a map for the Sound module. Optional.",
-      "size": 10067731
+      "size": 10068687
+    },
+    {
+      "type": "sounds",
+      "name": "Sound effects library",
+      "file": "sounds/effects/map.json",
+      "description": "200 sounds (0 loops), with a map for the Sound module. Optional.",
+      "size": 14473902
     },
     {
       "type": "regex",
@@ -954,7 +961,7 @@
       "name": "Selfie Character Sheet Qwen21 Fast",
       "file": "workflows/selfie-character-sheet-qwen21-fast.workflow.json",
       "description": "A ComfyUI workflow for the Phone. Copy it, then paste it into the Phone's ComfyUI workflow box.",
-      "size": 28500
+      "size": 28923
     },
     {
       "type": "workflow",

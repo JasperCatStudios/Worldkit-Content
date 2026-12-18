@@ -96,6 +96,8 @@ Things to know:
 
 The audio was generated with ElevenLabs Sound Effects v3 under the author's own paid plan; see `sounds/common/LICENSE-SOUNDS.md` before reusing the files elsewhere.
 
+`sounds/effects/` is a library of 200 one-shot sounds (300 files, about 15 MB) in categories: Animals, Bleach, Cloth, Combat and Impacts, Doors, Fire Emblem, Guns, Human, Kitchen, Phones and Shops, Resident Evil, Vehicles, Weather and Nature. When you press Import on it in the Content Kit you pick all of them or only some categories; they are added on top of your current sound map, and the story model is told the names you picked. More sounds cost more tokens per reply. See `sounds/effects/LICENSE-SOUNDS.md`.
+
 ## Sharing your own
 
 - **A world:** Combat, Settings, World types, **Export** on a custom world gives a `.json` file anyone can import with **Import a world type file**.

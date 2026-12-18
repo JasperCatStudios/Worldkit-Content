@@ -1,0 +1,1508 @@
+{
+  "format": "worldkit-sounds",
+  "version": 1,
+  "name": "Sound effects library",
+  "selectable": true,
+  "sounds": {
+    "dog_bark": {
+      "files": [
+        "audio/animals/dog_bark.mp3",
+        "audio/animals/dog_bark_02.mp3",
+        "audio/animals/dog_bark_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Animals"
+    },
+    "dog_bark_large": {
+      "files": [
+        "audio/animals/dog_bark_large.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Animals"
+    },
+    "dog_bark_small": {
+      "files": [
+        "audio/animals/dog_bark_small.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Animals"
+    },
+    "dog_whimper": {
+      "files": [
+        "audio/animals/dog_whimper.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Animals"
+    },
+    "fish_flopping": {
+      "files": [
+        "audio/animals/fish_flopping.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Animals"
+    },
+    "fish_splash": {
+      "files": [
+        "audio/animals/fish_splash.mp3",
+        "audio/animals/fish_splash_02.mp3",
+        "audio/animals/fish_splash_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Animals"
+    },
+    "fish_splashing_hooked": {
+      "files": [
+        "audio/animals/fish_splashing_hooked.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Animals"
+    },
+    "horse_neigh": {
+      "files": [
+        "audio/animals/horse_neigh.mp3",
+        "audio/animals/horse_neigh_02.mp3",
+        "audio/animals/horse_neigh_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Animals"
+    },
+    "horse_running": {
+      "files": [
+        "audio/animals/horse_running.mp3",
+        "audio/animals/horse_running_02.mp3",
+        "audio/animals/horse_running_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Animals"
+    },
+    "horse_snort": {
+      "files": [
+        "audio/animals/horse_snort.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Animals"
+    },
+    "horse_trot_cobblestone": {
+      "files": [
+        "audio/animals/horse_trot_cobblestone.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Animals"
+    },
+    "horse_walking": {
+      "files": [
+        "audio/animals/horse_walking.mp3",
+        "audio/animals/horse_walking_02.mp3",
+        "audio/animals/horse_walking_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Animals"
+    },
+    "horse_walking_grass": {
+      "files": [
+        "audio/animals/horse_walking_grass.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Animals"
+    },
+    "wolf_growl": {
+      "files": [
+        "audio/animals/wolf_growl.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Animals"
+    },
+    "wolf_howl": {
+      "files": [
+        "audio/animals/wolf_howl.mp3",
+        "audio/animals/wolf_howl_02.mp3",
+        "audio/animals/wolf_howl_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Animals"
+    },
+    "wolf_pack_howl": {
+      "files": [
+        "audio/animals/wolf_pack_howl.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Animals"
+    },
+    "blade_release_transform": {
+      "files": [
+        "audio/bleach-rp/blade_release_transform.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Bleach"
+    },
+    "chains_rattling": {
+      "files": [
+        "audio/bleach-rp/chains_rattling.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Bleach"
+    },
+    "dimension_rip": {
+      "files": [
+        "audio/bleach-rp/dimension_rip.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Bleach"
+    },
+    "energy_blast_charge": {
+      "files": [
+        "audio/bleach-rp/energy_blast_charge.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Bleach"
+    },
+    "energy_blast_fire": {
+      "files": [
+        "audio/bleach-rp/energy_blast_fire.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Bleach"
+    },
+    "energy_slash_wave": {
+      "files": [
+        "audio/bleach-rp/energy_slash_wave.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Bleach"
+    },
+    "final_release_explosion": {
+      "files": [
+        "audio/bleach-rp/final_release_explosion.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Bleach"
+    },
+    "fire_blade_ignite": {
+      "files": [
+        "audio/bleach-rp/fire_blade_ignite.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Bleach"
+    },
+    "flash_step": {
+      "files": [
+        "audio/bleach-rp/flash_step.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Bleach"
+    },
+    "giant_monster_roar": {
+      "files": [
+        "audio/bleach-rp/giant_monster_roar.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Bleach"
+    },
+    "ice_blade_freeze": {
+      "files": [
+        "audio/bleach-rp/ice_blade_freeze.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Bleach"
+    },
+    "kido_spell_cast": {
+      "files": [
+        "audio/bleach-rp/kido_spell_cast.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Bleach"
+    },
+    "mask_crack": {
+      "files": [
+        "audio/bleach-rp/mask_crack.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Bleach"
+    },
+    "monster_screech_distant": {
+      "files": [
+        "audio/bleach-rp/monster_screech_distant.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Bleach"
+    },
+    "rubble_impact": {
+      "files": [
+        "audio/bleach-rp/rubble_impact.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Bleach"
+    },
+    "soul_butterfly": {
+      "files": [
+        "audio/bleach-rp/soul_butterfly.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Bleach"
+    },
+    "spiritual_pressure_crushing": {
+      "files": [
+        "audio/bleach-rp/spiritual_pressure_crushing.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Bleach"
+    },
+    "spiritual_pressure_surge": {
+      "files": [
+        "audio/bleach-rp/spiritual_pressure_surge.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Bleach"
+    },
+    "cloth_blanket": {
+      "files": [
+        "audio/cloth/cloth_blanket.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Cloth"
+    },
+    "cloth_cape_wind": {
+      "files": [
+        "audio/cloth/cloth_cape_wind.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Cloth"
+    },
+    "cloth_curtain": {
+      "files": [
+        "audio/cloth/cloth_curtain.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Cloth"
+    },
+    "cloth_denim": {
+      "files": [
+        "audio/cloth/cloth_denim.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Cloth"
+    },
+    "cloth_fast_movement": {
+      "files": [
+        "audio/cloth/cloth_fast_movement.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Cloth"
+    },
+    "cloth_flap": {
+      "files": [
+        "audio/cloth/cloth_flap.mp3",
+        "audio/cloth/cloth_flap_02.mp3",
+        "audio/cloth/cloth_flap_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Cloth"
+    },
+    "cloth_leather": {
+      "files": [
+        "audio/cloth/cloth_leather.mp3",
+        "audio/cloth/cloth_leather_02.mp3",
+        "audio/cloth/cloth_leather_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Cloth"
+    },
+    "cloth_nylon": {
+      "files": [
+        "audio/cloth/cloth_nylon.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Cloth"
+    },
+    "cloth_rustle_heavy_coat": {
+      "files": [
+        "audio/cloth/cloth_rustle_heavy_coat.mp3",
+        "audio/cloth/cloth_rustle_heavy_coat_02.mp3",
+        "audio/cloth/cloth_rustle_heavy_coat_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Cloth"
+    },
+    "cloth_rustle_light": {
+      "files": [
+        "audio/cloth/cloth_rustle_light.mp3",
+        "audio/cloth/cloth_rustle_light_02.mp3",
+        "audio/cloth/cloth_rustle_light_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Cloth"
+    },
+    "cloth_tear": {
+      "files": [
+        "audio/cloth/cloth_tear.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Cloth"
+    },
+    "cloth_zipper": {
+      "files": [
+        "audio/cloth/cloth_zipper.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Cloth"
+    },
+    "body_fall": {
+      "files": [
+        "audio/combat-and-impacts/body_fall.mp3",
+        "audio/combat-and-impacts/body_fall_02.mp3",
+        "audio/combat-and-impacts/body_fall_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Combat and Impacts"
+    },
+    "body_fall_stairs": {
+      "files": [
+        "audio/combat-and-impacts/body_fall_stairs.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Combat and Impacts"
+    },
+    "falling_whoosh": {
+      "files": [
+        "audio/combat-and-impacts/falling_whoosh.mp3",
+        "audio/combat-and-impacts/falling_whoosh_02.mp3",
+        "audio/combat-and-impacts/falling_whoosh_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Combat and Impacts"
+    },
+    "object_fall_shatter": {
+      "files": [
+        "audio/combat-and-impacts/object_fall_shatter.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Combat and Impacts"
+    },
+    "punch_hit": {
+      "files": [
+        "audio/combat-and-impacts/punch_hit.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Combat and Impacts"
+    },
+    "sword_clash": {
+      "files": [
+        "audio/combat-and-impacts/sword_clash.mp3",
+        "audio/combat-and-impacts/sword_clash_02.mp3",
+        "audio/combat-and-impacts/sword_clash_03.mp3",
+        "audio/combat-and-impacts/sword_clash_04.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Combat and Impacts"
+    },
+    "sword_draw": {
+      "files": [
+        "audio/combat-and-impacts/sword_draw.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Combat and Impacts"
+    },
+    "sword_fight": {
+      "files": [
+        "audio/combat-and-impacts/sword_fight.mp3",
+        "audio/combat-and-impacts/sword_fight_02.mp3",
+        "audio/combat-and-impacts/sword_fight_03.mp3",
+        "audio/combat-and-impacts/sword_fight_04.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Combat and Impacts"
+    },
+    "sword_on_shield": {
+      "files": [
+        "audio/combat-and-impacts/sword_on_shield.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Combat and Impacts"
+    },
+    "sword_swing": {
+      "files": [
+        "audio/combat-and-impacts/sword_swing.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Combat and Impacts"
+    },
+    "door_creak": {
+      "files": [
+        "audio/doors/door_creak.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Doors"
+    },
+    "door_knock": {
+      "files": [
+        "audio/doors/door_knock.mp3",
+        "audio/doors/door_knock_02.mp3",
+        "audio/doors/door_knock_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Doors"
+    },
+    "door_knock_metal": {
+      "files": [
+        "audio/doors/door_knock_metal.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Doors"
+    },
+    "door_knock_soft": {
+      "files": [
+        "audio/doors/door_knock_soft.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Doors"
+    },
+    "door_knock_urgent": {
+      "files": [
+        "audio/doors/door_knock_urgent.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Doors"
+    },
+    "door_slam": {
+      "files": [
+        "audio/doors/door_slam.mp3",
+        "audio/doors/door_slam_02.mp3",
+        "audio/doors/door_slam_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Doors"
+    },
+    "door_slam_metal": {
+      "files": [
+        "audio/doors/door_slam_metal.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Doors"
+    },
+    "doorbell": {
+      "files": [
+        "audio/doors/doorbell.mp3",
+        "audio/doors/doorbell_02.mp3",
+        "audio/doors/doorbell_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Doors"
+    },
+    "doorbell_buzzer": {
+      "files": [
+        "audio/doors/doorbell_buzzer.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Doors"
+    },
+    "doorbell_chime": {
+      "files": [
+        "audio/doors/doorbell_chime.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Doors"
+    },
+    "screen_door_slam": {
+      "files": [
+        "audio/doors/screen_door_slam.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Doors"
+    },
+    "shop_door_bell": {
+      "files": [
+        "audio/doors/shop_door_bell.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Doors"
+    },
+    "armor_walk": {
+      "files": [
+        "audio/fire-emblem-rp/armor_walk.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Fire Emblem"
+    },
+    "army_marching": {
+      "files": [
+        "audio/fire-emblem-rp/army_marching.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Fire Emblem"
+    },
+    "arrow_hit": {
+      "files": [
+        "audio/fire-emblem-rp/arrow_hit.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Fire Emblem"
+    },
+    "arrow_volley": {
+      "files": [
+        "audio/fire-emblem-rp/arrow_volley.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Fire Emblem"
+    },
+    "battle_axe_hit": {
+      "files": [
+        "audio/fire-emblem-rp/battle_axe_hit.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Fire Emblem"
+    },
+    "battlefield_ambience": {
+      "files": [
+        "audio/fire-emblem-rp/battlefield_ambience.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Fire Emblem"
+    },
+    "bow_draw_fire": {
+      "files": [
+        "audio/fire-emblem-rp/bow_draw_fire.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Fire Emblem"
+    },
+    "castle_gate": {
+      "files": [
+        "audio/fire-emblem-rp/castle_gate.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Fire Emblem"
+    },
+    "critical_hit": {
+      "files": [
+        "audio/fire-emblem-rp/critical_hit.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Fire Emblem"
+    },
+    "dark_magic": {
+      "files": [
+        "audio/fire-emblem-rp/dark_magic.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Fire Emblem"
+    },
+    "dragon_roar": {
+      "files": [
+        "audio/fire-emblem-rp/dragon_roar.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Fire Emblem"
+    },
+    "dragon_transform": {
+      "files": [
+        "audio/fire-emblem-rp/dragon_transform.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Fire Emblem"
+    },
+    "fire_magic": {
+      "files": [
+        "audio/fire-emblem-rp/fire_magic.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Fire Emblem"
+    },
+    "healing_staff": {
+      "files": [
+        "audio/fire-emblem-rp/healing_staff.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Fire Emblem"
+    },
+    "lance_thrust": {
+      "files": [
+        "audio/fire-emblem-rp/lance_thrust.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Fire Emblem"
+    },
+    "pegasus_takeoff": {
+      "files": [
+        "audio/fire-emblem-rp/pegasus_takeoff.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Fire Emblem"
+    },
+    "tavern_ambience": {
+      "files": [
+        "audio/fire-emblem-rp/tavern_ambience.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Fire Emblem"
+    },
+    "thunder_magic": {
+      "files": [
+        "audio/fire-emblem-rp/thunder_magic.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Fire Emblem"
+    },
+    "treasure_chest": {
+      "files": [
+        "audio/fire-emblem-rp/treasure_chest.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Fire Emblem"
+    },
+    "war_horn": {
+      "files": [
+        "audio/fire-emblem-rp/war_horn.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Fire Emblem"
+    },
+    "warp_teleport": {
+      "files": [
+        "audio/fire-emblem-rp/warp_teleport.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Fire Emblem"
+    },
+    "weapon_break": {
+      "files": [
+        "audio/fire-emblem-rp/weapon_break.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Fire Emblem"
+    },
+    "wind_magic": {
+      "files": [
+        "audio/fire-emblem-rp/wind_magic.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Fire Emblem"
+    },
+    "wyvern_wings": {
+      "files": [
+        "audio/fire-emblem-rp/wyvern_wings.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Fire Emblem"
+    },
+    "assault_rifle_burst": {
+      "files": [
+        "audio/guns/assault_rifle_burst.mp3",
+        "audio/guns/assault_rifle_burst_02.mp3",
+        "audio/guns/assault_rifle_burst_03.mp3",
+        "audio/guns/assault_rifle_burst_04.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Guns"
+    },
+    "bullet_ricochet": {
+      "files": [
+        "audio/guns/bullet_ricochet.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Guns"
+    },
+    "gun_cock": {
+      "files": [
+        "audio/guns/gun_cock.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Guns"
+    },
+    "gun_empty_click": {
+      "files": [
+        "audio/guns/gun_empty_click.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Guns"
+    },
+    "gun_reload": {
+      "files": [
+        "audio/guns/gun_reload.mp3",
+        "audio/guns/gun_reload_02.mp3",
+        "audio/guns/gun_reload_03.mp3",
+        "audio/guns/gun_reload_04.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Guns"
+    },
+    "gunshot_distant": {
+      "files": [
+        "audio/guns/gunshot_distant.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Guns"
+    },
+    "lever_action_rifle": {
+      "files": [
+        "audio/guns/lever_action_rifle.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Guns"
+    },
+    "machine_gun_fire": {
+      "files": [
+        "audio/guns/machine_gun_fire.mp3",
+        "audio/guns/machine_gun_fire_02.mp3",
+        "audio/guns/machine_gun_fire_03.mp3",
+        "audio/guns/machine_gun_fire_04.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Guns"
+    },
+    "musket_shot": {
+      "files": [
+        "audio/guns/musket_shot.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Guns"
+    },
+    "pistol_shot": {
+      "files": [
+        "audio/guns/pistol_shot.mp3",
+        "audio/guns/pistol_shot_02.mp3",
+        "audio/guns/pistol_shot_03.mp3",
+        "audio/guns/pistol_shot_04.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Guns"
+    },
+    "revolver_shot": {
+      "files": [
+        "audio/guns/revolver_shot.mp3",
+        "audio/guns/revolver_shot_02.mp3",
+        "audio/guns/revolver_shot_03.mp3",
+        "audio/guns/revolver_shot_04.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Guns"
+    },
+    "shells_dropping": {
+      "files": [
+        "audio/guns/shells_dropping.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Guns"
+    },
+    "shotgun_blast_pump": {
+      "files": [
+        "audio/guns/shotgun_blast_pump.mp3",
+        "audio/guns/shotgun_blast_pump_02.mp3",
+        "audio/guns/shotgun_blast_pump_03.mp3",
+        "audio/guns/shotgun_blast_pump_04.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Guns"
+    },
+    "silenced_pistol": {
+      "files": [
+        "audio/guns/silenced_pistol.mp3",
+        "audio/guns/silenced_pistol_02.mp3",
+        "audio/guns/silenced_pistol_03.mp3",
+        "audio/guns/silenced_pistol_04.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Guns"
+    },
+    "sniper_rifle_shot": {
+      "files": [
+        "audio/guns/sniper_rifle_shot.mp3",
+        "audio/guns/sniper_rifle_shot_02.mp3",
+        "audio/guns/sniper_rifle_shot_03.mp3",
+        "audio/guns/sniper_rifle_shot_04.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Guns"
+    },
+    "submachine_gun": {
+      "files": [
+        "audio/guns/submachine_gun.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Guns"
+    },
+    "crowd_booing": {
+      "files": [
+        "audio/human/crowd_booing.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Human"
+    },
+    "crowd_cheering": {
+      "files": [
+        "audio/human/crowd_cheering.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Human"
+    },
+    "crowd_noise": {
+      "files": [
+        "audio/human/crowd_noise.mp3",
+        "audio/human/crowd_noise_02.mp3",
+        "audio/human/crowd_noise_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Human"
+    },
+    "crowd_panic": {
+      "files": [
+        "audio/human/crowd_panic.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Human"
+    },
+    "crowd_restaurant": {
+      "files": [
+        "audio/human/crowd_restaurant.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Human"
+    },
+    "groan_female": {
+      "files": [
+        "audio/human/groan_female.mp3",
+        "audio/human/groan_female_02.mp3",
+        "audio/human/groan_female_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Human"
+    },
+    "groan_female_annoyed": {
+      "files": [
+        "audio/human/groan_female_annoyed.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Human"
+    },
+    "groan_female_effort": {
+      "files": [
+        "audio/human/groan_female_effort.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Human"
+    },
+    "groan_male": {
+      "files": [
+        "audio/human/groan_male.mp3",
+        "audio/human/groan_male_02.mp3",
+        "audio/human/groan_male_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Human"
+    },
+    "groan_male_annoyed": {
+      "files": [
+        "audio/human/groan_male_annoyed.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Human"
+    },
+    "groan_male_effort": {
+      "files": [
+        "audio/human/groan_male_effort.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Human"
+    },
+    "scream_female": {
+      "files": [
+        "audio/human/scream_female.mp3",
+        "audio/human/scream_female_02.mp3",
+        "audio/human/scream_female_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Human"
+    },
+    "scream_female_distant": {
+      "files": [
+        "audio/human/scream_female_distant.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Human"
+    },
+    "scream_female_pain": {
+      "files": [
+        "audio/human/scream_female_pain.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Human"
+    },
+    "scream_male": {
+      "files": [
+        "audio/human/scream_male.mp3",
+        "audio/human/scream_male_02.mp3",
+        "audio/human/scream_male_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Human"
+    },
+    "scream_male_distant": {
+      "files": [
+        "audio/human/scream_male_distant.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Human"
+    },
+    "scream_male_pain": {
+      "files": [
+        "audio/human/scream_male_pain.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Human"
+    },
+    "sigh_female": {
+      "files": [
+        "audio/human/sigh_female.mp3",
+        "audio/human/sigh_female_02.mp3",
+        "audio/human/sigh_female_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Human"
+    },
+    "sigh_female_relief": {
+      "files": [
+        "audio/human/sigh_female_relief.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Human"
+    },
+    "sigh_male": {
+      "files": [
+        "audio/human/sigh_male.mp3",
+        "audio/human/sigh_male_02.mp3",
+        "audio/human/sigh_male_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Human"
+    },
+    "sigh_male_relief": {
+      "files": [
+        "audio/human/sigh_male_relief.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Human"
+    },
+    "chopping_food": {
+      "files": [
+        "audio/kitchen/chopping_food.mp3",
+        "audio/kitchen/chopping_food_02.mp3",
+        "audio/kitchen/chopping_food_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Kitchen"
+    },
+    "chopping_food_slow": {
+      "files": [
+        "audio/kitchen/chopping_food_slow.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Kitchen"
+    },
+    "chopping_meat_cleaver": {
+      "files": [
+        "audio/kitchen/chopping_meat_cleaver.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Kitchen"
+    },
+    "food_sizzle_drop_in": {
+      "files": [
+        "audio/kitchen/food_sizzle_drop_in.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Kitchen"
+    },
+    "food_sizzling": {
+      "files": [
+        "audio/kitchen/food_sizzling.mp3",
+        "audio/kitchen/food_sizzling_02.mp3",
+        "audio/kitchen/food_sizzling_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Kitchen"
+    },
+    "food_sizzling_grill": {
+      "files": [
+        "audio/kitchen/food_sizzling_grill.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Kitchen"
+    },
+    "cash_register": {
+      "files": [
+        "audio/phones-and-shops/cash_register.mp3",
+        "audio/phones-and-shops/cash_register_02.mp3",
+        "audio/phones-and-shops/cash_register_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Phones and Shops"
+    },
+    "cash_register_beep": {
+      "files": [
+        "audio/phones-and-shops/cash_register_beep.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Phones and Shops"
+    },
+    "cash_register_receipt": {
+      "files": [
+        "audio/phones-and-shops/cash_register_receipt.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Phones and Shops"
+    },
+    "cell_phone_ring": {
+      "files": [
+        "audio/phones-and-shops/cell_phone_ring.mp3",
+        "audio/phones-and-shops/cell_phone_ring_02.mp3",
+        "audio/phones-and-shops/cell_phone_ring_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Phones and Shops"
+    },
+    "cell_phone_ring_marimba": {
+      "files": [
+        "audio/phones-and-shops/cell_phone_ring_marimba.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Phones and Shops"
+    },
+    "cell_phone_vibrate": {
+      "files": [
+        "audio/phones-and-shops/cell_phone_vibrate.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Phones and Shops"
+    },
+    "coins_counter": {
+      "files": [
+        "audio/phones-and-shops/coins_counter.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Phones and Shops"
+    },
+    "payphone_coin": {
+      "files": [
+        "audio/phones-and-shops/payphone_coin.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Phones and Shops"
+    },
+    "payphone_hangup": {
+      "files": [
+        "audio/phones-and-shops/payphone_hangup.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Phones and Shops"
+    },
+    "payphone_ring": {
+      "files": [
+        "audio/phones-and-shops/payphone_ring.mp3",
+        "audio/phones-and-shops/payphone_ring_02.mp3",
+        "audio/phones-and-shops/payphone_ring_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Phones and Shops"
+    },
+    "chainsaw_rev": {
+      "files": [
+        "audio/resident-evil-rp/chainsaw_rev.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Resident Evil"
+    },
+    "claws_on_metal": {
+      "files": [
+        "audio/resident-evil-rp/claws_on_metal.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Resident Evil"
+    },
+    "door_banging_monster": {
+      "files": [
+        "audio/resident-evil-rp/door_banging_monster.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Resident Evil"
+    },
+    "flesh_mutation": {
+      "files": [
+        "audio/resident-evil-rp/flesh_mutation.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Resident Evil"
+    },
+    "flickering_light": {
+      "files": [
+        "audio/resident-evil-rp/flickering_light.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Resident Evil"
+    },
+    "glass_dog_crash": {
+      "files": [
+        "audio/resident-evil-rp/glass_dog_crash.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Resident Evil"
+    },
+    "grenade_explosion": {
+      "files": [
+        "audio/resident-evil-rp/grenade_explosion.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Resident Evil"
+    },
+    "heartbeat_fast": {
+      "files": [
+        "audio/resident-evil-rp/heartbeat_fast.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Resident Evil"
+    },
+    "helicopter": {
+      "files": [
+        "audio/resident-evil-rp/helicopter.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Resident Evil"
+    },
+    "herb_and_spray": {
+      "files": [
+        "audio/resident-evil-rp/herb_and_spray.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Resident Evil"
+    },
+    "infected_dog": {
+      "files": [
+        "audio/resident-evil-rp/infected_dog.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Resident Evil"
+    },
+    "key_unlock": {
+      "files": [
+        "audio/resident-evil-rp/key_unlock.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Resident Evil"
+    },
+    "knife_stab": {
+      "files": [
+        "audio/resident-evil-rp/knife_stab.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Resident Evil"
+    },
+    "lab_alarm": {
+      "files": [
+        "audio/resident-evil-rp/lab_alarm.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Resident Evil"
+    },
+    "lab_tank_break": {
+      "files": [
+        "audio/resident-evil-rp/lab_tank_break.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Resident Evil"
+    },
+    "licker_hiss": {
+      "files": [
+        "audio/resident-evil-rp/licker_hiss.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Resident Evil"
+    },
+    "mansion_ambience": {
+      "files": [
+        "audio/resident-evil-rp/mansion_ambience.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Resident Evil"
+    },
+    "mutant_roar": {
+      "files": [
+        "audio/resident-evil-rp/mutant_roar.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Resident Evil"
+    },
+    "puzzle_mechanism": {
+      "files": [
+        "audio/resident-evil-rp/puzzle_mechanism.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Resident Evil"
+    },
+    "radio_static": {
+      "files": [
+        "audio/resident-evil-rp/radio_static.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Resident Evil"
+    },
+    "typewriter_save": {
+      "files": [
+        "audio/resident-evil-rp/typewriter_save.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Resident Evil"
+    },
+    "tyrant_footsteps": {
+      "files": [
+        "audio/resident-evil-rp/tyrant_footsteps.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Resident Evil"
+    },
+    "vent_crawl": {
+      "files": [
+        "audio/resident-evil-rp/vent_crawl.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Resident Evil"
+    },
+    "zombie_attack": {
+      "files": [
+        "audio/resident-evil-rp/zombie_attack.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Resident Evil"
+    },
+    "zombie_eating": {
+      "files": [
+        "audio/resident-evil-rp/zombie_eating.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Resident Evil"
+    },
+    "zombie_horde": {
+      "files": [
+        "audio/resident-evil-rp/zombie_horde.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Resident Evil"
+    },
+    "zombie_moan": {
+      "files": [
+        "audio/resident-evil-rp/zombie_moan.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Resident Evil"
+    },
+    "car_door": {
+      "files": [
+        "audio/vehicles/car_door.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Vehicles"
+    },
+    "car_drive_off": {
+      "files": [
+        "audio/vehicles/car_drive_off.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Vehicles"
+    },
+    "car_engine": {
+      "files": [
+        "audio/vehicles/car_engine.mp3",
+        "audio/vehicles/car_engine_02.mp3",
+        "audio/vehicles/car_engine_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Vehicles"
+    },
+    "car_engine_idle": {
+      "files": [
+        "audio/vehicles/car_engine_idle.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Vehicles"
+    },
+    "car_horn": {
+      "files": [
+        "audio/vehicles/car_horn.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Vehicles"
+    },
+    "car_wont_start": {
+      "files": [
+        "audio/vehicles/car_wont_start.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Vehicles"
+    },
+    "police_siren": {
+      "files": [
+        "audio/vehicles/police_siren.mp3",
+        "audio/vehicles/police_siren_02.mp3",
+        "audio/vehicles/police_siren_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Vehicles"
+    },
+    "police_siren_passing": {
+      "files": [
+        "audio/vehicles/police_siren_passing.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Vehicles"
+    },
+    "police_siren_whoop": {
+      "files": [
+        "audio/vehicles/police_siren_whoop.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Vehicles"
+    },
+    "campfire_crackling": {
+      "files": [
+        "audio/weather-and-nature/campfire_crackling.mp3",
+        "audio/weather-and-nature/campfire_crackling_02.mp3",
+        "audio/weather-and-nature/campfire_crackling_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Weather and Nature"
+    },
+    "campfire_extinguish": {
+      "files": [
+        "audio/weather-and-nature/campfire_extinguish.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Weather and Nature"
+    },
+    "campfire_ignite": {
+      "files": [
+        "audio/weather-and-nature/campfire_ignite.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Weather and Nature"
+    },
+    "chopping_wood": {
+      "files": [
+        "audio/weather-and-nature/chopping_wood.mp3",
+        "audio/weather-and-nature/chopping_wood_02.mp3",
+        "audio/weather-and-nature/chopping_wood_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Weather and Nature"
+    },
+    "chopping_wood_single": {
+      "files": [
+        "audio/weather-and-nature/chopping_wood_single.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Weather and Nature"
+    },
+    "footsteps_snow": {
+      "files": [
+        "audio/weather-and-nature/footsteps_snow.mp3",
+        "audio/weather-and-nature/footsteps_snow_02.mp3",
+        "audio/weather-and-nature/footsteps_snow_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Weather and Nature"
+    },
+    "footsteps_snow_running": {
+      "files": [
+        "audio/weather-and-nature/footsteps_snow_running.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Weather and Nature"
+    },
+    "footsteps_snow_slow": {
+      "files": [
+        "audio/weather-and-nature/footsteps_snow_slow.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Weather and Nature"
+    },
+    "lightning_strike": {
+      "files": [
+        "audio/weather-and-nature/lightning_strike.mp3",
+        "audio/weather-and-nature/lightning_strike_02.mp3",
+        "audio/weather-and-nature/lightning_strike_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Weather and Nature"
+    },
+    "lightning_tree_split": {
+      "files": [
+        "audio/weather-and-nature/lightning_tree_split.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Weather and Nature"
+    },
+    "ocean_wave_crash": {
+      "files": [
+        "audio/weather-and-nature/ocean_wave_crash.mp3",
+        "audio/weather-and-nature/ocean_wave_crash_02.mp3",
+        "audio/weather-and-nature/ocean_wave_crash_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Weather and Nature"
+    },
+    "ocean_wave_huge": {
+      "files": [
+        "audio/weather-and-nature/ocean_wave_huge.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Weather and Nature"
+    },
+    "ocean_waves_gentle": {
+      "files": [
+        "audio/weather-and-nature/ocean_waves_gentle.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Weather and Nature"
+    },
+    "rain_steady": {
+      "files": [
+        "audio/weather-and-nature/rain_steady.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Weather and Nature"
+    },
+    "thunder_distant": {
+      "files": [
+        "audio/weather-and-nature/thunder_distant.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Weather and Nature"
+    },
+    "tree_falling": {
+      "files": [
+        "audio/weather-and-nature/tree_falling.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Weather and Nature"
+    },
+    "wind_gust": {
+      "files": [
+        "audio/weather-and-nature/wind_gust.mp3",
+        "audio/weather-and-nature/wind_gust_02.mp3",
+        "audio/weather-and-nature/wind_gust_03.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Weather and Nature"
+    },
+    "wind_gust_trees": {
+      "files": [
+        "audio/weather-and-nature/wind_gust_trees.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Weather and Nature"
+    },
+    "wind_howling": {
+      "files": [
+        "audio/weather-and-nature/wind_howling.mp3"
+      ],
+      "volume": 0.8,
+      "group": "Weather and Nature"
+    }
+  }
+}
