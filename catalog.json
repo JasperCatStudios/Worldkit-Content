@@ -49,7 +49,35 @@
       "name": "Fire Emblem: Three Houses, Academy phase",
       "file": "worlds/fire-emblem-three-houses-academy_system.json",
       "description": "49 characters with combat sheets, their family trees and circles, and the Fire Emblem rules switched on. No portraits, no lorebook.",
-      "size": 153784
+      "size": 153014
+    },
+    {
+      "type": "system",
+      "name": "Fire Emblem: Three Houses, War (Azure Moon)",
+      "file": "worlds/fire-emblem-three-houses-war-azure-moon_system.json",
+      "description": "49 characters with combat sheets, their family trees and circles as Azure Moon has them when the war phase begins, and the Fire Emblem rules switched on. No portraits, no lorebook.",
+      "size": 164407
+    },
+    {
+      "type": "system",
+      "name": "Fire Emblem: Three Houses, War (Crimson Flower)",
+      "file": "worlds/fire-emblem-three-houses-war-crimson-flower_system.json",
+      "description": "49 characters with combat sheets, their family trees and circles as Crimson Flower has them when the war phase begins, and the Fire Emblem rules switched on. No portraits, no lorebook.",
+      "size": 161409
+    },
+    {
+      "type": "system",
+      "name": "Fire Emblem: Three Houses, War (Silver Snow)",
+      "file": "worlds/fire-emblem-three-houses-war-silver-snow_system.json",
+      "description": "49 characters with combat sheets, their family trees and circles as Silver Snow has them when the war phase begins, and the Fire Emblem rules switched on. No portraits, no lorebook.",
+      "size": 162781
+    },
+    {
+      "type": "system",
+      "name": "Fire Emblem: Three Houses, War (Verdant Wind)",
+      "file": "worlds/fire-emblem-three-houses-war-verdant-wind_system.json",
+      "description": "49 characters with combat sheets, their family trees and circles as Verdant Wind has them when the war phase begins, and the Fire Emblem rules switched on. No portraits, no lorebook.",
+      "size": 164840
     },
     {
       "type": "characters",
@@ -139,8 +167,36 @@
       "type": "families",
       "name": "Fire Emblem: Three Houses, Academy phase",
       "file": "families/fire-emblem-three-houses-academy.families.json",
-      "description": "63 family links and 19 circles. Import the characters first. Holds spoilers.",
-      "size": 31777
+      "description": "61 family links and 19 circles. Import the characters first. Holds spoilers.",
+      "size": 31421
+    },
+    {
+      "type": "families",
+      "name": "Fire Emblem: Three Houses, War (Azure Moon)",
+      "file": "families/fire-emblem-three-houses-war-azure-moon.families.json",
+      "description": "64 family links and 23 circles. Import the characters first. Holds spoilers.",
+      "size": 39783
+    },
+    {
+      "type": "families",
+      "name": "Fire Emblem: Three Houses, War (Crimson Flower)",
+      "file": "families/fire-emblem-three-houses-war-crimson-flower.families.json",
+      "description": "64 family links and 21 circles. Import the characters first. Holds spoilers.",
+      "size": 37671
+    },
+    {
+      "type": "families",
+      "name": "Fire Emblem: Three Houses, War (Silver Snow)",
+      "file": "families/fire-emblem-three-houses-war-silver-snow.families.json",
+      "description": "64 family links and 23 circles. Import the characters first. Holds spoilers.",
+      "size": 38670
+    },
+    {
+      "type": "families",
+      "name": "Fire Emblem: Three Houses, War (Verdant Wind)",
+      "file": "families/fire-emblem-three-houses-war-verdant-wind.families.json",
+      "description": "64 family links and 23 circles. Import the characters first. Holds spoilers.",
+      "size": 40004
     },
     {
       "type": "lorebook",

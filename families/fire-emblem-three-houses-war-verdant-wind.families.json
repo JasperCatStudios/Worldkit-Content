@@ -1,0 +1,2194 @@
+{
+ "format": "worldkit-families",
+ "version": 1,
+ "name": "Fire Emblem: Three Houses, War (Verdant Wind)",
+ "world": "",
+ "people": [
+  {
+   "name": "Byleth",
+   "died": false,
+   "words": "n",
+   "note": "Fell when Garreg Mach was taken and slept for five years. Has only just come back."
+  },
+  {
+   "name": "Edelgard",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Hubert",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Ferdinand",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Linhardt",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Caspar",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Bernadetta",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Dorothea",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Petra",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Dimitri",
+   "died": false,
+   "words": "m",
+   "note": "Condemned for the murder of his uncle Rufus and reported dead."
+  },
+  {
+   "name": "Dedue",
+   "died": false,
+   "words": "m",
+   "note": "Dimitri's sworn retainer."
+  },
+  {
+   "name": "Felix",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Ashe",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Sylvain",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Mercedes",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Annette",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Ingrid",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Claude",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Lorenz",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Raphael",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Ignatz",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Lysithea",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Marianne",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Hilda",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Leonie",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Yuri",
+   "died": false,
+   "words": "m",
+   "note": "Gone from Abyss; nobody knows where."
+  },
+  {
+   "name": "Balthus",
+   "died": false,
+   "words": "m",
+   "note": "Gone from Abyss; nobody knows where."
+  },
+  {
+   "name": "Constance",
+   "died": false,
+   "words": "f",
+   "note": "Gone from Abyss; nobody knows where. Last of House Nuvelle."
+  },
+  {
+   "name": "Hapi",
+   "died": false,
+   "words": "f",
+   "note": "Gone from Abyss; nobody knows where."
+  },
+  {
+   "name": "Rhea",
+   "died": false,
+   "words": "f",
+   "note": "Missing since the fall of Garreg Mach. The Empire has never said what became of her."
+  },
+  {
+   "name": "Seteth",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Flayn",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Jeralt",
+   "died": true,
+   "words": "m",
+   "note": "Killed by Kronya in the academy year."
+  },
+  {
+   "name": "Sothis",
+   "died": false,
+   "words": "f",
+   "note": "Merged with Byleth; her power is Byleth's now and her voice is gone."
+  },
+  {
+   "name": "Hanneman",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Manuela",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Catherine",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Shamir",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Cyril",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Alois",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Gilbert",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Jeritza",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Rodrigue",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Thales",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Solon",
+   "died": true,
+   "words": "m",
+   "note": "Killed by Byleth in the Sealed Forest in the academy year."
+  },
+  {
+   "name": "Kronya",
+   "died": true,
+   "words": "f",
+   "note": "Sacrificed by Solon in the Sealed Forest in the academy year."
+  },
+  {
+   "name": "Cornelia",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Judith",
+   "died": false,
+   "words": "f",
+   "note": "The Hero of Daphnel."
+  },
+  {
+   "name": "Anna",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Sitri",
+   "died": true,
+   "words": "f",
+   "note": "Byleth's mother, a nun of the monastery. Died when Byleth was born."
+  },
+  {
+   "name": "Seteth's wife",
+   "died": true,
+   "words": "f",
+   "note": "Flayn's mother."
+  },
+  {
+   "name": "Ionius IX",
+   "died": true,
+   "words": "m",
+   "note": "Former Emperor of Adrestia. Gave Edelgard the crown and died during the five years of war."
+  },
+  {
+   "name": "Anselma",
+   "died": false,
+   "words": "f",
+   "note": "Edelgard's mother, once a consort of the Emperor. Driven from the court long ago; her fate is unknown."
+  },
+  {
+   "name": "Lambert",
+   "died": true,
+   "words": "m",
+   "note": "King of Faerghus, killed in the Tragedy of Duscur."
+  },
+  {
+   "name": "Lambert's first queen",
+   "died": true,
+   "words": "f",
+   "note": "Dimitri's mother; died in a plague."
+  },
+  {
+   "name": "Volkhard von Arundel",
+   "died": false,
+   "words": "m",
+   "note": "Anselma's brother and Edelgard's uncle, known as Lord Arundel."
+  },
+  {
+   "name": "Rufus",
+   "died": true,
+   "words": "m",
+   "note": "Lambert's older brother, regent of Faerghus. Murdered in 1181; Cornelia blamed Dimitri."
+  },
+  {
+   "name": "Unknown parent of Lambert",
+   "died": false,
+   "words": "n",
+   "note": "",
+   "unknown": true
+  },
+  {
+   "name": "Unknown parent of Anselma",
+   "died": false,
+   "words": "n",
+   "note": "",
+   "unknown": true
+  },
+  {
+   "name": "Glenn",
+   "died": true,
+   "words": "m",
+   "note": "Felix's older brother, killed at Duscur protecting Dimitri."
+  },
+  {
+   "name": "Count Galatea",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Margrave Gautier",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Miklan",
+   "died": true,
+   "words": "m",
+   "note": "Sylvain's older half-brother, disowned. Stole the Lance of Ruin and died when the Church hunted him down."
+  },
+  {
+   "name": "Mother of Mercedes and Emile",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Baron Bartels",
+   "died": true,
+   "words": "m",
+   "note": "Killed in 1176, when his house was slaughtered."
+  },
+  {
+   "name": "Annette's mother",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Baron Dominic",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Unknown parent of Gilbert",
+   "died": false,
+   "words": "n",
+   "note": "",
+   "unknown": true
+  },
+  {
+   "name": "Lonato",
+   "died": true,
+   "words": "m",
+   "note": "Lord of Gaspard who adopted Ashe. Killed rebelling against the Church."
+  },
+  {
+   "name": "Christophe",
+   "died": true,
+   "words": "m",
+   "note": "Lonato's son, executed by the Church."
+  },
+  {
+   "name": "Duke Aegir",
+   "died": false,
+   "words": "m",
+   "note": "Former Prime Minister, stripped of power by Edelgard and long held in Enbarr."
+  },
+  {
+   "name": "Marquis Vestra",
+   "died": true,
+   "words": "m",
+   "note": "Removed by his own son Hubert when Edelgard purged the old nobles."
+  },
+  {
+   "name": "Count Hevring",
+   "died": false,
+   "words": "m",
+   "note": "Minister of Domestic Affairs."
+  },
+  {
+   "name": "Count Bergliez",
+   "died": false,
+   "words": "m",
+   "note": "Minister of Military Affairs."
+  },
+  {
+   "name": "Count Varley",
+   "died": false,
+   "words": "m",
+   "note": "Opposed Edelgard, lost his title and is under house arrest."
+  },
+  {
+   "name": "Bergliez heir",
+   "died": false,
+   "words": "m",
+   "note": "Caspar's older brother, who will inherit."
+  },
+  {
+   "name": "Petra's father",
+   "died": true,
+   "words": "m",
+   "note": "Killed in the war of Dagda and Brigid against the Empire."
+  },
+  {
+   "name": "King of Brigid",
+   "died": false,
+   "words": "m",
+   "note": "Petra's grandfather."
+  },
+  {
+   "name": "Duke Riegan",
+   "died": true,
+   "words": "m",
+   "note": "Oswald von Riegan, former head of the Alliance. Died and left the post to Claude."
+  },
+  {
+   "name": "Tiana",
+   "died": false,
+   "words": "f",
+   "note": "Duke Riegan's daughter, who vanished many years ago."
+  },
+  {
+   "name": "King of Almyra",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Godfrey",
+   "died": true,
+   "words": "m",
+   "note": "Duke Riegan's son and heir. Killed by monsters on the road in 1177."
+  },
+  {
+   "name": "Count Gloucester",
+   "died": false,
+   "words": "m",
+   "note": "Leads the Alliance lords who side with the Empire."
+  },
+  {
+   "name": "Duke Goneril",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Count Ordelia",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Holst",
+   "died": false,
+   "words": "m",
+   "note": "Hilda's older brother and the heir of House Goneril. Guards the border with Almyra."
+  },
+  {
+   "name": "Margrave Edmund",
+   "died": false,
+   "words": "m",
+   "note": "Took the roundtable seat that House Daphnel gave up."
+  },
+  {
+   "name": "Maya",
+   "died": false,
+   "words": "f",
+   "note": "Raphael's little sister."
+  },
+  {
+   "name": "Parent of Raphael and Maya",
+   "died": true,
+   "words": "n",
+   "note": "Merchants, killed by monsters on the road in 1177.",
+   "unknown": true
+  },
+  {
+   "name": "Baron Albrecht",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Balthus's younger half-brother",
+   "died": false,
+   "words": "m",
+   "note": "Heir of House Albrecht",
+   "unknown": true
+  },
+  {
+   "name": "Unknown mother of Sylvain",
+   "died": false,
+   "words": "f",
+   "note": "",
+   "unknown": true
+  },
+  {
+   "name": "Unknown mother of Miklan",
+   "died": false,
+   "words": "f",
+   "note": "",
+   "unknown": true
+  },
+  {
+   "name": "Unknown father of Mercedes",
+   "died": false,
+   "words": "m",
+   "note": "",
+   "unknown": true
+  }
+ ],
+ "parents": [
+  {
+   "parent": "Jeralt",
+   "child": "Byleth",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Sitri",
+   "child": "Byleth",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Rhea",
+   "child": "Sitri",
+   "kind": "adoptive",
+   "note": "Rhea made and raised her.",
+   "secret": {
+    "on": true,
+    "knownBy": [
+     "Rhea"
+    ],
+    "cover": "A girl of the monastery."
+   }
+  },
+  {
+   "parent": "Sothis",
+   "child": "Rhea",
+   "kind": "birth",
+   "note": "Rhea is Seiros, child of the goddess.",
+   "secret": {
+    "on": true,
+    "knownBy": [
+     "Rhea",
+     "Seteth",
+     "Flayn"
+    ],
+    "cover": ""
+   }
+  },
+  {
+   "parent": "Sothis",
+   "child": "Seteth",
+   "kind": "birth",
+   "note": "Seteth is Cichol, child of the goddess.",
+   "secret": {
+    "on": true,
+    "knownBy": [
+     "Rhea",
+     "Seteth",
+     "Flayn"
+    ],
+    "cover": ""
+   }
+  },
+  {
+   "parent": "Seteth",
+   "child": "Flayn",
+   "kind": "birth",
+   "note": "They pose as brother and sister.",
+   "secret": {
+    "on": true,
+    "knownBy": [
+     "Seteth",
+     "Flayn",
+     "Rhea"
+    ],
+    "cover": "Seteth's younger sister."
+   }
+  },
+  {
+   "parent": "Seteth's wife",
+   "child": "Flayn",
+   "kind": "birth",
+   "note": "",
+   "secret": {
+    "on": true,
+    "knownBy": [
+     "Seteth",
+     "Flayn",
+     "Rhea"
+    ],
+    "cover": ""
+   }
+  },
+  {
+   "parent": "Ionius IX",
+   "child": "Edelgard",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Anselma",
+   "child": "Edelgard",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Lambert",
+   "child": "Dimitri",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Lambert's first queen",
+   "child": "Dimitri",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Anselma",
+   "child": "Dimitri",
+   "kind": "step",
+   "note": "",
+   "secret": {
+    "on": true,
+    "knownBy": [
+     "Dimitri",
+     "Cornelia",
+     "Thales"
+    ],
+    "cover": "His stepmother was a Lady Patricia, whom few people ever met."
+   }
+  },
+  {
+   "parent": "Unknown parent of Lambert",
+   "child": "Lambert",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Unknown parent of Lambert",
+   "child": "Rufus",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Unknown parent of Anselma",
+   "child": "Anselma",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Unknown parent of Anselma",
+   "child": "Volkhard von Arundel",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Rodrigue",
+   "child": "Felix",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Rodrigue",
+   "child": "Glenn",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Count Galatea",
+   "child": "Ingrid",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Margrave Gautier",
+   "child": "Sylvain",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Margrave Gautier",
+   "child": "Miklan",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Mother of Mercedes and Emile",
+   "child": "Mercedes",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Mother of Mercedes and Emile",
+   "child": "Jeritza",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Baron Bartels",
+   "child": "Jeritza",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Baron Bartels",
+   "child": "Mercedes",
+   "kind": "step",
+   "note": ""
+  },
+  {
+   "parent": "Gilbert",
+   "child": "Annette",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Annette's mother",
+   "child": "Annette",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Unknown parent of Gilbert",
+   "child": "Gilbert",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Unknown parent of Gilbert",
+   "child": "Baron Dominic",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Lonato",
+   "child": "Ashe",
+   "kind": "adoptive",
+   "note": ""
+  },
+  {
+   "parent": "Lonato",
+   "child": "Christophe",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Duke Aegir",
+   "child": "Ferdinand",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Marquis Vestra",
+   "child": "Hubert",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Count Hevring",
+   "child": "Linhardt",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Count Bergliez",
+   "child": "Caspar",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Count Varley",
+   "child": "Bernadetta",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Count Bergliez",
+   "child": "Bergliez heir",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Petra's father",
+   "child": "Petra",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "King of Brigid",
+   "child": "Petra's father",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Duke Riegan",
+   "child": "Tiana",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Duke Riegan",
+   "child": "Godfrey",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Tiana",
+   "child": "Claude",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "King of Almyra",
+   "child": "Claude",
+   "kind": "birth",
+   "note": "",
+   "secret": {
+    "on": true,
+    "knownBy": [
+     "Claude"
+    ],
+    "cover": "Claude does not talk about his father."
+   }
+  },
+  {
+   "parent": "Count Gloucester",
+   "child": "Lorenz",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Duke Goneril",
+   "child": "Hilda",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Count Ordelia",
+   "child": "Lysithea",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Duke Goneril",
+   "child": "Holst",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Margrave Edmund",
+   "child": "Marianne",
+   "kind": "adoptive",
+   "note": ""
+  },
+  {
+   "parent": "Parent of Raphael and Maya",
+   "child": "Raphael",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Parent of Raphael and Maya",
+   "child": "Maya",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Rhea",
+   "child": "Cyril",
+   "kind": "guardian",
+   "note": "Took him in when he was a servant of House Goneril."
+  },
+  {
+   "parent": "Baron Albrecht",
+   "child": "Balthus",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Baron Albrecht",
+   "child": "Balthus's younger half-brother",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Unknown mother of Sylvain",
+   "child": "Sylvain",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Unknown mother of Miklan",
+   "child": "Miklan",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Unknown father of Mercedes",
+   "child": "Mercedes",
+   "kind": "birth",
+   "note": ""
+  }
+ ],
+ "partners": [
+  {
+   "a": "Jeralt",
+   "b": "Sitri",
+   "kind": "widowed",
+   "note": ""
+  },
+  {
+   "a": "Seteth",
+   "b": "Seteth's wife",
+   "kind": "widowed",
+   "note": "",
+   "secret": {
+    "on": true,
+    "knownBy": [
+     "Seteth",
+     "Flayn",
+     "Rhea"
+    ],
+    "cover": ""
+   }
+  },
+  {
+   "a": "Ionius IX",
+   "b": "Anselma",
+   "kind": "ex",
+   "note": "She was his consort until she had to leave the court."
+  },
+  {
+   "a": "Lambert",
+   "b": "Anselma",
+   "kind": "widowed",
+   "note": "He knew her as Patricia and kept the marriage quiet.",
+   "secret": {
+    "on": true,
+    "knownBy": [
+     "Dimitri",
+     "Cornelia",
+     "Thales"
+    ],
+    "cover": "His second wife was a Lady Patricia, whom few people ever met."
+   }
+  },
+  {
+   "a": "Lambert",
+   "b": "Lambert's first queen",
+   "kind": "widowed",
+   "note": ""
+  },
+  {
+   "a": "Ingrid",
+   "b": "Glenn",
+   "kind": "widowed",
+   "note": "They were engaged when he died."
+  },
+  {
+   "a": "Gilbert",
+   "b": "Annette's mother",
+   "kind": "spouse",
+   "note": "He left the family after Duscur."
+  },
+  {
+   "a": "King of Almyra",
+   "b": "Tiana",
+   "kind": "spouse",
+   "note": "",
+   "secret": {
+    "on": true,
+    "knownBy": [
+     "Claude"
+    ],
+    "cover": ""
+   }
+  }
+ ],
+ "circles": [
+  {
+   "name": "Fódlan",
+   "kind": "continent",
+   "inside": "",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "members": []
+  },
+  {
+   "name": "Adrestian Empire",
+   "kind": "empire",
+   "inside": "Fódlan",
+   "about": "Rules most of Fódlan and keeps growing.",
+   "aliases": [
+    "the Empire",
+    "Adrestia"
+   ],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Edelgard",
+     "role": "Emperor, head of the Empire",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Hubert",
+     "role": "Marquis Vestra, Edelgard's right hand",
+     "secret": false,
+     "note": "",
+     "rank": 2
+    },
+    {
+     "name": "Jeritza",
+     "role": "general, the Death Knight",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Thales",
+     "role": "regent, as Lord Arundel",
+     "secret": true,
+     "note": ""
+    },
+    {
+     "name": "Count Bergliez",
+     "role": "Minister of Military Affairs",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Count Hevring",
+     "role": "Minister of Domestic Affairs",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Ferdinand",
+     "role": "son of House Aegir",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Linhardt",
+     "role": "heir of House Hevring",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Caspar",
+     "role": "second son of House Bergliez",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Bernadetta",
+     "role": "daughter of House Varley",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Dorothea",
+     "role": "mage and singer",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Petra",
+     "role": "ally, heir of Brigid",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Faerghus Dukedom",
+   "kind": "puppet state",
+   "inside": "Adrestian Empire",
+   "about": "Western Faerghus and the capital, Fhirdiad. Cornelia seized them and swore loyalty to the Empire.",
+   "aliases": [
+    "the Dukedom"
+   ],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Cornelia",
+     "role": "ruler",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Ashe",
+     "role": "fights for House Rowe",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Kingdom of Faerghus",
+   "kind": "kingdom",
+   "inside": "Fódlan",
+   "about": "Most of it has fallen. Houses Fraldarius and Gautier still fight the Dukedom.",
+   "aliases": [
+    "Faerghus",
+    "the Kingdom",
+    "Kingdom loyalists"
+   ],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Dimitri",
+     "role": "rightful king, in hiding",
+     "secret": true,
+     "note": ""
+    },
+    {
+     "name": "Dedue",
+     "role": "retainer, in hiding with Dimitri",
+     "secret": true,
+     "note": ""
+    },
+    {
+     "name": "Rodrigue",
+     "role": "Duke Fraldarius, leads the resistance",
+     "secret": false,
+     "note": "",
+     "rank": 2
+    },
+    {
+     "name": "Margrave Gautier",
+     "role": "margrave",
+     "secret": false,
+     "note": "",
+     "rank": 3
+    },
+    {
+     "name": "Felix",
+     "role": "heir of House Fraldarius",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Sylvain",
+     "role": "heir of House Gautier",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Ingrid",
+     "role": "daughter of House Galatea",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Mercedes",
+     "role": "healer",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Annette",
+     "role": "mage, niece of Baron Dominic",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Gilbert",
+     "role": "knight",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Leicester Alliance",
+   "kind": "alliance",
+   "inside": "Fódlan",
+   "about": "Close to breaking: some lords back the Empire, some oppose it, and Claude keeps up a united front.",
+   "aliases": [
+    "the Alliance"
+   ],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Claude",
+     "role": "leader of the Alliance",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Judith",
+     "role": "lord of House Daphnel",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Holst",
+     "role": "general at the Almyran border",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Count Gloucester",
+     "role": "roundtable lord",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Duke Goneril",
+     "role": "roundtable lord",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Margrave Edmund",
+     "role": "roundtable lord",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Count Ordelia",
+     "role": "roundtable lord",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Hilda",
+     "role": "daughter of House Goneril",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Lorenz",
+     "role": "heir of House Gloucester",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Raphael",
+     "role": "merchants' son",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Ignatz",
+     "role": "merchants' son",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Lysithea",
+     "role": "heir of House Ordelia",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Marianne",
+     "role": "adopted daughter of House Edmund",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Leonie",
+     "role": "mercenary, Jeralt's pupil",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Lords against the Empire",
+   "kind": "faction",
+   "inside": "Leicester Alliance",
+   "about": "The Alliance houses that stand against the Empire, led by House Riegan.",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Claude",
+     "role": "leader",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Duke Goneril",
+     "role": "lord",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Holst",
+     "role": "general",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Hilda",
+     "role": "Claude's ally",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Judith",
+     "role": "Claude's ally",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Lords for the Empire",
+   "kind": "faction",
+   "inside": "Leicester Alliance",
+   "about": "The Alliance houses that side with the Empire, led by House Gloucester.",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Count Gloucester",
+     "role": "leader",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Count Ordelia",
+     "role": "lord",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Alliance army at Garreg Mach",
+   "kind": "army",
+   "inside": "Fódlan",
+   "about": "The Golden Deer and the Knights of Seiros, gathered by Claude against the Empire.",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Claude",
+     "role": "leader and planner",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Byleth",
+     "role": "professor, commands in battle",
+     "secret": false,
+     "note": "",
+     "rank": 2
+    },
+    {
+     "name": "Hilda",
+     "role": "fighter",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Lorenz",
+     "role": "fighter",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Raphael",
+     "role": "fighter",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Ignatz",
+     "role": "fighter",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Lysithea",
+     "role": "fighter",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Marianne",
+     "role": "fighter",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Leonie",
+     "role": "fighter",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Seteth",
+     "role": "speaks for the Church",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Flayn",
+     "role": "healer",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Catherine",
+     "role": "knight",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Shamir",
+     "role": "knight",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Alois",
+     "role": "knight",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Cyril",
+     "role": "fighter",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Church of Seiros",
+   "kind": "church",
+   "inside": "Fódlan",
+   "about": "Without its Archbishop. Willing to fight beside the Alliance because Byleth does.",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Rhea",
+     "role": "Archbishop, missing",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Seteth",
+     "role": "second to the Archbishop",
+     "secret": false,
+     "note": "",
+     "rank": 2
+    },
+    {
+     "name": "Flayn",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Byleth",
+     "role": "trusted by Rhea to act for her",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Knights of Seiros",
+   "kind": "order",
+   "inside": "Church of Seiros",
+   "about": "Searched five years for Rhea without a trace.",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Catherine",
+     "role": "knight",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Shamir",
+     "role": "knight",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Alois",
+     "role": "knight",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Cyril",
+     "role": "serves with the knights",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Gilbert",
+     "role": "former knight",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Jeralt",
+     "role": "late captain",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Rhea's captivity",
+   "kind": "secret",
+   "inside": "",
+   "about": "Rhea has been held in Enbarr since Garreg Mach fell.",
+   "aliases": [],
+   "secret": true,
+   "members": [
+    {
+     "name": "Edelgard",
+     "role": "keeps her prisoner",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Rhea",
+     "role": "prisoner",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Garreg Mach Monastery",
+   "kind": "monastery",
+   "inside": "Church of Seiros",
+   "about": "The seat of the Church, in the heart of Fódlan. Fell five years ago, then left to thieves. Now the base of Claude's army.",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Byleth",
+     "role": "returned professor",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Seteth",
+     "role": "speaks for the Church",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Flayn",
+     "role": "resident",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Officers Academy",
+   "kind": "academy",
+   "inside": "Garreg Mach Monastery",
+   "about": "No lessons since the fall of Garreg Mach.",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Byleth",
+     "role": "former professor",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Hanneman",
+     "role": "former professor",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Manuela",
+     "role": "former professor and physician",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Black Eagles",
+   "kind": "house",
+   "inside": "Officers Academy",
+   "about": "Students from the Adrestian Empire, five years ago.",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Edelgard",
+     "role": "former house leader",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Hubert",
+     "role": "former student",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Ferdinand",
+     "role": "former student",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Linhardt",
+     "role": "former student",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Caspar",
+     "role": "former student",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Bernadetta",
+     "role": "former student",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Dorothea",
+     "role": "former student",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Petra",
+     "role": "former student",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Blue Lions",
+   "kind": "house",
+   "inside": "Officers Academy",
+   "about": "Students from the Kingdom of Faerghus, five years ago.",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Dimitri",
+     "role": "former house leader",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Dedue",
+     "role": "former student",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Felix",
+     "role": "former student",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Sylvain",
+     "role": "former student",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Ingrid",
+     "role": "former student",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Ashe",
+     "role": "former student",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Mercedes",
+     "role": "former student",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Annette",
+     "role": "former student",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Golden Deer",
+   "kind": "house",
+   "inside": "Officers Academy",
+   "about": "Students from the Leicester Alliance, five years ago.",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Claude",
+     "role": "former house leader",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Hilda",
+     "role": "former student",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Lorenz",
+     "role": "former student",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Raphael",
+     "role": "former student",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Ignatz",
+     "role": "former student",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Lysithea",
+     "role": "former student",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Marianne",
+     "role": "former student",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Leonie",
+     "role": "former student",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Ashen Wolves",
+   "kind": "house",
+   "inside": "Officers Academy",
+   "about": "The hidden fourth house in Abyss. Disbanded by Rhea.",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Yuri",
+     "role": "former house leader",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Balthus",
+     "role": "former student",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Constance",
+     "role": "former student",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Hapi",
+     "role": "former student",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Abyss",
+   "kind": "underground city",
+   "inside": "Garreg Mach Monastery",
+   "about": "A refuge for outcasts beneath the monastery.",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Yuri",
+     "role": "former leader",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Balthus",
+     "role": "former resident",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Constance",
+     "role": "former resident",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Hapi",
+     "role": "former resident",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Jeralt's Mercenaries",
+   "kind": "mercenary band",
+   "inside": "",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Jeralt",
+     "role": "late captain",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Byleth",
+     "role": "former member",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Those Who Slither in the Dark",
+   "kind": "cabal",
+   "inside": "",
+   "about": "Survivors of ancient Agartha who hate the goddess and the Nabateans.",
+   "aliases": [
+    "the Agarthans"
+   ],
+   "secret": true,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Thales",
+     "role": "leader",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Cornelia",
+     "role": "agent",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Solon",
+     "role": "late member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Kronya",
+     "role": "late member",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Children of the Goddess",
+   "kind": "bloodline",
+   "inside": "",
+   "about": "",
+   "aliases": [
+    "Nabateans"
+   ],
+   "secret": true,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Sothis",
+     "role": "the goddess",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Rhea",
+     "role": "Seiros",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Seteth",
+     "role": "Cichol",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Flayn",
+     "role": "Cethleann",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Faerghus childhood friends",
+   "kind": "friends",
+   "inside": "",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "members": [
+    {
+     "name": "Dimitri",
+     "role": "friend",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Felix",
+     "role": "friend",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Sylvain",
+     "role": "friend",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Ingrid",
+     "role": "friend",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Glenn",
+     "role": "late friend",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Mittelfrank Opera Company",
+   "kind": "opera company",
+   "inside": "",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "members": [
+    {
+     "name": "Dorothea",
+     "role": "former star",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Manuela",
+     "role": "former diva",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "a": "Those Who Slither in the Dark",
+   "b": "Church of Seiros",
+   "kind": "war",
+   "about": "An ancient hatred of the goddess and her children.",
+   "heat": "high",
+   "secret": true
+  },
+  {
+   "a": "Adrestian Empire",
+   "b": "Church of Seiros",
+   "kind": "war",
+   "about": "Edelgard declared war on the Church five years ago.",
+   "heat": "high",
+   "secret": false
+  },
+  {
+   "a": "Adrestian Empire",
+   "b": "Those Who Slither in the Dark",
+   "kind": "distrust",
+   "about": "Allies of use; each means to be rid of the other.",
+   "heat": "medium",
+   "secret": true
+  },
+  {
+   "a": "Lords against the Empire",
+   "b": "Lords for the Empire",
+   "kind": "feud",
+   "about": "Whether the Alliance should resist the Empire or join it.",
+   "heat": "medium",
+   "secret": false
+  },
+  {
+   "a": "Adrestian Empire",
+   "b": "Leicester Alliance",
+   "kind": "distrust",
+   "about": "The Empire wants the Alliance; its lords cannot agree on an answer.",
+   "heat": "medium",
+   "secret": false
+  },
+  {
+   "a": "Adrestian Empire",
+   "b": "Kingdom of Faerghus",
+   "kind": "war",
+   "about": "The Empire backs Cornelia against the last free houses.",
+   "heat": "high",
+   "secret": false
+  },
+  {
+   "a": "Faerghus Dukedom",
+   "b": "Kingdom of Faerghus",
+   "kind": "war",
+   "about": "Cornelia means to wipe out what is left of the Kingdom.",
+   "heat": "high",
+   "secret": false
+  },
+  {
+   "a": "Leicester Alliance",
+   "b": "Church of Seiros",
+   "kind": "allied",
+   "about": "The Knights of Seiros join Claude against the Empire.",
+   "heat": "medium",
+   "secret": false
+  },
+  {
+   "a": "Alliance army at Garreg Mach",
+   "b": "Adrestian Empire",
+   "kind": "war",
+   "about": "Claude blames the Empire for the quarrels that split the Alliance.",
+   "heat": "medium",
+   "secret": false
+  }
+ ],
+ "pairSecrets": [
+  {
+   "a": "Edelgard",
+   "b": "Dimitri",
+   "knownBy": [
+    "Dimitri",
+    "Cornelia",
+    "Thales"
+   ],
+   "cover": "Old childhood acquaintances, nothing more."
+  },
+  {
+   "a": "Mercedes",
+   "b": "Jeritza",
+   "knownBy": [
+    "Jeritza",
+    "Edelgard"
+   ],
+   "cover": "Mercedes knows she has a brother named Emile, not that he is Jeritza."
+  }
+ ]
+}

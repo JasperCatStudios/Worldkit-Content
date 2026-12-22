@@ -924,16 +924,6 @@
       "family": ""
      },
      {
-      "key": "n:unknown aunt or uncle of claude",
-      "id": "",
-      "name": "Unknown aunt or uncle of Claude",
-      "died": false,
-      "words": "n",
-      "note": "",
-      "unknown": true,
-      "family": ""
-     },
-     {
       "key": "n:baron albrecht",
       "id": "",
       "name": "Baron Albrecht",
@@ -1588,30 +1578,6 @@
        "cover": ""
       },
       "note": "Took him in from Almyra."
-     },
-     {
-      "id": "kp_mxwbalth00",
-      "parent": "n:duke riegan",
-      "child": "n:unknown aunt or uncle of claude",
-      "kind": "birth",
-      "secret": {
-       "on": false,
-       "knownBy": [],
-       "cover": ""
-      },
-      "note": ""
-     },
-     {
-      "id": "kp_mxwbalth01",
-      "parent": "n:unknown aunt or uncle of claude",
-      "child": "c:b2a84d8c-3648-55e5-bc62-633a142257e4",
-      "kind": "birth",
-      "secret": {
-       "on": false,
-       "knownBy": [],
-       "cover": ""
-      },
-      "note": ""
      },
      {
       "id": "kp_mxwbalth02",

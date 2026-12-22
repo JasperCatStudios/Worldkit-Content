@@ -1,0 +1,7914 @@
+{
+ "version": "2.1.0",
+ "metadata": {
+  "name": "Fire Emblem: Three Houses, War (Silver Snow)",
+  "description": "49 characters with combat sheets, their family trees and circles as Silver Snow has them when the war phase begins, and the Fire Emblem rules switched on. No portraits, no lorebook.",
+  "author": "WorldKit"
+ },
+ "config": {
+  "combat": {
+   "enabled": true,
+   "activeType": "fe",
+   "reviewGrowth": true,
+   "playDifficulty": "",
+   "playStakes": "",
+   "trackerMap": {
+    "health": "",
+    "condition": ""
+   },
+   "migrations": []
+  },
+  "categories": [
+   "Adrestian Empire",
+   "Ashen Wolves",
+   "Church of Seiros",
+   "Kingdom of Faerghus",
+   "Leicester Alliance",
+   "Merchants",
+   "Those Who Slither in the Dark"
+  ],
+  "statusTracker": {},
+  "worldKin": {
+   "": {
+    "people": [
+     {
+      "key": "c:60ba15be-9416-59a8-a3f6-5efbaf5d4397",
+      "id": "60ba15be-9416-59a8-a3f6-5efbaf5d4397",
+      "name": "Byleth",
+      "died": false,
+      "words": "n",
+      "note": "Fell when Garreg Mach was taken and slept for five years. Has only just come back.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:04d71d02-9b2b-52fc-86d1-2fe9bcf479a6",
+      "id": "04d71d02-9b2b-52fc-86d1-2fe9bcf479a6",
+      "name": "Edelgard",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:548661b5-68a2-5c13-8a83-b3e1a8599f5b",
+      "id": "548661b5-68a2-5c13-8a83-b3e1a8599f5b",
+      "name": "Hubert",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:020f7b2c-b783-5cd6-b464-7d53001fb072",
+      "id": "020f7b2c-b783-5cd6-b464-7d53001fb072",
+      "name": "Ferdinand",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:c64ce12e-8aa5-5fc3-971f-ed621770401f",
+      "id": "c64ce12e-8aa5-5fc3-971f-ed621770401f",
+      "name": "Linhardt",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:c5a60fb5-0598-500e-b3a6-ffb743cf3bcb",
+      "id": "c5a60fb5-0598-500e-b3a6-ffb743cf3bcb",
+      "name": "Caspar",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:2eb2c5c9-e67f-5599-b497-008135156056",
+      "id": "2eb2c5c9-e67f-5599-b497-008135156056",
+      "name": "Bernadetta",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:ee92b36b-4527-563c-8896-7c5bbc457f26",
+      "id": "ee92b36b-4527-563c-8896-7c5bbc457f26",
+      "name": "Dorothea",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:eba363dd-260d-5789-97b3-1feb49fd377e",
+      "id": "eba363dd-260d-5789-97b3-1feb49fd377e",
+      "name": "Petra",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:8079f79b-e978-5d40-8a5c-139294eb122b",
+      "id": "8079f79b-e978-5d40-8a5c-139294eb122b",
+      "name": "Dimitri",
+      "died": false,
+      "words": "m",
+      "note": "Condemned for the murder of his uncle Rufus and reported dead.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:2901d0c9-57a3-5d17-a5a2-58c54a674211",
+      "id": "2901d0c9-57a3-5d17-a5a2-58c54a674211",
+      "name": "Dedue",
+      "died": false,
+      "words": "m",
+      "note": "Dimitri's sworn retainer.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:8796b735-7800-5824-bb69-117cd9fd023f",
+      "id": "8796b735-7800-5824-bb69-117cd9fd023f",
+      "name": "Felix",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:d06f6615-8dba-51e0-8116-246dad90c6e3",
+      "id": "d06f6615-8dba-51e0-8116-246dad90c6e3",
+      "name": "Ashe",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:1a49eab5-8790-5225-a537-08c8c9b70e55",
+      "id": "1a49eab5-8790-5225-a537-08c8c9b70e55",
+      "name": "Sylvain",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:dc9fc1aa-b2b0-5de0-a186-0f85be7e7497",
+      "id": "dc9fc1aa-b2b0-5de0-a186-0f85be7e7497",
+      "name": "Mercedes",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:d758a6c4-a60a-5495-90ce-1db20dd4bc77",
+      "id": "d758a6c4-a60a-5495-90ce-1db20dd4bc77",
+      "name": "Annette",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:4990bdb7-4b0f-539b-9155-53a7be3aa198",
+      "id": "4990bdb7-4b0f-539b-9155-53a7be3aa198",
+      "name": "Ingrid",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:9beaf9b5-8b1b-5d66-b8ca-c95985a66b8c",
+      "id": "9beaf9b5-8b1b-5d66-b8ca-c95985a66b8c",
+      "name": "Claude",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:92e385ae-b5ec-5e20-bebb-7666c0477236",
+      "id": "92e385ae-b5ec-5e20-bebb-7666c0477236",
+      "name": "Lorenz",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:9352fcf5-ab49-5c47-9e14-0f4d3be68c5f",
+      "id": "9352fcf5-ab49-5c47-9e14-0f4d3be68c5f",
+      "name": "Raphael",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:df04d68b-c21a-5e99-811a-07509d184e86",
+      "id": "df04d68b-c21a-5e99-811a-07509d184e86",
+      "name": "Ignatz",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:563898c6-568a-57fc-bbb2-b62fffaa7b47",
+      "id": "563898c6-568a-57fc-bbb2-b62fffaa7b47",
+      "name": "Lysithea",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:24f51bca-15ad-5703-b5a3-af642f7c6133",
+      "id": "24f51bca-15ad-5703-b5a3-af642f7c6133",
+      "name": "Marianne",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:9c417e45-cbe8-5e84-8918-1df28393fb79",
+      "id": "9c417e45-cbe8-5e84-8918-1df28393fb79",
+      "name": "Hilda",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:7760ded2-e954-54c6-82dd-a6e881ffedf7",
+      "id": "7760ded2-e954-54c6-82dd-a6e881ffedf7",
+      "name": "Leonie",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:2adfba7d-1071-530a-a7c3-edad90d15382",
+      "id": "2adfba7d-1071-530a-a7c3-edad90d15382",
+      "name": "Yuri",
+      "died": false,
+      "words": "m",
+      "note": "Gone from Abyss; nobody knows where.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:751a5682-d5e4-5dca-8400-ca24139326b4",
+      "id": "751a5682-d5e4-5dca-8400-ca24139326b4",
+      "name": "Balthus",
+      "died": false,
+      "words": "m",
+      "note": "Gone from Abyss; nobody knows where.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:ce10eef9-ae46-55e4-8eaa-d0bcbe0f36f8",
+      "id": "ce10eef9-ae46-55e4-8eaa-d0bcbe0f36f8",
+      "name": "Constance",
+      "died": false,
+      "words": "f",
+      "note": "Gone from Abyss; nobody knows where. Last of House Nuvelle.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:b7043c20-9a13-5d09-ae96-06512e60d92a",
+      "id": "b7043c20-9a13-5d09-ae96-06512e60d92a",
+      "name": "Hapi",
+      "died": false,
+      "words": "f",
+      "note": "Gone from Abyss; nobody knows where.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:cf5642f9-a68b-5eb9-b62e-36293648a08f",
+      "id": "cf5642f9-a68b-5eb9-b62e-36293648a08f",
+      "name": "Rhea",
+      "died": false,
+      "words": "f",
+      "note": "Missing since the fall of Garreg Mach. The Empire has never said what became of her.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:dd3afac3-27f4-5fb5-933c-fdcc194f20d8",
+      "id": "dd3afac3-27f4-5fb5-933c-fdcc194f20d8",
+      "name": "Seteth",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:37246351-6058-55b1-ae3e-7dabb06f894a",
+      "id": "37246351-6058-55b1-ae3e-7dabb06f894a",
+      "name": "Flayn",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:e8e9e757-470f-52e6-970f-ba9e72be0865",
+      "id": "e8e9e757-470f-52e6-970f-ba9e72be0865",
+      "name": "Jeralt",
+      "died": true,
+      "words": "m",
+      "note": "Killed by Kronya in the academy year.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:db20fe7e-680d-52ba-b1a2-f2ba2da3a02e",
+      "id": "db20fe7e-680d-52ba-b1a2-f2ba2da3a02e",
+      "name": "Sothis",
+      "died": false,
+      "words": "f",
+      "note": "Merged with Byleth; her power is Byleth's now and her voice is gone.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:5ff95369-9384-5c99-862d-0a3887f58cd4",
+      "id": "5ff95369-9384-5c99-862d-0a3887f58cd4",
+      "name": "Hanneman",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:8f698ae9-d4fc-556f-80df-e01d2c44080c",
+      "id": "8f698ae9-d4fc-556f-80df-e01d2c44080c",
+      "name": "Manuela",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:3333ae84-7d65-52f9-8893-2c55d9704704",
+      "id": "3333ae84-7d65-52f9-8893-2c55d9704704",
+      "name": "Catherine",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:f0ddc417-c5ef-5c0b-8f1f-984877c01eee",
+      "id": "f0ddc417-c5ef-5c0b-8f1f-984877c01eee",
+      "name": "Shamir",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:46b8b16c-0fa8-59b6-866b-e2c401a4e328",
+      "id": "46b8b16c-0fa8-59b6-866b-e2c401a4e328",
+      "name": "Cyril",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:bff98e3f-ab9b-56d0-9083-94d20166e266",
+      "id": "bff98e3f-ab9b-56d0-9083-94d20166e266",
+      "name": "Alois",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:b3b21f3f-978a-5c13-af71-353db0c39467",
+      "id": "b3b21f3f-978a-5c13-af71-353db0c39467",
+      "name": "Gilbert",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:65c9a046-7f92-5a0f-a412-55a59e74ee03",
+      "id": "65c9a046-7f92-5a0f-a412-55a59e74ee03",
+      "name": "Jeritza",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:4864a1d9-fa5f-524c-bb22-3e58b99452f8",
+      "id": "4864a1d9-fa5f-524c-bb22-3e58b99452f8",
+      "name": "Rodrigue",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:db1beec0-656a-563d-9267-4a84380b93eb",
+      "id": "db1beec0-656a-563d-9267-4a84380b93eb",
+      "name": "Thales",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:d43b2016-4cc7-5770-bca6-9068525179f2",
+      "id": "d43b2016-4cc7-5770-bca6-9068525179f2",
+      "name": "Solon",
+      "died": true,
+      "words": "m",
+      "note": "Killed by Byleth in the Sealed Forest in the academy year.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:b97fad4b-78ec-5020-841c-404af789ad98",
+      "id": "b97fad4b-78ec-5020-841c-404af789ad98",
+      "name": "Kronya",
+      "died": true,
+      "words": "f",
+      "note": "Sacrificed by Solon in the Sealed Forest in the academy year.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:f6292c3b-4e53-5447-9d74-7834b3ef049c",
+      "id": "f6292c3b-4e53-5447-9d74-7834b3ef049c",
+      "name": "Cornelia",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:ae609dec-0af1-53a2-bdf7-4390a40c5189",
+      "id": "ae609dec-0af1-53a2-bdf7-4390a40c5189",
+      "name": "Judith",
+      "died": false,
+      "words": "f",
+      "note": "The Hero of Daphnel.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:ddc07bb2-841c-581b-ba55-2eb8355bc23d",
+      "id": "ddc07bb2-841c-581b-ba55-2eb8355bc23d",
+      "name": "Anna",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:sitri",
+      "id": "",
+      "name": "Sitri",
+      "died": true,
+      "words": "f",
+      "note": "Byleth's mother, a nun of the monastery. Died when Byleth was born.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:seteth's wife",
+      "id": "",
+      "name": "Seteth's wife",
+      "died": true,
+      "words": "f",
+      "note": "Flayn's mother.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:ionius ix",
+      "id": "",
+      "name": "Ionius IX",
+      "died": true,
+      "words": "m",
+      "note": "Former Emperor of Adrestia. Gave Edelgard the crown and died during the five years of war.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:anselma",
+      "id": "",
+      "name": "Anselma",
+      "died": false,
+      "words": "f",
+      "note": "Edelgard's mother, once a consort of the Emperor. Driven from the court long ago; her fate is unknown.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:lambert",
+      "id": "",
+      "name": "Lambert",
+      "died": true,
+      "words": "m",
+      "note": "King of Faerghus, killed in the Tragedy of Duscur.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:lambert's first queen",
+      "id": "",
+      "name": "Lambert's first queen",
+      "died": true,
+      "words": "f",
+      "note": "Dimitri's mother; died in a plague.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:volkhard von arundel",
+      "id": "",
+      "name": "Volkhard von Arundel",
+      "died": false,
+      "words": "m",
+      "note": "Anselma's brother and Edelgard's uncle, known as Lord Arundel.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:rufus",
+      "id": "",
+      "name": "Rufus",
+      "died": true,
+      "words": "m",
+      "note": "Lambert's older brother, regent of Faerghus. Murdered in 1181; Cornelia blamed Dimitri.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:unknown parent of lambert",
+      "id": "",
+      "name": "Unknown parent of Lambert",
+      "died": false,
+      "words": "n",
+      "note": "",
+      "unknown": true,
+      "family": ""
+     },
+     {
+      "key": "n:unknown parent of anselma",
+      "id": "",
+      "name": "Unknown parent of Anselma",
+      "died": false,
+      "words": "n",
+      "note": "",
+      "unknown": true,
+      "family": ""
+     },
+     {
+      "key": "n:glenn",
+      "id": "",
+      "name": "Glenn",
+      "died": true,
+      "words": "m",
+      "note": "Felix's older brother, killed at Duscur protecting Dimitri.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:count galatea",
+      "id": "",
+      "name": "Count Galatea",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:margrave gautier",
+      "id": "",
+      "name": "Margrave Gautier",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:miklan",
+      "id": "",
+      "name": "Miklan",
+      "died": true,
+      "words": "m",
+      "note": "Sylvain's older half-brother, disowned. Stole the Lance of Ruin and died when the Church hunted him down.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:mother of mercedes and emile",
+      "id": "",
+      "name": "Mother of Mercedes and Emile",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:baron bartels",
+      "id": "",
+      "name": "Baron Bartels",
+      "died": true,
+      "words": "m",
+      "note": "Killed in 1176, when his house was slaughtered.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:annette's mother",
+      "id": "",
+      "name": "Annette's mother",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:baron dominic",
+      "id": "",
+      "name": "Baron Dominic",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:unknown parent of gilbert",
+      "id": "",
+      "name": "Unknown parent of Gilbert",
+      "died": false,
+      "words": "n",
+      "note": "",
+      "unknown": true,
+      "family": ""
+     },
+     {
+      "key": "n:lonato",
+      "id": "",
+      "name": "Lonato",
+      "died": true,
+      "words": "m",
+      "note": "Lord of Gaspard who adopted Ashe. Killed rebelling against the Church.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:christophe",
+      "id": "",
+      "name": "Christophe",
+      "died": true,
+      "words": "m",
+      "note": "Lonato's son, executed by the Church.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:duke aegir",
+      "id": "",
+      "name": "Duke Aegir",
+      "died": false,
+      "words": "m",
+      "note": "Former Prime Minister, stripped of power by Edelgard and long held in Enbarr.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:marquis vestra",
+      "id": "",
+      "name": "Marquis Vestra",
+      "died": true,
+      "words": "m",
+      "note": "Removed by his own son Hubert when Edelgard purged the old nobles.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:count hevring",
+      "id": "",
+      "name": "Count Hevring",
+      "died": false,
+      "words": "m",
+      "note": "Minister of Domestic Affairs.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:count bergliez",
+      "id": "",
+      "name": "Count Bergliez",
+      "died": false,
+      "words": "m",
+      "note": "Minister of Military Affairs.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:count varley",
+      "id": "",
+      "name": "Count Varley",
+      "died": false,
+      "words": "m",
+      "note": "Opposed Edelgard, lost his title and is under house arrest.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:bergliez heir",
+      "id": "",
+      "name": "Bergliez heir",
+      "died": false,
+      "words": "m",
+      "note": "Caspar's older brother, who will inherit.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:petra's father",
+      "id": "",
+      "name": "Petra's father",
+      "died": true,
+      "words": "m",
+      "note": "Killed in the war of Dagda and Brigid against the Empire.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:king of brigid",
+      "id": "",
+      "name": "King of Brigid",
+      "died": false,
+      "words": "m",
+      "note": "Petra's grandfather.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:duke riegan",
+      "id": "",
+      "name": "Duke Riegan",
+      "died": true,
+      "words": "m",
+      "note": "Oswald von Riegan, former head of the Alliance. Died and left the post to Claude.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:tiana",
+      "id": "",
+      "name": "Tiana",
+      "died": false,
+      "words": "f",
+      "note": "Duke Riegan's daughter, who vanished many years ago.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:king of almyra",
+      "id": "",
+      "name": "King of Almyra",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:godfrey",
+      "id": "",
+      "name": "Godfrey",
+      "died": true,
+      "words": "m",
+      "note": "Duke Riegan's son and heir. Killed by monsters on the road in 1177.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:count gloucester",
+      "id": "",
+      "name": "Count Gloucester",
+      "died": false,
+      "words": "m",
+      "note": "Leads the Alliance lords who side with the Empire.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:duke goneril",
+      "id": "",
+      "name": "Duke Goneril",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:count ordelia",
+      "id": "",
+      "name": "Count Ordelia",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:holst",
+      "id": "",
+      "name": "Holst",
+      "died": false,
+      "words": "m",
+      "note": "Hilda's older brother and the heir of House Goneril. Guards the border with Almyra.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:margrave edmund",
+      "id": "",
+      "name": "Margrave Edmund",
+      "died": false,
+      "words": "m",
+      "note": "Took the roundtable seat that House Daphnel gave up.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:maya",
+      "id": "",
+      "name": "Maya",
+      "died": false,
+      "words": "f",
+      "note": "Raphael's little sister.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:parent of raphael and maya",
+      "id": "",
+      "name": "Parent of Raphael and Maya",
+      "died": true,
+      "words": "n",
+      "note": "Merchants, killed by monsters on the road in 1177.",
+      "unknown": true,
+      "family": ""
+     },
+     {
+      "key": "n:baron albrecht",
+      "id": "",
+      "name": "Baron Albrecht",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:balthus's younger half-brother",
+      "id": "",
+      "name": "Balthus's younger half-brother",
+      "died": false,
+      "words": "m",
+      "note": "Heir of House Albrecht",
+      "unknown": true,
+      "family": ""
+     },
+     {
+      "key": "n:unknown mother of sylvain",
+      "id": "",
+      "name": "Unknown mother of Sylvain",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": true,
+      "family": ""
+     },
+     {
+      "key": "n:unknown mother of miklan",
+      "id": "",
+      "name": "Unknown mother of Miklan",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": true,
+      "family": ""
+     },
+     {
+      "key": "n:unknown father of mercedes",
+      "id": "",
+      "name": "Unknown father of Mercedes",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": true,
+      "family": ""
+     }
+    ],
+    "parents": [
+     {
+      "id": "kp_mxwsovc68lvu",
+      "parent": "c:e8e9e757-470f-52e6-970f-ba9e72be0865",
+      "child": "c:60ba15be-9416-59a8-a3f6-5efbaf5d4397",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc68mhe",
+      "parent": "n:sitri",
+      "child": "c:60ba15be-9416-59a8-a3f6-5efbaf5d4397",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc68nxv",
+      "parent": "c:cf5642f9-a68b-5eb9-b62e-36293648a08f",
+      "child": "n:sitri",
+      "kind": "adoptive",
+      "secret": {
+       "on": true,
+       "knownBy": [
+        "c:cf5642f9-a68b-5eb9-b62e-36293648a08f"
+       ],
+       "cover": "A girl of the monastery."
+      },
+      "note": "Rhea made and raised her."
+     },
+     {
+      "id": "kp_mxwsovc68o9e",
+      "parent": "c:db20fe7e-680d-52ba-b1a2-f2ba2da3a02e",
+      "child": "c:cf5642f9-a68b-5eb9-b62e-36293648a08f",
+      "kind": "birth",
+      "secret": {
+       "on": true,
+       "knownBy": [
+        "c:cf5642f9-a68b-5eb9-b62e-36293648a08f",
+        "c:dd3afac3-27f4-5fb5-933c-fdcc194f20d8",
+        "c:37246351-6058-55b1-ae3e-7dabb06f894a"
+       ],
+       "cover": ""
+      },
+      "note": "Rhea is Seiros, child of the goddess."
+     },
+     {
+      "id": "kp_mxwsovc68p1c",
+      "parent": "c:db20fe7e-680d-52ba-b1a2-f2ba2da3a02e",
+      "child": "c:dd3afac3-27f4-5fb5-933c-fdcc194f20d8",
+      "kind": "birth",
+      "secret": {
+       "on": true,
+       "knownBy": [
+        "c:cf5642f9-a68b-5eb9-b62e-36293648a08f",
+        "c:dd3afac3-27f4-5fb5-933c-fdcc194f20d8",
+        "c:37246351-6058-55b1-ae3e-7dabb06f894a"
+       ],
+       "cover": ""
+      },
+      "note": "Seteth is Cichol, child of the goddess."
+     },
+     {
+      "id": "kp_mxwsovc68q7d",
+      "parent": "c:dd3afac3-27f4-5fb5-933c-fdcc194f20d8",
+      "child": "c:37246351-6058-55b1-ae3e-7dabb06f894a",
+      "kind": "birth",
+      "secret": {
+       "on": true,
+       "knownBy": [
+        "c:dd3afac3-27f4-5fb5-933c-fdcc194f20d8",
+        "c:37246351-6058-55b1-ae3e-7dabb06f894a",
+        "c:cf5642f9-a68b-5eb9-b62e-36293648a08f"
+       ],
+       "cover": "Seteth's younger sister."
+      },
+      "note": "They pose as brother and sister."
+     },
+     {
+      "id": "kp_mxwsovc68rie",
+      "parent": "n:seteth's wife",
+      "child": "c:37246351-6058-55b1-ae3e-7dabb06f894a",
+      "kind": "birth",
+      "secret": {
+       "on": true,
+       "knownBy": [
+        "c:dd3afac3-27f4-5fb5-933c-fdcc194f20d8",
+        "c:37246351-6058-55b1-ae3e-7dabb06f894a",
+        "c:cf5642f9-a68b-5eb9-b62e-36293648a08f"
+       ],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc68sfw",
+      "parent": "n:ionius ix",
+      "child": "c:04d71d02-9b2b-52fc-86d1-2fe9bcf479a6",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc68t71",
+      "parent": "n:anselma",
+      "child": "c:04d71d02-9b2b-52fc-86d1-2fe9bcf479a6",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc68ulz",
+      "parent": "n:lambert",
+      "child": "c:8079f79b-e978-5d40-8a5c-139294eb122b",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc68vcl",
+      "parent": "n:lambert's first queen",
+      "child": "c:8079f79b-e978-5d40-8a5c-139294eb122b",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc68wo5",
+      "parent": "n:anselma",
+      "child": "c:8079f79b-e978-5d40-8a5c-139294eb122b",
+      "kind": "step",
+      "secret": {
+       "on": true,
+       "knownBy": [
+        "c:8079f79b-e978-5d40-8a5c-139294eb122b",
+        "c:f6292c3b-4e53-5447-9d74-7834b3ef049c",
+        "c:db1beec0-656a-563d-9267-4a84380b93eb"
+       ],
+       "cover": "His stepmother was a Lady Patricia, whom few people ever met."
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc68xjy",
+      "parent": "n:unknown parent of lambert",
+      "child": "n:lambert",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc68ypd",
+      "parent": "n:unknown parent of lambert",
+      "child": "n:rufus",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc68zg8",
+      "parent": "n:unknown parent of anselma",
+      "child": "n:anselma",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc69045",
+      "parent": "n:unknown parent of anselma",
+      "child": "n:volkhard von arundel",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc69119",
+      "parent": "c:4864a1d9-fa5f-524c-bb22-3e58b99452f8",
+      "child": "c:8796b735-7800-5824-bb69-117cd9fd023f",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc692ca",
+      "parent": "c:4864a1d9-fa5f-524c-bb22-3e58b99452f8",
+      "child": "n:glenn",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc693i2",
+      "parent": "n:count galatea",
+      "child": "c:4990bdb7-4b0f-539b-9155-53a7be3aa198",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc694sr",
+      "parent": "n:margrave gautier",
+      "child": "c:1a49eab5-8790-5225-a537-08c8c9b70e55",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc695hw",
+      "parent": "n:margrave gautier",
+      "child": "n:miklan",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc696xt",
+      "parent": "n:mother of mercedes and emile",
+      "child": "c:dc9fc1aa-b2b0-5de0-a186-0f85be7e7497",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc697xb",
+      "parent": "n:mother of mercedes and emile",
+      "child": "c:65c9a046-7f92-5a0f-a412-55a59e74ee03",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc698u8",
+      "parent": "n:baron bartels",
+      "child": "c:65c9a046-7f92-5a0f-a412-55a59e74ee03",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc69957",
+      "parent": "n:baron bartels",
+      "child": "c:dc9fc1aa-b2b0-5de0-a186-0f85be7e7497",
+      "kind": "step",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc69a3m",
+      "parent": "c:b3b21f3f-978a-5c13-af71-353db0c39467",
+      "child": "c:d758a6c4-a60a-5495-90ce-1db20dd4bc77",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc69bc6",
+      "parent": "n:annette's mother",
+      "child": "c:d758a6c4-a60a-5495-90ce-1db20dd4bc77",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc69cdc",
+      "parent": "n:unknown parent of gilbert",
+      "child": "c:b3b21f3f-978a-5c13-af71-353db0c39467",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc69dt4",
+      "parent": "n:unknown parent of gilbert",
+      "child": "n:baron dominic",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc69ers",
+      "parent": "n:lonato",
+      "child": "c:d06f6615-8dba-51e0-8116-246dad90c6e3",
+      "kind": "adoptive",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc69fmd",
+      "parent": "n:lonato",
+      "child": "n:christophe",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc69g6e",
+      "parent": "n:duke aegir",
+      "child": "c:020f7b2c-b783-5cd6-b464-7d53001fb072",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc69hv1",
+      "parent": "n:marquis vestra",
+      "child": "c:548661b5-68a2-5c13-8a83-b3e1a8599f5b",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc69ixo",
+      "parent": "n:count hevring",
+      "child": "c:c64ce12e-8aa5-5fc3-971f-ed621770401f",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc69jl4",
+      "parent": "n:count bergliez",
+      "child": "c:c5a60fb5-0598-500e-b3a6-ffb743cf3bcb",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc69kcb",
+      "parent": "n:count varley",
+      "child": "c:2eb2c5c9-e67f-5599-b497-008135156056",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc69la0",
+      "parent": "n:count bergliez",
+      "child": "n:bergliez heir",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc69mjo",
+      "parent": "n:petra's father",
+      "child": "c:eba363dd-260d-5789-97b3-1feb49fd377e",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc69nf6",
+      "parent": "n:king of brigid",
+      "child": "n:petra's father",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc69ozm",
+      "parent": "n:duke riegan",
+      "child": "n:tiana",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc69pwe",
+      "parent": "n:duke riegan",
+      "child": "n:godfrey",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc69qw7",
+      "parent": "n:tiana",
+      "child": "c:9beaf9b5-8b1b-5d66-b8ca-c95985a66b8c",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc69r4t",
+      "parent": "n:king of almyra",
+      "child": "c:9beaf9b5-8b1b-5d66-b8ca-c95985a66b8c",
+      "kind": "birth",
+      "secret": {
+       "on": true,
+       "knownBy": [
+        "c:9beaf9b5-8b1b-5d66-b8ca-c95985a66b8c"
+       ],
+       "cover": "Claude does not talk about his father."
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc69s74",
+      "parent": "n:count gloucester",
+      "child": "c:92e385ae-b5ec-5e20-bebb-7666c0477236",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc69t82",
+      "parent": "n:duke goneril",
+      "child": "c:9c417e45-cbe8-5e84-8918-1df28393fb79",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc69u0d",
+      "parent": "n:count ordelia",
+      "child": "c:563898c6-568a-57fc-bbb2-b62fffaa7b47",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc69v48",
+      "parent": "n:duke goneril",
+      "child": "n:holst",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc69w63",
+      "parent": "n:margrave edmund",
+      "child": "c:24f51bca-15ad-5703-b5a3-af642f7c6133",
+      "kind": "adoptive",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc69xj6",
+      "parent": "n:parent of raphael and maya",
+      "child": "c:9352fcf5-ab49-5c47-9e14-0f4d3be68c5f",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc69ywj",
+      "parent": "n:parent of raphael and maya",
+      "child": "n:maya",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovc69z11",
+      "parent": "c:cf5642f9-a68b-5eb9-b62e-36293648a08f",
+      "child": "c:46b8b16c-0fa8-59b6-866b-e2c401a4e328",
+      "kind": "guardian",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": "Took him in when he was a servant of House Goneril."
+     },
+     {
+      "id": "kp_mxwbalth12",
+      "parent": "n:baron albrecht",
+      "child": "c:751a5682-d5e4-5dca-8400-ca24139326b4",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwbalth13",
+      "parent": "n:baron albrecht",
+      "child": "n:balthus's younger half-brother",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_warroute0",
+      "parent": "n:unknown mother of sylvain",
+      "child": "c:1a49eab5-8790-5225-a537-08c8c9b70e55",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_warroute1",
+      "parent": "n:unknown mother of miklan",
+      "child": "n:miklan",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_warroute2",
+      "parent": "n:unknown father of mercedes",
+      "child": "c:dc9fc1aa-b2b0-5de0-a186-0f85be7e7497",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     }
+    ],
+    "partners": [
+     {
+      "id": "kr_mxwsovc6a0fv",
+      "a": "c:e8e9e757-470f-52e6-970f-ba9e72be0865",
+      "b": "n:sitri",
+      "kind": "widowed",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kr_mxwsovc6a1kd",
+      "a": "c:dd3afac3-27f4-5fb5-933c-fdcc194f20d8",
+      "b": "n:seteth's wife",
+      "kind": "widowed",
+      "secret": {
+       "on": true,
+       "knownBy": [
+        "c:dd3afac3-27f4-5fb5-933c-fdcc194f20d8",
+        "c:37246351-6058-55b1-ae3e-7dabb06f894a",
+        "c:cf5642f9-a68b-5eb9-b62e-36293648a08f"
+       ],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kr_mxwsovc6a2w0",
+      "a": "n:ionius ix",
+      "b": "n:anselma",
+      "kind": "ex",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": "She was his consort until she had to leave the court."
+     },
+     {
+      "id": "kr_mxwsovc6a3c0",
+      "a": "n:lambert",
+      "b": "n:anselma",
+      "kind": "widowed",
+      "secret": {
+       "on": true,
+       "knownBy": [
+        "c:8079f79b-e978-5d40-8a5c-139294eb122b",
+        "c:f6292c3b-4e53-5447-9d74-7834b3ef049c",
+        "c:db1beec0-656a-563d-9267-4a84380b93eb"
+       ],
+       "cover": "His second wife was a Lady Patricia, whom few people ever met."
+      },
+      "note": "He knew her as Patricia and kept the marriage quiet."
+     },
+     {
+      "id": "kr_mxwsovc6a4fs",
+      "a": "n:lambert",
+      "b": "n:lambert's first queen",
+      "kind": "widowed",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kr_mxwsovc6a5rt",
+      "a": "c:4990bdb7-4b0f-539b-9155-53a7be3aa198",
+      "b": "n:glenn",
+      "kind": "widowed",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": "They were engaged when he died."
+     },
+     {
+      "id": "kr_mxwsovc6a6tr",
+      "a": "c:b3b21f3f-978a-5c13-af71-353db0c39467",
+      "b": "n:annette's mother",
+      "kind": "spouse",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": "He left the family after Duscur."
+     },
+     {
+      "id": "kr_mxwsovc6a74i",
+      "a": "n:king of almyra",
+      "b": "n:tiana",
+      "kind": "spouse",
+      "secret": {
+       "on": true,
+       "knownBy": [
+        "c:9beaf9b5-8b1b-5d66-b8ca-c95985a66b8c"
+       ],
+       "cover": ""
+      },
+      "note": ""
+     }
+    ],
+    "circles": [
+     {
+      "id": "kc_mxwsovc481yu",
+      "name": "Fódlan",
+      "kind": "continent",
+      "parentId": "",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": false,
+      "members": []
+     },
+     {
+      "id": "kc_mxwsovc482df",
+      "name": "Adrestian Empire",
+      "kind": "empire",
+      "parentId": "kc_mxwsovc481yu",
+      "about": "Rules most of Fódlan and keeps growing.",
+      "aliases": [
+       "the Empire",
+       "Adrestia"
+      ],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:04d71d02-9b2b-52fc-86d1-2fe9bcf479a6",
+        "role": "Emperor, head of the Empire",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:548661b5-68a2-5c13-8a83-b3e1a8599f5b",
+        "role": "Marquis Vestra, Edelgard's right hand",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       },
+       {
+        "key": "c:65c9a046-7f92-5a0f-a412-55a59e74ee03",
+        "role": "general, the Death Knight",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:db1beec0-656a-563d-9267-4a84380b93eb",
+        "role": "regent, as Lord Arundel",
+        "secret": true,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "n:count bergliez",
+        "role": "Minister of Military Affairs",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "n:count hevring",
+        "role": "Minister of Domestic Affairs",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovc4834v",
+      "name": "Faerghus Dukedom",
+      "kind": "puppet state",
+      "parentId": "kc_mxwsovc482df",
+      "about": "Western Faerghus and the capital, Fhirdiad. Cornelia seized them and swore loyalty to the Empire.",
+      "aliases": [
+       "the Dukedom"
+      ],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:f6292c3b-4e53-5447-9d74-7834b3ef049c",
+        "role": "ruler",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:d06f6615-8dba-51e0-8116-246dad90c6e3",
+        "role": "fights for House Rowe",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovc484gd",
+      "name": "Kingdom of Faerghus",
+      "kind": "kingdom",
+      "parentId": "kc_mxwsovc481yu",
+      "about": "Most of it has fallen. Houses Fraldarius and Gautier still fight the Dukedom.",
+      "aliases": [
+       "Faerghus",
+       "the Kingdom",
+       "Kingdom loyalists"
+      ],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:8079f79b-e978-5d40-8a5c-139294eb122b",
+        "role": "rightful king, in hiding",
+        "secret": true,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:2901d0c9-57a3-5d17-a5a2-58c54a674211",
+        "role": "retainer, in hiding with Dimitri",
+        "secret": true,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:4864a1d9-fa5f-524c-bb22-3e58b99452f8",
+        "role": "Duke Fraldarius, leads the resistance",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       },
+       {
+        "key": "n:margrave gautier",
+        "role": "margrave",
+        "secret": false,
+        "note": "",
+        "rank": 3
+       },
+       {
+        "key": "c:8796b735-7800-5824-bb69-117cd9fd023f",
+        "role": "heir of House Fraldarius",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:1a49eab5-8790-5225-a537-08c8c9b70e55",
+        "role": "heir of House Gautier",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:4990bdb7-4b0f-539b-9155-53a7be3aa198",
+        "role": "daughter of House Galatea",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:dc9fc1aa-b2b0-5de0-a186-0f85be7e7497",
+        "role": "healer",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:d758a6c4-a60a-5495-90ce-1db20dd4bc77",
+        "role": "mage, niece of Baron Dominic",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:b3b21f3f-978a-5c13-af71-353db0c39467",
+        "role": "knight",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovc485e7",
+      "name": "Leicester Alliance",
+      "kind": "alliance",
+      "parentId": "kc_mxwsovc481yu",
+      "about": "Close to breaking: some lords back the Empire, some oppose it, and Claude keeps up a united front.",
+      "aliases": [
+       "the Alliance"
+      ],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:9beaf9b5-8b1b-5d66-b8ca-c95985a66b8c",
+        "role": "leader of the Alliance",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:ae609dec-0af1-53a2-bdf7-4390a40c5189",
+        "role": "lord of House Daphnel",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "n:holst",
+        "role": "general at the Almyran border",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "n:count gloucester",
+        "role": "roundtable lord",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "n:duke goneril",
+        "role": "roundtable lord",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "n:margrave edmund",
+        "role": "roundtable lord",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "n:count ordelia",
+        "role": "roundtable lord",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:9c417e45-cbe8-5e84-8918-1df28393fb79",
+        "role": "daughter of House Goneril",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:92e385ae-b5ec-5e20-bebb-7666c0477236",
+        "role": "heir of House Gloucester",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:9352fcf5-ab49-5c47-9e14-0f4d3be68c5f",
+        "role": "merchants' son",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:df04d68b-c21a-5e99-811a-07509d184e86",
+        "role": "merchants' son",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:563898c6-568a-57fc-bbb2-b62fffaa7b47",
+        "role": "heir of House Ordelia",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:24f51bca-15ad-5703-b5a3-af642f7c6133",
+        "role": "adopted daughter of House Edmund",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:7760ded2-e954-54c6-82dd-a6e881ffedf7",
+        "role": "mercenary, Jeralt's pupil",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_war_lordsagainsttheempire",
+      "name": "Lords against the Empire",
+      "kind": "faction",
+      "parentId": "kc_mxwsovc485e7",
+      "about": "The Alliance houses that stand against the Empire, led by House Riegan.",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:9beaf9b5-8b1b-5d66-b8ca-c95985a66b8c",
+        "role": "leader",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "n:duke goneril",
+        "role": "lord",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "n:holst",
+        "role": "general",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_war_lordsfortheempire",
+      "name": "Lords for the Empire",
+      "kind": "faction",
+      "parentId": "kc_mxwsovc485e7",
+      "about": "The Alliance houses that side with the Empire, led by House Gloucester.",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "n:count gloucester",
+        "role": "leader",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "n:count ordelia",
+        "role": "lord",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:92e385ae-b5ec-5e20-bebb-7666c0477236",
+        "role": "heir of House Gloucester",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_war_resistancearmy",
+      "name": "Resistance army",
+      "kind": "army",
+      "parentId": "kc_mxwsovc486a2",
+      "about": "The Church and the Black Eagles who turned against Edelgard.",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:60ba15be-9416-59a8-a3f6-5efbaf5d4397",
+        "role": "leader",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:dd3afac3-27f4-5fb5-933c-fdcc194f20d8",
+        "role": "second-in-command",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       },
+       {
+        "key": "c:37246351-6058-55b1-ae3e-7dabb06f894a",
+        "role": "healer",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:020f7b2c-b783-5cd6-b464-7d53001fb072",
+        "role": "son of House Aegir",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:c64ce12e-8aa5-5fc3-971f-ed621770401f",
+        "role": "heir of House Hevring",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:c5a60fb5-0598-500e-b3a6-ffb743cf3bcb",
+        "role": "second son of House Bergliez",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:2eb2c5c9-e67f-5599-b497-008135156056",
+        "role": "daughter of House Varley",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:ee92b36b-4527-563c-8896-7c5bbc457f26",
+        "role": "mage and singer",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:eba363dd-260d-5789-97b3-1feb49fd377e",
+        "role": "ally, heir of Brigid",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:3333ae84-7d65-52f9-8893-2c55d9704704",
+        "role": "knight",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:f0ddc417-c5ef-5c0b-8f1f-984877c01eee",
+        "role": "knight",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:bff98e3f-ab9b-56d0-9083-94d20166e266",
+        "role": "knight",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:46b8b16c-0fa8-59b6-866b-e2c401a4e328",
+        "role": "fighter",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovc486a2",
+      "name": "Church of Seiros",
+      "kind": "church",
+      "parentId": "kc_mxwsovc481yu",
+      "about": "Without its Archbishop. Seteth rallies what is left of it around Byleth.",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:cf5642f9-a68b-5eb9-b62e-36293648a08f",
+        "role": "Archbishop, missing",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:dd3afac3-27f4-5fb5-933c-fdcc194f20d8",
+        "role": "second to the Archbishop",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       },
+       {
+        "key": "c:37246351-6058-55b1-ae3e-7dabb06f894a",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:60ba15be-9416-59a8-a3f6-5efbaf5d4397",
+        "role": "chosen by Rhea to lead in her place",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovc4871k",
+      "name": "Knights of Seiros",
+      "kind": "order",
+      "parentId": "kc_mxwsovc486a2",
+      "about": "Scattered for five years in search of Rhea; Seteth is calling them back.",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:3333ae84-7d65-52f9-8893-2c55d9704704",
+        "role": "knight",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:f0ddc417-c5ef-5c0b-8f1f-984877c01eee",
+        "role": "knight",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:bff98e3f-ab9b-56d0-9083-94d20166e266",
+        "role": "knight",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:46b8b16c-0fa8-59b6-866b-e2c401a4e328",
+        "role": "serves with the knights",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:b3b21f3f-978a-5c13-af71-353db0c39467",
+        "role": "former knight",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:e8e9e757-470f-52e6-970f-ba9e72be0865",
+        "role": "late captain",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_war_rheascaptivity",
+      "name": "Rhea's captivity",
+      "kind": "secret",
+      "parentId": "",
+      "about": "Rhea has been held in Enbarr since Garreg Mach fell.",
+      "aliases": [],
+      "secret": true,
+      "ranked": false,
+      "members": [
+       {
+        "key": "c:04d71d02-9b2b-52fc-86d1-2fe9bcf479a6",
+        "role": "keeps her prisoner",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:cf5642f9-a68b-5eb9-b62e-36293648a08f",
+        "role": "prisoner",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovc488ej",
+      "name": "Garreg Mach Monastery",
+      "kind": "monastery",
+      "parentId": "kc_mxwsovc486a2",
+      "about": "The seat of the Church, in the heart of Fódlan. Fell five years ago, then left to thieves. Now the base of the resistance.",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:60ba15be-9416-59a8-a3f6-5efbaf5d4397",
+        "role": "returned professor",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:dd3afac3-27f4-5fb5-933c-fdcc194f20d8",
+        "role": "speaks for the Church",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:37246351-6058-55b1-ae3e-7dabb06f894a",
+        "role": "resident",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovc489kb",
+      "name": "Officers Academy",
+      "kind": "academy",
+      "parentId": "kc_mxwsovc488ej",
+      "about": "No lessons since the fall of Garreg Mach.",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:60ba15be-9416-59a8-a3f6-5efbaf5d4397",
+        "role": "former professor",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:5ff95369-9384-5c99-862d-0a3887f58cd4",
+        "role": "former professor",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:8f698ae9-d4fc-556f-80df-e01d2c44080c",
+        "role": "former professor and physician",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovc48a78",
+      "name": "Black Eagles",
+      "kind": "house",
+      "parentId": "kc_mxwsovc489kb",
+      "about": "Students from the Adrestian Empire, five years ago.",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:04d71d02-9b2b-52fc-86d1-2fe9bcf479a6",
+        "role": "former house leader",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:548661b5-68a2-5c13-8a83-b3e1a8599f5b",
+        "role": "former student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:020f7b2c-b783-5cd6-b464-7d53001fb072",
+        "role": "former student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:c64ce12e-8aa5-5fc3-971f-ed621770401f",
+        "role": "former student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:c5a60fb5-0598-500e-b3a6-ffb743cf3bcb",
+        "role": "former student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:2eb2c5c9-e67f-5599-b497-008135156056",
+        "role": "former student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:ee92b36b-4527-563c-8896-7c5bbc457f26",
+        "role": "former student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:eba363dd-260d-5789-97b3-1feb49fd377e",
+        "role": "former student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovc48bdb",
+      "name": "Blue Lions",
+      "kind": "house",
+      "parentId": "kc_mxwsovc489kb",
+      "about": "Students from the Kingdom of Faerghus, five years ago.",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:8079f79b-e978-5d40-8a5c-139294eb122b",
+        "role": "former house leader",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:2901d0c9-57a3-5d17-a5a2-58c54a674211",
+        "role": "former student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:8796b735-7800-5824-bb69-117cd9fd023f",
+        "role": "former student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:1a49eab5-8790-5225-a537-08c8c9b70e55",
+        "role": "former student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:4990bdb7-4b0f-539b-9155-53a7be3aa198",
+        "role": "former student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:d06f6615-8dba-51e0-8116-246dad90c6e3",
+        "role": "former student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:dc9fc1aa-b2b0-5de0-a186-0f85be7e7497",
+        "role": "former student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:d758a6c4-a60a-5495-90ce-1db20dd4bc77",
+        "role": "former student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovc48cml",
+      "name": "Golden Deer",
+      "kind": "house",
+      "parentId": "kc_mxwsovc489kb",
+      "about": "Students from the Leicester Alliance, five years ago.",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:9beaf9b5-8b1b-5d66-b8ca-c95985a66b8c",
+        "role": "former house leader",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:9c417e45-cbe8-5e84-8918-1df28393fb79",
+        "role": "former student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:92e385ae-b5ec-5e20-bebb-7666c0477236",
+        "role": "former student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:9352fcf5-ab49-5c47-9e14-0f4d3be68c5f",
+        "role": "former student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:df04d68b-c21a-5e99-811a-07509d184e86",
+        "role": "former student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:563898c6-568a-57fc-bbb2-b62fffaa7b47",
+        "role": "former student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:24f51bca-15ad-5703-b5a3-af642f7c6133",
+        "role": "former student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:7760ded2-e954-54c6-82dd-a6e881ffedf7",
+        "role": "former student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovc48dkq",
+      "name": "Ashen Wolves",
+      "kind": "house",
+      "parentId": "kc_mxwsovc489kb",
+      "about": "The hidden fourth house in Abyss. Disbanded by Rhea.",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:2adfba7d-1071-530a-a7c3-edad90d15382",
+        "role": "former house leader",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:751a5682-d5e4-5dca-8400-ca24139326b4",
+        "role": "former student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:ce10eef9-ae46-55e4-8eaa-d0bcbe0f36f8",
+        "role": "former student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:b7043c20-9a13-5d09-ae96-06512e60d92a",
+        "role": "former student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovc48eo4",
+      "name": "Abyss",
+      "kind": "underground city",
+      "parentId": "kc_mxwsovc488ej",
+      "about": "A refuge for outcasts beneath the monastery.",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:2adfba7d-1071-530a-a7c3-edad90d15382",
+        "role": "former leader",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:751a5682-d5e4-5dca-8400-ca24139326b4",
+        "role": "former resident",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:ce10eef9-ae46-55e4-8eaa-d0bcbe0f36f8",
+        "role": "former resident",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:b7043c20-9a13-5d09-ae96-06512e60d92a",
+        "role": "former resident",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovc48f5z",
+      "name": "Jeralt's Mercenaries",
+      "kind": "mercenary band",
+      "parentId": "",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:e8e9e757-470f-52e6-970f-ba9e72be0865",
+        "role": "late captain",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:60ba15be-9416-59a8-a3f6-5efbaf5d4397",
+        "role": "former member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovc48gck",
+      "name": "Those Who Slither in the Dark",
+      "kind": "cabal",
+      "parentId": "",
+      "about": "Survivors of ancient Agartha who hate the goddess and the Nabateans.",
+      "aliases": [
+       "the Agarthans"
+      ],
+      "secret": true,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:db1beec0-656a-563d-9267-4a84380b93eb",
+        "role": "leader",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:f6292c3b-4e53-5447-9d74-7834b3ef049c",
+        "role": "agent",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:d43b2016-4cc7-5770-bca6-9068525179f2",
+        "role": "late member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:b97fad4b-78ec-5020-841c-404af789ad98",
+        "role": "late member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovc48i07",
+      "name": "Children of the Goddess",
+      "kind": "bloodline",
+      "parentId": "",
+      "about": "",
+      "aliases": [
+       "Nabateans"
+      ],
+      "secret": true,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:db20fe7e-680d-52ba-b1a2-f2ba2da3a02e",
+        "role": "the goddess",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:cf5642f9-a68b-5eb9-b62e-36293648a08f",
+        "role": "Seiros",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:dd3afac3-27f4-5fb5-933c-fdcc194f20d8",
+        "role": "Cichol",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:37246351-6058-55b1-ae3e-7dabb06f894a",
+        "role": "Cethleann",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovc48jjr",
+      "name": "Faerghus childhood friends",
+      "kind": "friends",
+      "parentId": "",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": false,
+      "members": [
+       {
+        "key": "c:8079f79b-e978-5d40-8a5c-139294eb122b",
+        "role": "friend",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:8796b735-7800-5824-bb69-117cd9fd023f",
+        "role": "friend",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:1a49eab5-8790-5225-a537-08c8c9b70e55",
+        "role": "friend",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:4990bdb7-4b0f-539b-9155-53a7be3aa198",
+        "role": "friend",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "n:glenn",
+        "role": "late friend",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovc48k0t",
+      "name": "Mittelfrank Opera Company",
+      "kind": "opera company",
+      "parentId": "",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": false,
+      "members": [
+       {
+        "key": "c:ee92b36b-4527-563c-8896-7c5bbc457f26",
+        "role": "former star",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:8f698ae9-d4fc-556f-80df-e01d2c44080c",
+        "role": "former diva",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     }
+    ],
+    "conflicts": [
+     {
+      "id": "kx_war_0",
+      "a": "kc_mxwsovc48gck",
+      "b": "kc_mxwsovc486a2",
+      "kind": "war",
+      "about": "An ancient hatred of the goddess and her children.",
+      "heat": "high",
+      "secret": true
+     },
+     {
+      "id": "kx_war_1",
+      "a": "kc_mxwsovc482df",
+      "b": "kc_mxwsovc486a2",
+      "kind": "war",
+      "about": "Edelgard declared war on the Church five years ago.",
+      "heat": "high",
+      "secret": false
+     },
+     {
+      "id": "kx_war_2",
+      "a": "kc_mxwsovc482df",
+      "b": "kc_mxwsovc48gck",
+      "kind": "distrust",
+      "about": "Allies of use; each means to be rid of the other.",
+      "heat": "medium",
+      "secret": true
+     },
+     {
+      "id": "kx_war_3",
+      "a": "kc_war_lordsagainsttheempire",
+      "b": "kc_war_lordsfortheempire",
+      "kind": "feud",
+      "about": "Whether the Alliance should resist the Empire or join it.",
+      "heat": "medium",
+      "secret": false
+     },
+     {
+      "id": "kx_war_4",
+      "a": "kc_mxwsovc482df",
+      "b": "kc_mxwsovc485e7",
+      "kind": "distrust",
+      "about": "The Empire wants the Alliance; its lords cannot agree on an answer.",
+      "heat": "medium",
+      "secret": false
+     },
+     {
+      "id": "kx_war_5",
+      "a": "kc_mxwsovc482df",
+      "b": "kc_mxwsovc484gd",
+      "kind": "war",
+      "about": "The Empire backs Cornelia against the last free houses.",
+      "heat": "high",
+      "secret": false
+     },
+     {
+      "id": "kx_war_6",
+      "a": "kc_mxwsovc4834v",
+      "b": "kc_mxwsovc484gd",
+      "kind": "war",
+      "about": "Cornelia means to wipe out what is left of the Kingdom.",
+      "heat": "high",
+      "secret": false
+     }
+    ],
+    "pairSecrets": [
+     {
+      "id": "ks_mxwsovc7a8tf",
+      "a": "c:04d71d02-9b2b-52fc-86d1-2fe9bcf479a6",
+      "b": "c:8079f79b-e978-5d40-8a5c-139294eb122b",
+      "knownBy": [
+       "c:8079f79b-e978-5d40-8a5c-139294eb122b",
+       "c:f6292c3b-4e53-5447-9d74-7834b3ef049c",
+       "c:db1beec0-656a-563d-9267-4a84380b93eb"
+      ],
+      "cover": "Old childhood acquaintances, nothing more."
+     },
+     {
+      "id": "ks_mxwsovc7a9e0",
+      "a": "c:dc9fc1aa-b2b0-5de0-a186-0f85be7e7497",
+      "b": "c:65c9a046-7f92-5a0f-a412-55a59e74ee03",
+      "knownBy": [
+       "c:65c9a046-7f92-5a0f-a412-55a59e74ee03",
+       "c:04d71d02-9b2b-52fc-86d1-2fe9bcf479a6"
+      ],
+      "cover": "Mercedes knows she has a brother named Emile, not that he is Jeritza."
+     }
+    ]
+   }
+  }
+ },
+ "world": {
+  "characters": [
+   {
+    "id": "60ba15be-9416-59a8-a3f6-5efbaf5d4397",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Byleth",
+    "color": "#3d5a80",
+    "category": "Church of Seiros",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Professor",
+      "isRegex": false
+     },
+     {
+      "pattern": "Ashen Demon",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 88,
+        "str": 77,
+        "mag": 55,
+        "dex": 66,
+        "spd": 66,
+        "lck": 66,
+        "def": 55,
+        "res": 55,
+        "cha": 99,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Swordmaster",
+        "level": 40
+       },
+       "profs": {
+        "sword": {
+         "rank": "S",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "A",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "A",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "C",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "A",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "A",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "04d71d02-9b2b-52fc-86d1-2fe9bcf479a6",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Edelgard",
+    "color": "#b0202e",
+    "category": "Adrestian Empire",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Edelgard von Hresvelg",
+      "isRegex": false
+     },
+     {
+      "pattern": "El",
+      "isRegex": false
+     },
+     {
+      "pattern": "Flame Emperor",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 81,
+        "str": 81,
+        "mag": 72,
+        "dex": 61,
+        "spd": 57,
+        "lck": 42,
+        "def": 61,
+        "res": 47,
+        "cha": 85,
+        "mov": 1
+       },
+       "meta": {
+        "class": "Emperor",
+        "level": 38
+       },
+       "profs": {
+        "sword": {
+         "rank": "A",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "C",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "S",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "C",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "A+",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "548661b5-68a2-5c13-8a83-b3e1a8599f5b",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Hubert",
+    "color": "#3b2a4a",
+    "category": "Adrestian Empire",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Hubert von Vestra",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 67,
+        "str": 43,
+        "mag": 80,
+        "dex": 62,
+        "spd": 63,
+        "lck": 51,
+        "def": 45,
+        "res": 57,
+        "cha": 49,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Dark Bishop",
+        "level": 35
+       },
+       "profs": {
+        "sword": {
+         "rank": "E",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "E",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "S",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "C",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "020f7b2c-b783-5cd6-b464-7d53001fb072",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Ferdinand",
+    "color": "#d98a2b",
+    "category": "Church of Seiros",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Ferdinand von Aegir",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 93,
+        "str": 64,
+        "mag": 40,
+        "dex": 56,
+        "spd": 70,
+        "lck": 56,
+        "def": 49,
+        "res": 36,
+        "cha": 57,
+        "mov": 3
+       },
+       "meta": {
+        "class": "Paladin",
+        "level": 34
+       },
+       "profs": {
+        "sword": {
+         "rank": "A",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "S",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "C",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "A",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "C",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "A",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "c64ce12e-8aa5-5fc3-971f-ed621770401f",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Linhardt",
+    "color": "#2f6f62",
+    "category": "Church of Seiros",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Linhardt von Hevring",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 63,
+        "str": 42,
+        "mag": 66,
+        "dex": 56,
+        "spd": 55,
+        "lck": 63,
+        "def": 48,
+        "res": 65,
+        "cha": 43,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Warlock",
+        "level": 32
+       },
+       "profs": {
+        "sword": {
+         "rank": "E",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "E",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "S",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "S",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "E",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "c5a60fb5-0598-500e-b3a6-ffb743cf3bcb",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Caspar",
+    "color": "#5b9bd5",
+    "category": "Church of Seiros",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Caspar von Bergliez",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 97,
+        "str": 65,
+        "mag": 41,
+        "dex": 61,
+        "spd": 62,
+        "lck": 58,
+        "def": 51,
+        "res": 35,
+        "cha": 46,
+        "mov": 3
+       },
+       "meta": {
+        "class": "War Master",
+        "level": 33
+       },
+       "profs": {
+        "sword": {
+         "rank": "C",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "C",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "S",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "S",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "C",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "2eb2c5c9-e67f-5599-b497-008135156056",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Bernadetta",
+    "color": "#8e6bbf",
+    "category": "Church of Seiros",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Bernadetta von Varley",
+      "isRegex": false
+     },
+     {
+      "pattern": "Bernie",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 70,
+        "str": 51,
+        "mag": 40,
+        "dex": 75,
+        "spd": 69,
+        "lck": 41,
+        "def": 41,
+        "res": 39,
+        "cha": 49,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Sniper",
+        "level": 32
+       },
+       "profs": {
+        "sword": {
+         "rank": "C",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "S",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "E",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "C",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "ee92b36b-4527-563c-8896-7c5bbc457f26",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Dorothea",
+    "color": "#a8324a",
+    "category": "Church of Seiros",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Dorothea Arnault",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 76,
+        "str": 30,
+        "mag": 61,
+        "dex": 62,
+        "spd": 57,
+        "lck": 49,
+        "def": 38,
+        "res": 50,
+        "cha": 58,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Gremory",
+        "level": 33
+       },
+       "profs": {
+        "sword": {
+         "rank": "A",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "C",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "E",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "S",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "A",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "C",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "eba363dd-260d-5789-97b3-1feb49fd377e",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Petra",
+    "color": "#5a3d6b",
+    "category": "Church of Seiros",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Petra Macneary",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 83,
+        "str": 59,
+        "mag": 36,
+        "dex": 69,
+        "spd": 85,
+        "lck": 63,
+        "def": 42,
+        "res": 35,
+        "cha": 63,
+        "mov": 3
+       },
+       "meta": {
+        "class": "Assassin",
+        "level": 34
+       },
+       "profs": {
+        "sword": {
+         "rank": "S",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "A",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "A",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "A",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "C",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "C",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "8079f79b-e978-5d40-8a5c-139294eb122b",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Dimitri",
+    "color": "#2a4b8d",
+    "category": "Kingdom of Faerghus",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Dimitri Alexandre Blaiddyd",
+      "isRegex": false
+     },
+     {
+      "pattern": "His Highness",
+      "isRegex": false
+     },
+     {
+      "pattern": "the boar",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 99,
+        "str": 87,
+        "mag": 38,
+        "dex": 69,
+        "spd": 69,
+        "lck": 42,
+        "def": 57,
+        "res": 36,
+        "cha": 77,
+        "mov": 2
+       },
+       "meta": {
+        "class": "High Lord",
+        "level": 40
+       },
+       "profs": {
+        "sword": {
+         "rank": "A",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "S",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "C",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "C",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "2901d0c9-57a3-5d17-a5a2-58c54a674211",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Dedue",
+    "color": "#4a5a3a",
+    "category": "Kingdom of Faerghus",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Dedue Molinaro",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 108,
+        "str": 74,
+        "mag": 30,
+        "dex": 42,
+        "spd": 35,
+        "lck": 44,
+        "def": 70,
+        "res": 35,
+        "cha": 41,
+        "mov": 1
+       },
+       "meta": {
+        "class": "Fortress Knight",
+        "level": 34
+       },
+       "profs": {
+        "sword": {
+         "rank": "C",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "C",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "A",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "C",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "D",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "D",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "8796b735-7800-5824-bb69-117cd9fd023f",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Felix",
+    "color": "#1f3b5c",
+    "category": "Kingdom of Faerghus",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Felix Hugo Fraldarius",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 84,
+        "str": 78,
+        "mag": 42,
+        "dex": 62,
+        "spd": 77,
+        "lck": 55,
+        "def": 51,
+        "res": 35,
+        "cha": 42,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Swordmaster",
+        "level": 38
+       },
+       "profs": {
+        "sword": {
+         "rank": "S",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "C",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "C",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "E-",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "A",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E-",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "d06f6615-8dba-51e0-8116-246dad90c6e3",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Ashe",
+    "color": "#7a9a3a",
+    "category": "Kingdom of Faerghus",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Ashe Ubert",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 68,
+        "str": 51,
+        "mag": 36,
+        "dex": 76,
+        "spd": 71,
+        "lck": 56,
+        "def": 43,
+        "res": 49,
+        "cha": 36,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Sniper",
+        "level": 32
+       },
+       "profs": {
+        "sword": {
+         "rank": "C",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "C",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "A",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "A",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "C",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "E",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "1a49eab5-8790-5225-a537-08c8c9b70e55",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Sylvain",
+    "color": "#b7452f",
+    "category": "Kingdom of Faerghus",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Sylvain Jose Gautier",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 98,
+        "str": 65,
+        "mag": 42,
+        "dex": 48,
+        "spd": 70,
+        "lck": 49,
+        "def": 56,
+        "res": 38,
+        "cha": 57,
+        "mov": 3
+       },
+       "meta": {
+        "class": "Paladin",
+        "level": 34
+       },
+       "profs": {
+        "sword": {
+         "rank": "A",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "A",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "C",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E-",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "C",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "C",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "A+",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "dc9fc1aa-b2b0-5de0-a186-0f85be7e7497",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Mercedes",
+    "color": "#a98bc9",
+    "category": "Kingdom of Faerghus",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Mercedes von Martritz",
+      "isRegex": false
+     },
+     {
+      "pattern": "Mercie",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 64,
+        "str": 37,
+        "mag": 72,
+        "dex": 62,
+        "spd": 58,
+        "lck": 54,
+        "def": 44,
+        "res": 65,
+        "cha": 58,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Bishop",
+        "level": 32
+       },
+       "profs": {
+        "sword": {
+         "rank": "E",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "C",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "E",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "B+",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "C",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "d758a6c4-a60a-5495-90ce-1db20dd4bc77",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Annette",
+    "color": "#e07b39",
+    "category": "Kingdom of Faerghus",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Annette Fantine Dominic",
+      "isRegex": false
+     },
+     {
+      "pattern": "Annie",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 55,
+        "str": 43,
+        "mag": 73,
+        "dex": 69,
+        "spd": 50,
+        "lck": 49,
+        "def": 40,
+        "res": 41,
+        "cha": 49,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Warlock",
+        "level": 33
+       },
+       "profs": {
+        "sword": {
+         "rank": "E",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "C",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "C",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "A",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "A",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "C",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "C",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "4990bdb7-4b0f-539b-9155-53a7be3aa198",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Ingrid",
+    "color": "#c9a43a",
+    "category": "Kingdom of Faerghus",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Ingrid Brandl Galatea",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 79,
+        "str": 51,
+        "mag": 49,
+        "dex": 56,
+        "spd": 83,
+        "lck": 62,
+        "def": 51,
+        "res": 58,
+        "cha": 64,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Falcon Knight",
+        "level": 34
+       },
+       "profs": {
+        "sword": {
+         "rank": "C",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "A",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "C",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "A",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "A",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "C",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "9beaf9b5-8b1b-5d66-b8ca-c95985a66b8c",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Claude",
+    "color": "#c8a81f",
+    "category": "Leicester Alliance",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Claude von Riegan",
+      "isRegex": false
+     },
+     {
+      "pattern": "Khalid",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 71,
+        "str": 61,
+        "mag": 40,
+        "dex": 89,
+        "spd": 76,
+        "lck": 63,
+        "def": 50,
+        "res": 42,
+        "cha": 76,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Wyvern Master",
+        "level": 38
+       },
+       "profs": {
+        "sword": {
+         "rank": "A",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "A",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "A",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "A",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "A",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "C",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "C",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "B",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "92e385ae-b5ec-5e20-bebb-7666c0477236",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Lorenz",
+    "color": "#7b4a9e",
+    "category": "Leicester Alliance",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Lorenz Hellman Gloucester",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 99,
+        "str": 58,
+        "mag": 57,
+        "dex": 62,
+        "spd": 57,
+        "lck": 48,
+        "def": 55,
+        "res": 56,
+        "cha": 46,
+        "mov": 3
+       },
+       "meta": {
+        "class": "Dark Knight",
+        "level": 33
+       },
+       "profs": {
+        "sword": {
+         "rank": "A",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "C",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "A",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "C",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "C",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "A",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "9352fcf5-ab49-5c47-9e14-0f4d3be68c5f",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Raphael",
+    "color": "#d9a066",
+    "category": "Leicester Alliance",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Raphael Kirsten",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 114,
+        "str": 73,
+        "mag": 31,
+        "dex": 48,
+        "spd": 33,
+        "lck": 49,
+        "def": 63,
+        "res": 36,
+        "cha": 51,
+        "mov": 3
+       },
+       "meta": {
+        "class": "War Master",
+        "level": 33
+       },
+       "profs": {
+        "sword": {
+         "rank": "C",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "C",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "B+",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "E",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "df04d68b-c21a-5e99-811a-07509d184e86",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Ignatz",
+    "color": "#5a8a6a",
+    "category": "Leicester Alliance",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Ignatz Victor",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 70,
+        "str": 51,
+        "mag": 42,
+        "dex": 69,
+        "spd": 70,
+        "lck": 76,
+        "def": 43,
+        "res": 49,
+        "cha": 45,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Sniper",
+        "level": 32
+       },
+       "profs": {
+        "sword": {
+         "rank": "A",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "C",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "C",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "E",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "563898c6-568a-57fc-bbb2-b62fffaa7b47",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Lysithea",
+    "color": "#d9d9e8",
+    "category": "Leicester Alliance",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Lysithea von Ordelia",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 48,
+        "str": 30,
+        "mag": 86,
+        "dex": 82,
+        "spd": 69,
+        "lck": 40,
+        "def": 36,
+        "res": 41,
+        "cha": 44,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Gremory",
+        "level": 34
+       },
+       "profs": {
+        "sword": {
+         "rank": "E",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "E",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "S",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "A",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "E",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "24f51bca-15ad-5703-b5a3-af642f7c6133",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Marianne",
+    "color": "#6b8fb5",
+    "category": "Leicester Alliance",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Marianne von Edmund",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 68,
+        "str": 30,
+        "mag": 73,
+        "dex": 56,
+        "spd": 57,
+        "lck": 49,
+        "def": 39,
+        "res": 64,
+        "cha": 57,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Bishop",
+        "level": 28
+       },
+       "profs": {
+        "sword": {
+         "rank": "E",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "C",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "E",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "A",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "E",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "C",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "9c417e45-cbe8-5e84-8918-1df28393fb79",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Hilda",
+    "color": "#e88fb0",
+    "category": "Leicester Alliance",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Hilda Valentine Goneril",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 94,
+        "str": 66,
+        "mag": 36,
+        "dex": 42,
+        "spd": 70,
+        "lck": 49,
+        "def": 49,
+        "res": 39,
+        "cha": 76,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Wyvern Lord",
+        "level": 34
+       },
+       "profs": {
+        "sword": {
+         "rank": "A",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "A",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "A",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "C",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "C",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "B",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "7760ded2-e954-54c6-82dd-a6e881ffedf7",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Leonie",
+    "color": "#d96b2b",
+    "category": "Leicester Alliance",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Leonie Pinelli",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 78,
+        "str": 59,
+        "mag": 38,
+        "dex": 76,
+        "spd": 84,
+        "lck": 56,
+        "def": 57,
+        "res": 36,
+        "cha": 57,
+        "mov": 3
+       },
+       "meta": {
+        "class": "Bow Knight",
+        "level": 34
+       },
+       "profs": {
+        "sword": {
+         "rank": "A",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "C",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "A",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "A",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "C",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "A",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "2adfba7d-1071-530a-a7c3-edad90d15382",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Yuri",
+    "color": "#7d5ba6",
+    "category": "Ashen Wolves",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Yuri Leclerc",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 64,
+        "str": 59,
+        "mag": 55,
+        "dex": 68,
+        "spd": 92,
+        "lck": 77,
+        "def": 48,
+        "res": 51,
+        "cha": 71,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Trickster",
+        "level": 36
+       },
+       "profs": {
+        "sword": {
+         "rank": "S",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "A",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "C",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "751a5682-d5e4-5dca-8400-ca24139326b4",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Balthus",
+    "color": "#7a5c3a",
+    "category": "Ashen Wolves",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Balthus von Albrecht",
+      "isRegex": false
+     },
+     {
+      "pattern": "King of Grappling",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 100,
+        "str": 71,
+        "mag": 48,
+        "dex": 39,
+        "spd": 46,
+        "lck": 35,
+        "def": 69,
+        "res": 43,
+        "cha": 46,
+        "mov": 3
+       },
+       "meta": {
+        "class": "War Master",
+        "level": 36
+       },
+       "profs": {
+        "sword": {
+         "rank": "A",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "S",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "S",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E-",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E-",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "C",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E-",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "A+",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "crest_chevalier"
+       ],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "ce10eef9-ae46-55e4-8eaa-d0bcbe0f36f8",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Constance",
+    "color": "#e0c05a",
+    "category": "Ashen Wolves",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Constance von Nuvelle",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 51,
+        "str": 32,
+        "mag": 84,
+        "dex": 68,
+        "spd": 60,
+        "lck": 42,
+        "def": 39,
+        "res": 51,
+        "cha": 62,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Dark Flier",
+        "level": 36
+       },
+       "profs": {
+        "sword": {
+         "rank": "E",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "E",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "S",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "A",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "b7043c20-9a13-5d09-ae96-06512e60d92a",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Hapi",
+    "color": "#b04a4a",
+    "category": "Ashen Wolves",
+    "imageFit": "",
+    "aliases": [],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 69,
+        "str": 41,
+        "mag": 76,
+        "dex": 70,
+        "spd": 51,
+        "lck": 40,
+        "def": 42,
+        "res": 61,
+        "cha": 43,
+        "mov": 3
+       },
+       "meta": {
+        "class": "Valkyrie",
+        "level": 36
+       },
+       "profs": {
+        "sword": {
+         "rank": "E",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "E",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "S",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "A",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "C",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "B",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "cf5642f9-a68b-5eb9-b62e-36293648a08f",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Rhea",
+    "color": "#2f7d5a",
+    "category": "Church of Seiros",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Lady Rhea",
+      "isRegex": false
+     },
+     {
+      "pattern": "Archbishop",
+      "isRegex": false
+     },
+     {
+      "pattern": "Seiros",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 86,
+        "str": 52,
+        "mag": 65,
+        "dex": 56,
+        "spd": 56,
+        "lck": 56,
+        "def": 43,
+        "res": 60,
+        "cha": 97,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Archbishop",
+        "level": 45
+       },
+       "profs": {
+        "sword": {
+         "rank": "S",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "A",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "S",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "C",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "C",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "dd3afac3-27f4-5fb5-933c-fdcc194f20d8",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Seteth",
+    "color": "#3a6b4a",
+    "category": "Church of Seiros",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Cichol",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 92,
+        "str": 65,
+        "mag": 51,
+        "dex": 70,
+        "spd": 67,
+        "lck": 49,
+        "def": 43,
+        "res": 41,
+        "cha": 65,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Wyvern Lord",
+        "level": 38
+       },
+       "profs": {
+        "sword": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "S",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "B+",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "A",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "C",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "A",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "A",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "A",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "37246351-6058-55b1-ae3e-7dabb06f894a",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Flayn",
+    "color": "#7fc4a2",
+    "category": "Church of Seiros",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Cethleann",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 56,
+        "str": 37,
+        "mag": 77,
+        "dex": 62,
+        "spd": 48,
+        "lck": 46,
+        "def": 36,
+        "res": 72,
+        "cha": 65,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Bishop",
+        "level": 32
+       },
+       "profs": {
+        "sword": {
+         "rank": "E",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "E",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "A",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "S",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "E",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "e8e9e757-470f-52e6-970f-ba9e72be0865",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Jeralt",
+    "color": "#7a6a4a",
+    "category": "Church of Seiros",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Blade Breaker",
+      "isRegex": false
+     },
+     {
+      "pattern": "Jeralt Reus Eisner",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 94,
+        "str": 64,
+        "mag": 30,
+        "dex": 62,
+        "spd": 54,
+        "lck": 40,
+        "def": 49,
+        "res": 48,
+        "cha": 49,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Mercenary",
+        "level": 40
+       },
+       "profs": {
+        "sword": {
+         "rank": "B+",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "B",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "B",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "B",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "D",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "db20fe7e-680d-52ba-b1a2-f2ba2da3a02e",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Sothis",
+    "color": "#5ac48a",
+    "category": "Church of Seiros",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "The Beginning",
+      "isRegex": false
+     },
+     {
+      "pattern": "the Goddess",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 71,
+        "str": 43,
+        "mag": 93,
+        "dex": 56,
+        "spd": 56,
+        "lck": 89,
+        "def": 43,
+        "res": 85,
+        "cha": 99,
+        "mov": 3
+       },
+       "meta": {
+        "class": "Enlightened One",
+        "level": 99
+       },
+       "profs": {
+        "sword": {
+         "rank": "S",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "E",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "S+",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "S+",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "S+",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "5ff95369-9384-5c99-862d-0a3887f58cd4",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Hanneman",
+    "color": "#8a7a5a",
+    "category": "Church of Seiros",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Hanneman von Essar",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 77,
+        "str": 43,
+        "mag": 78,
+        "dex": 62,
+        "spd": 35,
+        "lck": 49,
+        "def": 36,
+        "res": 57,
+        "cha": 48,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Warlock",
+        "level": 34
+       },
+       "profs": {
+        "sword": {
+         "rank": "E",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "E",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "S",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "A",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "C",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "8f698ae9-d4fc-556f-80df-e01d2c44080c",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Manuela",
+    "color": "#b8326a",
+    "category": "Church of Seiros",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Manuela Casagranda",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 91,
+        "str": 53,
+        "mag": 48,
+        "dex": 56,
+        "spd": 83,
+        "lck": 52,
+        "def": 42,
+        "res": 44,
+        "cha": 69,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Bishop",
+        "level": 34
+       },
+       "profs": {
+        "sword": {
+         "rank": "A",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "C",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "C",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "A",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "C",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "3333ae84-7d65-52f9-8893-2c55d9704704",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Catherine",
+    "color": "#d9c04a",
+    "category": "Church of Seiros",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Thunderstrike",
+      "isRegex": false
+     },
+     {
+      "pattern": "Cassandra Charlon",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 92,
+        "str": 70,
+        "mag": 36,
+        "dex": 56,
+        "spd": 75,
+        "lck": 43,
+        "def": 42,
+        "res": 37,
+        "cha": 35,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Swordmaster",
+        "level": 38
+       },
+       "profs": {
+        "sword": {
+         "rank": "S",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "A",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "C",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "f0ddc417-c5ef-5c0b-8f1f-984877c01eee",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Shamir",
+    "color": "#3a4a5a",
+    "category": "Church of Seiros",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Shamir Nevrand",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 71,
+        "str": 58,
+        "mag": 35,
+        "dex": 75,
+        "spd": 56,
+        "lck": 76,
+        "def": 37,
+        "res": 35,
+        "cha": 43,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Sniper",
+        "level": 37
+       },
+       "profs": {
+        "sword": {
+         "rank": "A",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "S",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "C",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "A",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "46b8b16c-0fa8-59b6-866b-e2c401a4e328",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Cyril",
+    "color": "#9a6a3a",
+    "category": "Church of Seiros",
+    "imageFit": "",
+    "aliases": [],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 85,
+        "str": 55,
+        "mag": 48,
+        "dex": 78,
+        "spd": 76,
+        "lck": 66,
+        "def": 45,
+        "res": 41,
+        "cha": 48,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Wyvern Rider",
+        "level": 32
+       },
+       "profs": {
+        "sword": {
+         "rank": "E",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "A",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "A",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "E",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "E",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "C",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "B",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "bff98e3f-ab9b-56d0-9083-94d20166e266",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Alois",
+    "color": "#9a8a6a",
+    "category": "Church of Seiros",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Alois Rangeld",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 86,
+        "str": 71,
+        "mag": 33,
+        "dex": 48,
+        "spd": 56,
+        "lck": 42,
+        "def": 55,
+        "res": 37,
+        "cha": 57,
+        "mov": 3
+       },
+       "meta": {
+        "class": "War Master",
+        "level": 36
+       },
+       "profs": {
+        "sword": {
+         "rank": "A",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "A",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "S",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "A",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "b3b21f3f-978a-5c13-af71-353db0c39467",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Gilbert",
+    "color": "#6a7a8a",
+    "category": "Kingdom of Faerghus",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Gustave Eddie Dominic",
+      "isRegex": false
+     },
+     {
+      "pattern": "Gustave",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 101,
+        "str": 65,
+        "mag": 35,
+        "dex": 62,
+        "spd": 42,
+        "lck": 40,
+        "def": 61,
+        "res": 35,
+        "cha": 49,
+        "mov": 1
+       },
+       "meta": {
+        "class": "Fortress Knight",
+        "level": 35
+       },
+       "profs": {
+        "sword": {
+         "rank": "A",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "A",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "S",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "A",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "65c9a046-7f92-5a0f-a412-55a59e74ee03",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Jeritza",
+    "color": "#2a2a3a",
+    "category": "Adrestian Empire",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Jeritza von Hrym",
+      "isRegex": false
+     },
+     {
+      "pattern": "Death Knight",
+      "isRegex": false
+     },
+     {
+      "pattern": "Emile",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 79,
+        "str": 74,
+        "mag": 42,
+        "dex": 49,
+        "spd": 78,
+        "lck": 41,
+        "def": 63,
+        "res": 42,
+        "cha": 42,
+        "mov": 3
+       },
+       "meta": {
+        "class": "Death Knight",
+        "level": 38
+       },
+       "profs": {
+        "sword": {
+         "rank": "S",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "S",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "B",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "4864a1d9-fa5f-524c-bb22-3e58b99452f8",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Rodrigue",
+    "color": "#4a5a8a",
+    "category": "Kingdom of Faerghus",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Rodrigue Achille Fraldarius",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 90,
+        "str": 66,
+        "mag": 36,
+        "dex": 62,
+        "spd": 66,
+        "lck": 48,
+        "def": 58,
+        "res": 44,
+        "cha": 66,
+        "mov": 3
+       },
+       "meta": {
+        "class": "Paladin",
+        "level": 37
+       },
+       "profs": {
+        "sword": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "S",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "A",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "C",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "A",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "C",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "A+",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "db1beec0-656a-563d-9267-4a84380b93eb",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Thales",
+    "color": "#4a1a3a",
+    "category": "Those Who Slither in the Dark",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Lord Arundel",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 96,
+        "str": 45,
+        "mag": 95,
+        "dex": 80,
+        "spd": 68,
+        "lck": 50,
+        "def": 62,
+        "res": 82,
+        "cha": 75,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Dark Bishop",
+        "level": 48
+       },
+       "profs": {
+        "sword": {
+         "rank": "C",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "C",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "S+",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "S",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "C",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "d43b2016-4cc7-5770-bca6-9068525179f2",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Solon",
+    "color": "#3a2a4a",
+    "category": "Those Who Slither in the Dark",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Tomas",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 80,
+        "str": 36,
+        "mag": 84,
+        "dex": 68,
+        "spd": 58,
+        "lck": 42,
+        "def": 48,
+        "res": 70,
+        "cha": 42,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Dark Bishop",
+        "level": 42
+       },
+       "profs": {
+        "sword": {
+         "rank": "E",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "E",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "S",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "b97fad4b-78ec-5020-841c-404af789ad98",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Kronya",
+    "color": "#6a1a2a",
+    "category": "Those Who Slither in the Dark",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Monica",
+      "isRegex": false
+     },
+     {
+      "pattern": "Monica von Ochs",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 72,
+        "str": 66,
+        "mag": 38,
+        "dex": 74,
+        "spd": 84,
+        "lck": 46,
+        "def": 44,
+        "res": 40,
+        "cha": 40,
+        "mov": 3
+       },
+       "meta": {
+        "class": "Assassin",
+        "level": 36
+       },
+       "profs": {
+        "sword": {
+         "rank": "S",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "A",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "A",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "f6292c3b-4e53-5447-9d74-7834b3ef049c",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Cornelia",
+    "color": "#5a2a5a",
+    "category": "Kingdom of Faerghus",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Cornelia Arnim",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 74,
+        "str": 32,
+        "mag": 84,
+        "dex": 70,
+        "spd": 60,
+        "lck": 42,
+        "def": 42,
+        "res": 68,
+        "cha": 60,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Gremory",
+        "level": 38
+       },
+       "profs": {
+        "sword": {
+         "rank": "E",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "E",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "S",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "S",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "ae609dec-0af1-53a2-bdf7-4390a40c5189",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Judith",
+    "color": "#5a6a3a",
+    "category": "Leicester Alliance",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Daphnel Judith",
+      "isRegex": false
+     },
+     {
+      "pattern": "The Hero of Daphnel",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 82,
+        "str": 62,
+        "mag": 36,
+        "dex": 72,
+        "spd": 78,
+        "lck": 52,
+        "def": 50,
+        "res": 40,
+        "cha": 66,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Hero",
+        "level": 36
+       },
+       "profs": {
+        "sword": {
+         "rank": "S",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "A",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "A",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "A+",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "ddc07bb2-841c-581b-ba55-2eb8355bc23d",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Anna",
+    "color": "#c0302a",
+    "category": "Merchants",
+    "imageFit": "",
+    "aliases": [],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 68,
+        "str": 55,
+        "mag": 49,
+        "dex": 76,
+        "spd": 65,
+        "lck": 75,
+        "def": 44,
+        "res": 49,
+        "cha": 60,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Trickster",
+        "level": 32
+       },
+       "profs": {
+        "sword": {
+         "rank": "S",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "A",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "E",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "C",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "E",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   }
+  ],
+  "personaData": {},
+  "master_items": {}
+ }
+}

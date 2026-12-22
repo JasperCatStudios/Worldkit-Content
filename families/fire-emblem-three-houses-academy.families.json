@@ -543,13 +543,6 @@
    "unknown": true
   },
   {
-   "name": "Unknown aunt or uncle of Claude",
-   "died": false,
-   "words": "n",
-   "note": "",
-   "unknown": true
-  },
-  {
    "name": "Baron Albrecht",
    "died": false,
    "words": "m",
@@ -921,18 +914,6 @@
    "child": "Cyril",
    "kind": "guardian",
    "note": "Took him in from Almyra."
-  },
-  {
-   "parent": "Duke Riegan",
-   "child": "Unknown aunt or uncle of Claude",
-   "kind": "birth",
-   "note": ""
-  },
-  {
-   "parent": "Unknown aunt or uncle of Claude",
-   "child": "Balthus",
-   "kind": "birth",
-   "note": ""
   },
   {
    "parent": "Baron Albrecht",
