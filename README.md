@@ -15,7 +15,8 @@ Worldkit-Content/
   characters/    character packs, each with combat sheets filled in
   items/         item databases for the Inventory tab (items and presets); import from the Content Kit under Item databases
   regex/         SillyTavern regex scripts that dress the bond, vitals and inventory blocks under replies, plus three looks (parchment, persona, tactical)
-  sprites/       (planned) battle figures: one folder is one pack to choose
+  sprites/       battle figures and effects: one folder is one pack to choose
+    spirit-effects/  beams, spells, barriers, sword cuts, petals and playing cards for the battle map (Bleach rules)
   maps/          (planned) battle map pictures: one folder is one pack; an optional ground.json says which tiles are what
   loras/         (planned) picture styles: small .lora.json files with a link, because the files are too big for git
   animation/     (planned) movement data for making battle figures
@@ -107,3 +108,9 @@ The audio was generated with ElevenLabs Sound Effects v3 under the author's own 
 
 - **A world:** Combat, Settings, World types, **Export** on a custom world gives a `.json` file anyone can import with **Import a world type file**.
 - **Characters:** the character export now includes combat sheets. Importing a file from somebody else adds the people next to yours; names already in use are renamed unless you choose otherwise.
+
+## Spirit energy effects
+
+`sprites/spirit-effects/` is original pixel art, drawn from formulas by `tools/draw-spirit-effects.py`. Nothing in it is taken or traced from a game. Run the script to draw it again (needs Python with numpy and Pillow).
+
+A file is named after the ability it belongs to, then what it is: `NAME.shot.webp` flies to the target, `NAME.beam.webp` reaches from one to the other, `NAME.effect.webp` lands on somebody. To use one for your own ability, copy it under that ability's name.
