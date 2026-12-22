@@ -1,21 +1,19 @@
 /**
- * Lists the battle maps you keep in this folder for yourself, so that every SillyTavern profile can use one copy.
+ * Lists the pictures and sounds you keep in this folder for yourself, so that every SillyTavern profile can use one copy.
  *
  *   node tools/build-local.mjs
  *
- * Put NAME.map.webp (6 tiles wide, 8 tall), NAME.scene.webp and any.scene.webp in local/maps/, and if you like the ground
- * under them in local/ground.json ({ "map-name": eight rows }). Run this again after adding or renaming one. Git ignores
- * the whole local/ folder: nothing in it is ever published.
+ * local/ is arranged like the kit itself: local/maps/, local/sprites/, local/combat-art/, and local/sounds/NAME/map.json.
+ * Run this again after adding or renaming something. Git ignores the whole local/ folder: nothing in it is ever published.
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { readPacks } from './packs.mjs';
 
 const local = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'local');
-const folder = path.join(local, 'maps');
-fs.mkdirSync(folder, { recursive: true });
-const maps = fs.readdirSync(folder).filter(f => /\.(map|scene)(\.\d+)?\.(webp|png|jpe?g|gif|avif)$/i.test(f)).sort();
-const groundFile = path.join(local, 'ground.json');
-const ground = fs.existsSync(groundFile) ? JSON.parse(fs.readFileSync(groundFile, 'utf8')) : {};
-fs.writeFileSync(path.join(local, 'index.json'), `${JSON.stringify({ maps, ground })}\n`);
-console.log(`local/index.json: ${maps.length} pictures, ground for ${Object.keys(ground).length} maps`);
+fs.mkdirSync(path.join(local, 'maps'), { recursive: true });
+const packs = readPacks(local, 'local/');
+fs.writeFileSync(path.join(local, 'packs.json'), `${JSON.stringify(packs)}\n`);
+const count = (kind) => packs[kind].reduce((n, p) => n + p.files.length, 0);
+console.log(`local/packs.json: ${count('maps')} map pictures, ${count('sprites')} figures and effects, ${count('combat-art')} combat art, ${packs.sounds.length} sound packs`);

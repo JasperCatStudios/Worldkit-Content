@@ -18,7 +18,8 @@ Worldkit-Content/
   sprites/       battle figures and effects: one folder is one pack to choose
     battle-effects/  every element, weapon hits, healing and guarding for the battle map (any world)
     spirit-effects/  beams, spells, barriers, sword cuts, petals and playing cards for the battle map (Bleach rules)
-  maps/          (planned) battle map pictures: one folder is one pack; an optional ground.json says which tiles are what
+  maps/          battle map pictures: one folder is one pack; an optional ground.json says which tiles are what (none yet)
+  combat-art/    cut-in pictures for fights: one folder is one pack (none yet)
   loras/         (planned) picture styles: small .lora.json files with a link, because the files are too big for git
   animation/     (planned) movement data for making battle figures
   sounds/        sound packs: one folder with a map.json is one pack
@@ -124,9 +125,22 @@ The audio was generated with ElevenLabs Sound Effects v3 under the author's own 
 
 `sprites/battle-effects/` has a hit, a critical hit and something that flies for fire, thunder, ice, water, wind, earth, plant, light, dark and anti-magic, simpler ones for blood, poison, space and illusion, and plain weapon hits, healing, wards and releases. It is original pixel art from the same script as below. The files are named `Battle Fire` and so on, so they never replace your own `fire.effect.webp`. The battle map's sounds come from `sounds/effects/` and `sounds/common/`.
 
+## Adding maps, figures, combat art or sounds
+
+WorldKit finds these by itself once somebody has the kit. There is nothing to switch on.
+
+| Put it in | Named |
+| --- | --- |
+| `maps/<pack>/` | `Old Bridge.map.webp` (6 by 8 tiles, 540 by 720), `Old Bridge.scene.webp`, and `ground.json`: `{ "old_bridge": [eight rows of six] }`, `f` forest, `m` mountain, `w` water, `#` wall, `.` open |
+| `sprites/<pack>/` | `Name.idle.webp`, `ready`, `attack`, `hurt`; `Name.effect.webp`, `shot`, `beam` |
+| `combat-art/<pack>/` | `Name.What.webp`, as WorldKit names combat art |
+| `sounds/<pack>/` | audio files and a `map.json`; names such as `battle_fire` or `battle_victory` are used by the battle map |
+
+Then run `node tools/build-catalog.mjs` and commit everything, `packs.json` included. Only add work you made or may share.
+
 ## Your own maps, shared by every profile
 
-Put battle map pictures in `local/maps/`, and optionally their ground in `local/ground.json`, then run `node tools/build-local.mjs`. Git ignores `local/`, so nothing in it is published. Updating keeps it; removing the kit deletes it, so keep a copy.
+Put battle map pictures in `local/maps/`, and optionally their ground in `local/maps/ground.json`, then run `node tools/build-local.mjs`. `local/sprites/`, `local/combat-art/` and `local/sounds/<pack>/` work the same way. Git ignores `local/`, so nothing in it is published. To share something later, move it from `local/maps/` to `maps/<pack>/`. Updating keeps it; removing the kit deletes it, so keep a copy.
 
 ## Spirit energy effects
 

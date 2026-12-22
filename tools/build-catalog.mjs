@@ -9,6 +9,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { readPacks } from './packs.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const items = [];
@@ -144,15 +145,14 @@ for (const f of list('animation', n => /\.(json|zip)$/i.test(n))) {
     items.push({ type: 'animation', name: titleCase(f.replace(/\.(json|zip)$/i, '')), file: `animation/${f}`, description: 'Movement data for making battle figures.' });
 }
 
-// Folders under art/, sprites/ and maps/ are not listed here: the Content Kit finds them by itself. The one entry below is
+// Folders under art/, sprites/, maps/ and combat-art/ are not listed here: the Content Kit finds them by itself. The one entry below is
 // for versions of Worldkit that do not.
 if (fs.existsSync(path.join(root, 'art', 'fire-emblem'))) {
     items.push({ type: 'art', name: 'Fire Emblem artwork', file: 'art/fire-emblem/banners/neutral.png', description: 'House banners. Used straight from the download.' });
 }
 
-// Which pictures each sprite pack holds, for a kit that was downloaded whole: a browser cannot list a folder.
-const packs = Object.fromEntries(list('sprites', n => fs.statSync(path.join(root, 'sprites', n)).isDirectory()).map(dir => [dir, list(`sprites/${dir}`, n => /\.(webp|png)$/i.test(n))]));
-fs.writeFileSync(path.join(root, 'sprites', 'index.json'), `${JSON.stringify(packs, null, 1)}\n`);
+// packs.json: what WorldKit uses by itself from a kit that was downloaded whole (maps, figures, effects, combat art, sounds).
+fs.writeFileSync(path.join(root, 'packs.json'), `${JSON.stringify(readPacks(root), null, 1)}\n`);
 
 // Sizes, in bytes, so the extension can show what a download weighs before anyone presses it. An item is its file;
 // artwork is its whole folder; a sound pack (when there is one) is the sum of its map and every audio file.
