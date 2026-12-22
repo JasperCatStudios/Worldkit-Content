@@ -2,7 +2,7 @@
  "version": "2.1.0",
  "metadata": {
   "name": "Fire Emblem: Three Houses, Academy phase",
-  "description": "49 characters with combat sheets and the Fire Emblem rules switched on. No portraits, no lorebook.",
+  "description": "49 characters with combat sheets, their family trees and circles, and the Fire Emblem rules switched on. No portraits, no lorebook.",
   "author": "WorldKit"
  },
  "config": {
@@ -29,7 +29,2689 @@
    "Merchants",
    "Those Who Slither in the Dark"
   ],
-  "statusTracker": {}
+  "statusTracker": {},
+  "worldKin": {
+   "": {
+    "people": [
+     {
+      "key": "c:68ca2565-0e83-57f6-8b61-1e251402496e",
+      "id": "68ca2565-0e83-57f6-8b61-1e251402496e",
+      "name": "Byleth",
+      "died": false,
+      "words": "n",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:2e55cfe5-948d-5b63-a07f-81b97e7e4f0b",
+      "id": "2e55cfe5-948d-5b63-a07f-81b97e7e4f0b",
+      "name": "Edelgard",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:78ef47bf-e0e4-59ce-9513-cfd8433e51c3",
+      "id": "78ef47bf-e0e4-59ce-9513-cfd8433e51c3",
+      "name": "Hubert",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:1222898b-e0c7-5bb9-8208-e2e58f637074",
+      "id": "1222898b-e0c7-5bb9-8208-e2e58f637074",
+      "name": "Ferdinand",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:15da7996-d808-5b26-a8a5-dc79ae27ebff",
+      "id": "15da7996-d808-5b26-a8a5-dc79ae27ebff",
+      "name": "Linhardt",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:50d8355d-e9dc-54b3-94e8-051d75ed5314",
+      "id": "50d8355d-e9dc-54b3-94e8-051d75ed5314",
+      "name": "Caspar",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:ee9d8262-836f-5755-97f3-5cb128681eb1",
+      "id": "ee9d8262-836f-5755-97f3-5cb128681eb1",
+      "name": "Bernadetta",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:68353b7d-b611-5b5e-ae60-e03e4895721f",
+      "id": "68353b7d-b611-5b5e-ae60-e03e4895721f",
+      "name": "Dorothea",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:24d8c36f-e374-5dc4-92b3-47d9f9e580f1",
+      "id": "24d8c36f-e374-5dc4-92b3-47d9f9e580f1",
+      "name": "Petra",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:a967b1bd-7f53-5560-bb13-241dc9a90d76",
+      "id": "a967b1bd-7f53-5560-bb13-241dc9a90d76",
+      "name": "Dimitri",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:039d9bff-ce61-5803-ac78-59829d857e97",
+      "id": "039d9bff-ce61-5803-ac78-59829d857e97",
+      "name": "Dedue",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:d7980107-7b6f-5e2b-a20c-7d738803af53",
+      "id": "d7980107-7b6f-5e2b-a20c-7d738803af53",
+      "name": "Felix",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:a795cee7-e2e3-585e-aa39-7279f0641ebe",
+      "id": "a795cee7-e2e3-585e-aa39-7279f0641ebe",
+      "name": "Ashe",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:2b0c10ce-4d7c-57a8-9d73-e6a8f9708d73",
+      "id": "2b0c10ce-4d7c-57a8-9d73-e6a8f9708d73",
+      "name": "Sylvain",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:42345858-3e54-5966-9a44-c37f8895b794",
+      "id": "42345858-3e54-5966-9a44-c37f8895b794",
+      "name": "Mercedes",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:ee24c48d-bcb1-501d-aed0-a77433e8a9f6",
+      "id": "ee24c48d-bcb1-501d-aed0-a77433e8a9f6",
+      "name": "Annette",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:ecddde32-c926-514f-96f7-2df4059c578c",
+      "id": "ecddde32-c926-514f-96f7-2df4059c578c",
+      "name": "Ingrid",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:e533a8b1-8109-5675-8a2e-c49f460a670f",
+      "id": "e533a8b1-8109-5675-8a2e-c49f460a670f",
+      "name": "Claude",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:812414de-1599-5117-a307-def7e302dba2",
+      "id": "812414de-1599-5117-a307-def7e302dba2",
+      "name": "Lorenz",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:ea89ab3f-92b3-54d1-9540-0c51d55c25f2",
+      "id": "ea89ab3f-92b3-54d1-9540-0c51d55c25f2",
+      "name": "Raphael",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:2e3d5beb-b65c-5a98-9fc2-f9aea3032579",
+      "id": "2e3d5beb-b65c-5a98-9fc2-f9aea3032579",
+      "name": "Ignatz",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:fe566e4b-4424-57d5-9ebe-eaa85e79e91b",
+      "id": "fe566e4b-4424-57d5-9ebe-eaa85e79e91b",
+      "name": "Lysithea",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:f7704b4a-3c2e-5fd3-8b30-f997ebbee2f8",
+      "id": "f7704b4a-3c2e-5fd3-8b30-f997ebbee2f8",
+      "name": "Marianne",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:784ddf7d-dfa1-5787-b0e1-132a8c7d1eab",
+      "id": "784ddf7d-dfa1-5787-b0e1-132a8c7d1eab",
+      "name": "Hilda",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:a603cb24-5d73-5bff-9865-3d8b153c31e9",
+      "id": "a603cb24-5d73-5bff-9865-3d8b153c31e9",
+      "name": "Leonie",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:eb2db82d-c28f-5215-acaf-2c73d9cb9963",
+      "id": "eb2db82d-c28f-5215-acaf-2c73d9cb9963",
+      "name": "Yuri",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:b2a84d8c-3648-55e5-bc62-633a142257e4",
+      "id": "b2a84d8c-3648-55e5-bc62-633a142257e4",
+      "name": "Balthus",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:d73635e9-8238-51a8-9a12-ec5c450f3bd7",
+      "id": "d73635e9-8238-51a8-9a12-ec5c450f3bd7",
+      "name": "Constance",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:35ac1ec4-a2cc-51b3-8a3b-d2a3019cadc5",
+      "id": "35ac1ec4-a2cc-51b3-8a3b-d2a3019cadc5",
+      "name": "Hapi",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:af6d2752-11ae-5b2f-b431-7d244aacf5b0",
+      "id": "af6d2752-11ae-5b2f-b431-7d244aacf5b0",
+      "name": "Rhea",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:24c15aa0-1ad0-5f60-8957-b1d76b278f73",
+      "id": "24c15aa0-1ad0-5f60-8957-b1d76b278f73",
+      "name": "Seteth",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:5ee4e6c8-a1da-5133-aa35-ccb826c9054d",
+      "id": "5ee4e6c8-a1da-5133-aa35-ccb826c9054d",
+      "name": "Flayn",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:941791b1-44f2-551e-8338-9acd83aa7c69",
+      "id": "941791b1-44f2-551e-8338-9acd83aa7c69",
+      "name": "Jeralt",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:fa662ab7-24bf-5071-b94b-a8e84c04e761",
+      "id": "fa662ab7-24bf-5071-b94b-a8e84c04e761",
+      "name": "Sothis",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:f56970b6-4133-5209-b6e3-a38614a15f87",
+      "id": "f56970b6-4133-5209-b6e3-a38614a15f87",
+      "name": "Hanneman",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:7765267d-e2af-5fe7-9133-18a9caf3b6e9",
+      "id": "7765267d-e2af-5fe7-9133-18a9caf3b6e9",
+      "name": "Manuela",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:fa580093-194e-54d0-bc8f-b1d1c4d2c04b",
+      "id": "fa580093-194e-54d0-bc8f-b1d1c4d2c04b",
+      "name": "Catherine",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:0cb64fac-4fa8-52c5-a888-05dbe6b32321",
+      "id": "0cb64fac-4fa8-52c5-a888-05dbe6b32321",
+      "name": "Shamir",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:7c37be80-01d7-59f8-89b7-271b95c164e1",
+      "id": "7c37be80-01d7-59f8-89b7-271b95c164e1",
+      "name": "Cyril",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:09822372-083c-54af-98c5-95a8ed51c861",
+      "id": "09822372-083c-54af-98c5-95a8ed51c861",
+      "name": "Alois",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:19d386b8-8ea4-500b-8839-2921aa0a6b25",
+      "id": "19d386b8-8ea4-500b-8839-2921aa0a6b25",
+      "name": "Gilbert",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:c2f4ccc3-e682-59d6-aff7-78fc61b2f055",
+      "id": "c2f4ccc3-e682-59d6-aff7-78fc61b2f055",
+      "name": "Jeritza",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:017f1845-5efc-5502-885b-c43b8885dc41",
+      "id": "017f1845-5efc-5502-885b-c43b8885dc41",
+      "name": "Rodrigue",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:61a6b583-4331-5384-a15b-ba740bce4626",
+      "id": "61a6b583-4331-5384-a15b-ba740bce4626",
+      "name": "Thales",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:d875c42c-6268-569c-9ac5-c93b053760e2",
+      "id": "d875c42c-6268-569c-9ac5-c93b053760e2",
+      "name": "Solon",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:de15cbef-6c59-5c6f-9a4c-2e6818b9d3f3",
+      "id": "de15cbef-6c59-5c6f-9a4c-2e6818b9d3f3",
+      "name": "Kronya",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:eb7d1103-fd1f-530e-98c3-7d7dbb73cf62",
+      "id": "eb7d1103-fd1f-530e-98c3-7d7dbb73cf62",
+      "name": "Cornelia",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:4f0a74aa-c2bc-5436-bd11-ad641fa2b156",
+      "id": "4f0a74aa-c2bc-5436-bd11-ad641fa2b156",
+      "name": "Judith",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:20fdcae9-e35a-5986-99b5-ff26dca07664",
+      "id": "20fdcae9-e35a-5986-99b5-ff26dca07664",
+      "name": "Anna",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:sitri",
+      "id": "",
+      "name": "Sitri",
+      "died": true,
+      "words": "f",
+      "note": "Byleth's mother; died giving birth. Raised by Rhea in the monastery.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:seteth's wife",
+      "id": "",
+      "name": "Seteth's wife",
+      "died": true,
+      "words": "f",
+      "note": "Flayn's mother.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:ionius ix",
+      "id": "",
+      "name": "Ionius IX",
+      "died": false,
+      "words": "m",
+      "note": "Emperor of Adrestia, kept weak and bedridden by the nobles and Arundel.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:anselma",
+      "id": "",
+      "name": "Anselma",
+      "died": false,
+      "words": "f",
+      "note": "Edelgard's mother. As \"Patricia\" she was Queen of Faerghus, wife of King Lambert. Taken back to the Empire by Arundel after Duscur.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:lambert",
+      "id": "",
+      "name": "Lambert",
+      "died": true,
+      "words": "m",
+      "note": "King of Faerghus, killed in the Tragedy of Duscur.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:lambert's first queen",
+      "id": "",
+      "name": "Lambert's first queen",
+      "died": true,
+      "words": "f",
+      "note": "Dimitri's mother; died of illness.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:volkhard von arundel",
+      "id": "",
+      "name": "Volkhard von Arundel",
+      "died": false,
+      "words": "m",
+      "note": "Anselma's brother and Edelgard's uncle. Thales wears his face as Lord Arundel.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:rufus",
+      "id": "",
+      "name": "Rufus",
+      "died": false,
+      "words": "m",
+      "note": "Lambert's brother; regent of Faerghus.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:unknown parent of lambert",
+      "id": "",
+      "name": "Unknown parent of Lambert",
+      "died": false,
+      "words": "n",
+      "note": "",
+      "unknown": true,
+      "family": ""
+     },
+     {
+      "key": "n:unknown parent of anselma",
+      "id": "",
+      "name": "Unknown parent of Anselma",
+      "died": false,
+      "words": "n",
+      "note": "",
+      "unknown": true,
+      "family": ""
+     },
+     {
+      "key": "n:glenn",
+      "id": "",
+      "name": "Glenn",
+      "died": true,
+      "words": "m",
+      "note": "Felix's older brother, killed at Duscur protecting Lambert.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:count galatea",
+      "id": "",
+      "name": "Count Galatea",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:margrave gautier",
+      "id": "",
+      "name": "Margrave Gautier",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:miklan",
+      "id": "",
+      "name": "Miklan",
+      "died": false,
+      "words": "m",
+      "note": "Sylvain's older brother, disinherited for having no Crest.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:mother of mercedes and emile",
+      "id": "",
+      "name": "Mother of Mercedes and Emile",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:baron bartels",
+      "id": "",
+      "name": "Baron Bartels",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:lady dominic",
+      "id": "",
+      "name": "Lady Dominic",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:baron dominic",
+      "id": "",
+      "name": "Baron Dominic",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:unknown parent of gilbert",
+      "id": "",
+      "name": "Unknown parent of Gilbert",
+      "died": false,
+      "words": "n",
+      "note": "",
+      "unknown": true,
+      "family": ""
+     },
+     {
+      "key": "n:lonato",
+      "id": "",
+      "name": "Lonato",
+      "died": false,
+      "words": "m",
+      "note": "Lord of Gaspard who adopted Ashe.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:christophe",
+      "id": "",
+      "name": "Christophe",
+      "died": true,
+      "words": "m",
+      "note": "Lonato's son, executed by the Church for treason.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:duke aegir",
+      "id": "",
+      "name": "Duke Aegir",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:marquis vestra",
+      "id": "",
+      "name": "Marquis Vestra",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:count hevring",
+      "id": "",
+      "name": "Count Hevring",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:count bergliez",
+      "id": "",
+      "name": "Count Bergliez",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:count varley",
+      "id": "",
+      "name": "Count Varley",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:bergliez heir",
+      "id": "",
+      "name": "Bergliez heir",
+      "died": false,
+      "words": "m",
+      "note": "Caspar's older brother, who will inherit.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:crown prince of brigid",
+      "id": "",
+      "name": "Crown prince of Brigid",
+      "died": true,
+      "words": "m",
+      "note": "Petra's father, killed in the war between Brigid and the Empire.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:king of brigid",
+      "id": "",
+      "name": "King of Brigid",
+      "died": false,
+      "words": "m",
+      "note": "Petra's grandfather.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:duke riegan",
+      "id": "",
+      "name": "Duke Riegan",
+      "died": false,
+      "words": "m",
+      "note": "Oswald von Riegan, head of the Alliance roundtable.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:tiana",
+      "id": "",
+      "name": "Tiana",
+      "died": false,
+      "words": "f",
+      "note": "Duke Riegan's daughter, who ran away to Almyra.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:king of almyra",
+      "id": "",
+      "name": "King of Almyra",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:godfrey",
+      "id": "",
+      "name": "Godfrey",
+      "died": true,
+      "words": "m",
+      "note": "Duke Riegan's son and heir, Claude's uncle.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:count gloucester",
+      "id": "",
+      "name": "Count Gloucester",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:duke goneril",
+      "id": "",
+      "name": "Duke Goneril",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:count ordelia",
+      "id": "",
+      "name": "Count Ordelia",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:holst",
+      "id": "",
+      "name": "Holst",
+      "died": false,
+      "words": "m",
+      "note": "Hilda's older brother, the Alliance's great general.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:margrave edmund",
+      "id": "",
+      "name": "Margrave Edmund",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:maya",
+      "id": "",
+      "name": "Maya",
+      "died": false,
+      "words": "f",
+      "note": "Raphael's little sister.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:parent of raphael and maya",
+      "id": "",
+      "name": "Parent of Raphael and Maya",
+      "died": true,
+      "words": "n",
+      "note": "",
+      "unknown": true,
+      "family": ""
+     },
+     {
+      "key": "n:unknown aunt or uncle of claude",
+      "id": "",
+      "name": "Unknown aunt or uncle of Claude",
+      "died": false,
+      "words": "n",
+      "note": "",
+      "unknown": true,
+      "family": ""
+     },
+     {
+      "key": "n:baron albrecht",
+      "id": "",
+      "name": "Baron Albrecht",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:balthus's younger half-brother",
+      "id": "",
+      "name": "Balthus's younger half-brother",
+      "died": false,
+      "words": "m",
+      "note": "Heir of House Albrecht",
+      "unknown": true,
+      "family": ""
+     }
+    ],
+    "parents": [
+     {
+      "id": "kp_mxwsovbb6ce5",
+      "parent": "c:941791b1-44f2-551e-8338-9acd83aa7c69",
+      "child": "c:68ca2565-0e83-57f6-8b61-1e251402496e",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb6drp",
+      "parent": "n:sitri",
+      "child": "c:68ca2565-0e83-57f6-8b61-1e251402496e",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb6e91",
+      "parent": "c:af6d2752-11ae-5b2f-b431-7d244aacf5b0",
+      "child": "n:sitri",
+      "kind": "adoptive",
+      "secret": {
+       "on": true,
+       "knownBy": [
+        "c:af6d2752-11ae-5b2f-b431-7d244aacf5b0",
+        "c:24c15aa0-1ad0-5f60-8957-b1d76b278f73",
+        "c:941791b1-44f2-551e-8338-9acd83aa7c69"
+       ],
+       "cover": "A girl of the monastery."
+      },
+      "note": "Rhea made and raised her."
+     },
+     {
+      "id": "kp_mxwsovbb6f4c",
+      "parent": "c:fa662ab7-24bf-5071-b94b-a8e84c04e761",
+      "child": "c:af6d2752-11ae-5b2f-b431-7d244aacf5b0",
+      "kind": "birth",
+      "secret": {
+       "on": true,
+       "knownBy": [
+        "c:af6d2752-11ae-5b2f-b431-7d244aacf5b0",
+        "c:24c15aa0-1ad0-5f60-8957-b1d76b278f73",
+        "c:5ee4e6c8-a1da-5133-aa35-ccb826c9054d"
+       ],
+       "cover": ""
+      },
+      "note": "Rhea is Seiros, child of the goddess."
+     },
+     {
+      "id": "kp_mxwsovbb6gqw",
+      "parent": "c:fa662ab7-24bf-5071-b94b-a8e84c04e761",
+      "child": "c:24c15aa0-1ad0-5f60-8957-b1d76b278f73",
+      "kind": "birth",
+      "secret": {
+       "on": true,
+       "knownBy": [
+        "c:af6d2752-11ae-5b2f-b431-7d244aacf5b0",
+        "c:24c15aa0-1ad0-5f60-8957-b1d76b278f73",
+        "c:5ee4e6c8-a1da-5133-aa35-ccb826c9054d"
+       ],
+       "cover": ""
+      },
+      "note": "Seteth is Cichol, child of the goddess."
+     },
+     {
+      "id": "kp_mxwsovbb6hpg",
+      "parent": "c:24c15aa0-1ad0-5f60-8957-b1d76b278f73",
+      "child": "c:5ee4e6c8-a1da-5133-aa35-ccb826c9054d",
+      "kind": "birth",
+      "secret": {
+       "on": true,
+       "knownBy": [
+        "c:24c15aa0-1ad0-5f60-8957-b1d76b278f73",
+        "c:5ee4e6c8-a1da-5133-aa35-ccb826c9054d",
+        "c:af6d2752-11ae-5b2f-b431-7d244aacf5b0"
+       ],
+       "cover": "Seteth's younger sister."
+      },
+      "note": "They pose as brother and sister."
+     },
+     {
+      "id": "kp_mxwsovbb6il9",
+      "parent": "n:seteth's wife",
+      "child": "c:5ee4e6c8-a1da-5133-aa35-ccb826c9054d",
+      "kind": "birth",
+      "secret": {
+       "on": true,
+       "knownBy": [
+        "c:24c15aa0-1ad0-5f60-8957-b1d76b278f73",
+        "c:5ee4e6c8-a1da-5133-aa35-ccb826c9054d",
+        "c:af6d2752-11ae-5b2f-b431-7d244aacf5b0"
+       ],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb6ji2",
+      "parent": "n:ionius ix",
+      "child": "c:2e55cfe5-948d-5b63-a07f-81b97e7e4f0b",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb6kio",
+      "parent": "n:anselma",
+      "child": "c:2e55cfe5-948d-5b63-a07f-81b97e7e4f0b",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb6l6e",
+      "parent": "n:lambert",
+      "child": "c:a967b1bd-7f53-5560-bb13-241dc9a90d76",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb6mg6",
+      "parent": "n:lambert's first queen",
+      "child": "c:a967b1bd-7f53-5560-bb13-241dc9a90d76",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb6npd",
+      "parent": "n:anselma",
+      "child": "c:a967b1bd-7f53-5560-bb13-241dc9a90d76",
+      "kind": "step",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb6oqs",
+      "parent": "n:unknown parent of lambert",
+      "child": "n:lambert",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb6p0a",
+      "parent": "n:unknown parent of lambert",
+      "child": "n:rufus",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb6qca",
+      "parent": "n:unknown parent of anselma",
+      "child": "n:anselma",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb6rr0",
+      "parent": "n:unknown parent of anselma",
+      "child": "n:volkhard von arundel",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb6sg1",
+      "parent": "c:017f1845-5efc-5502-885b-c43b8885dc41",
+      "child": "c:d7980107-7b6f-5e2b-a20c-7d738803af53",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb6tqh",
+      "parent": "c:017f1845-5efc-5502-885b-c43b8885dc41",
+      "child": "n:glenn",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb6uzc",
+      "parent": "n:count galatea",
+      "child": "c:ecddde32-c926-514f-96f7-2df4059c578c",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb6vys",
+      "parent": "n:margrave gautier",
+      "child": "c:2b0c10ce-4d7c-57a8-9d73-e6a8f9708d73",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb6wwa",
+      "parent": "n:margrave gautier",
+      "child": "n:miklan",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb6xc9",
+      "parent": "n:mother of mercedes and emile",
+      "child": "c:42345858-3e54-5966-9a44-c37f8895b794",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb6y20",
+      "parent": "n:mother of mercedes and emile",
+      "child": "c:c2f4ccc3-e682-59d6-aff7-78fc61b2f055",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb6z8u",
+      "parent": "n:baron bartels",
+      "child": "c:c2f4ccc3-e682-59d6-aff7-78fc61b2f055",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb70if",
+      "parent": "n:baron bartels",
+      "child": "c:42345858-3e54-5966-9a44-c37f8895b794",
+      "kind": "step",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb710z",
+      "parent": "c:19d386b8-8ea4-500b-8839-2921aa0a6b25",
+      "child": "c:ee24c48d-bcb1-501d-aed0-a77433e8a9f6",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb72hy",
+      "parent": "n:lady dominic",
+      "child": "c:ee24c48d-bcb1-501d-aed0-a77433e8a9f6",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb732c",
+      "parent": "n:unknown parent of gilbert",
+      "child": "c:19d386b8-8ea4-500b-8839-2921aa0a6b25",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb74yn",
+      "parent": "n:unknown parent of gilbert",
+      "child": "n:baron dominic",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb7594",
+      "parent": "n:lonato",
+      "child": "c:a795cee7-e2e3-585e-aa39-7279f0641ebe",
+      "kind": "adoptive",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb766a",
+      "parent": "n:lonato",
+      "child": "n:christophe",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb7705",
+      "parent": "n:duke aegir",
+      "child": "c:1222898b-e0c7-5bb9-8208-e2e58f637074",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb78vv",
+      "parent": "n:marquis vestra",
+      "child": "c:78ef47bf-e0e4-59ce-9513-cfd8433e51c3",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb79e7",
+      "parent": "n:count hevring",
+      "child": "c:15da7996-d808-5b26-a8a5-dc79ae27ebff",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb7at4",
+      "parent": "n:count bergliez",
+      "child": "c:50d8355d-e9dc-54b3-94e8-051d75ed5314",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb7b1t",
+      "parent": "n:count varley",
+      "child": "c:ee9d8262-836f-5755-97f3-5cb128681eb1",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb7c15",
+      "parent": "n:count bergliez",
+      "child": "n:bergliez heir",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb7dti",
+      "parent": "n:crown prince of brigid",
+      "child": "c:24d8c36f-e374-5dc4-92b3-47d9f9e580f1",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb7e1e",
+      "parent": "n:king of brigid",
+      "child": "n:crown prince of brigid",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb7fif",
+      "parent": "n:duke riegan",
+      "child": "n:tiana",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb7g2a",
+      "parent": "n:duke riegan",
+      "child": "n:godfrey",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb7hvj",
+      "parent": "n:tiana",
+      "child": "c:e533a8b1-8109-5675-8a2e-c49f460a670f",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb7i11",
+      "parent": "n:king of almyra",
+      "child": "c:e533a8b1-8109-5675-8a2e-c49f460a670f",
+      "kind": "birth",
+      "secret": {
+       "on": true,
+       "knownBy": [
+        "c:e533a8b1-8109-5675-8a2e-c49f460a670f"
+       ],
+       "cover": "Claude's father is a nobody nobody talks about."
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb7jof",
+      "parent": "n:count gloucester",
+      "child": "c:812414de-1599-5117-a307-def7e302dba2",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb7kgv",
+      "parent": "n:duke goneril",
+      "child": "c:784ddf7d-dfa1-5787-b0e1-132a8c7d1eab",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb7l3l",
+      "parent": "n:count ordelia",
+      "child": "c:fe566e4b-4424-57d5-9ebe-eaa85e79e91b",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb7mp6",
+      "parent": "n:duke goneril",
+      "child": "n:holst",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb7ne4",
+      "parent": "n:margrave edmund",
+      "child": "c:f7704b4a-3c2e-5fd3-8b30-f997ebbee2f8",
+      "kind": "adoptive",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb7ovn",
+      "parent": "n:parent of raphael and maya",
+      "child": "c:ea89ab3f-92b3-54d1-9540-0c51d55c25f2",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb7p53",
+      "parent": "n:parent of raphael and maya",
+      "child": "n:maya",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsovbb7qcr",
+      "parent": "c:af6d2752-11ae-5b2f-b431-7d244aacf5b0",
+      "child": "c:7c37be80-01d7-59f8-89b7-271b95c164e1",
+      "kind": "guardian",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": "Took him in from Almyra."
+     },
+     {
+      "id": "kp_mxwbalth00",
+      "parent": "n:duke riegan",
+      "child": "n:unknown aunt or uncle of claude",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwbalth01",
+      "parent": "n:unknown aunt or uncle of claude",
+      "child": "c:b2a84d8c-3648-55e5-bc62-633a142257e4",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwbalth02",
+      "parent": "n:baron albrecht",
+      "child": "c:b2a84d8c-3648-55e5-bc62-633a142257e4",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwbalth03",
+      "parent": "n:baron albrecht",
+      "child": "n:balthus's younger half-brother",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     }
+    ],
+    "partners": [
+     {
+      "id": "kr_mxwsovbb7r9m",
+      "a": "c:941791b1-44f2-551e-8338-9acd83aa7c69",
+      "b": "n:sitri",
+      "kind": "widowed",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kr_mxwsovbb7s63",
+      "a": "c:24c15aa0-1ad0-5f60-8957-b1d76b278f73",
+      "b": "n:seteth's wife",
+      "kind": "widowed",
+      "secret": {
+       "on": true,
+       "knownBy": [
+        "c:24c15aa0-1ad0-5f60-8957-b1d76b278f73",
+        "c:5ee4e6c8-a1da-5133-aa35-ccb826c9054d",
+        "c:af6d2752-11ae-5b2f-b431-7d244aacf5b0"
+       ],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kr_mxwsovbb7tpo",
+      "a": "n:ionius ix",
+      "b": "n:anselma",
+      "kind": "ex",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": "She was his consort before she was sent to Faerghus."
+     },
+     {
+      "id": "kr_mxwsovbb7u9d",
+      "a": "n:lambert",
+      "b": "n:anselma",
+      "kind": "widowed",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": "As Queen Patricia."
+     },
+     {
+      "id": "kr_mxwsovbb7vca",
+      "a": "n:lambert",
+      "b": "n:lambert's first queen",
+      "kind": "widowed",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kr_mxwsovbb7wbu",
+      "a": "c:ecddde32-c926-514f-96f7-2df4059c578c",
+      "b": "n:glenn",
+      "kind": "widowed",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": "They were engaged when he died."
+     },
+     {
+      "id": "kr_mxwsovbb7x49",
+      "a": "c:19d386b8-8ea4-500b-8839-2921aa0a6b25",
+      "b": "n:lady dominic",
+      "kind": "spouse",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": "He left the family after Duscur."
+     },
+     {
+      "id": "kr_mxwsovbb7ym1",
+      "a": "n:king of almyra",
+      "b": "n:tiana",
+      "kind": "spouse",
+      "secret": {
+       "on": true,
+       "knownBy": [
+        "c:e533a8b1-8109-5675-8a2e-c49f460a670f"
+       ],
+       "cover": ""
+      },
+      "note": ""
+     }
+    ],
+    "circles": [
+     {
+      "id": "kc_mxwsovb95tws",
+      "name": "Fódlan",
+      "kind": "continent",
+      "parentId": "",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": false,
+      "members": []
+     },
+     {
+      "id": "kc_mxwsovb95u54",
+      "name": "Adrestian Empire",
+      "kind": "empire",
+      "parentId": "kc_mxwsovb95tws",
+      "about": "",
+      "aliases": [
+       "the Empire",
+       "Adrestia"
+      ],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "n:ionius ix",
+        "role": "Emperor",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:2e55cfe5-948d-5b63-a07f-81b97e7e4f0b",
+        "role": "Imperial princess and heir",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       },
+       {
+        "key": "c:61a6b583-4331-5384-a15b-ba740bce4626",
+        "role": "regent, as Lord Arundel",
+        "secret": true,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "n:duke aegir",
+        "role": "Prime Minister",
+        "secret": false,
+        "note": "",
+        "rank": 3
+       },
+       {
+        "key": "n:count bergliez",
+        "role": "Minister of Military Affairs",
+        "secret": false,
+        "note": "",
+        "rank": 4
+       },
+       {
+        "key": "n:count hevring",
+        "role": "Minister of Domestic Affairs",
+        "secret": false,
+        "note": "",
+        "rank": 4
+       },
+       {
+        "key": "n:marquis vestra",
+        "role": "Minister of the Imperial Household",
+        "secret": false,
+        "note": "",
+        "rank": 4
+       },
+       {
+        "key": "n:count varley",
+        "role": "Minister of Religious Affairs",
+        "secret": false,
+        "note": "",
+        "rank": 4
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovb95vo0",
+      "name": "Kingdom of Faerghus",
+      "kind": "kingdom",
+      "parentId": "kc_mxwsovb95tws",
+      "about": "",
+      "aliases": [
+       "Faerghus",
+       "the Kingdom"
+      ],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "n:rufus",
+        "role": "regent",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:a967b1bd-7f53-5560-bb13-241dc9a90d76",
+        "role": "crown prince",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       },
+       {
+        "key": "c:017f1845-5efc-5502-885b-c43b8885dc41",
+        "role": "Duke Fraldarius",
+        "secret": false,
+        "note": "",
+        "rank": 3
+       },
+       {
+        "key": "c:eb7d1103-fd1f-530e-98c3-7d7dbb73cf62",
+        "role": "court mage",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "n:margrave gautier",
+        "role": "margrave",
+        "secret": false,
+        "note": "",
+        "rank": 4
+       },
+       {
+        "key": "n:count galatea",
+        "role": "count",
+        "secret": false,
+        "note": "",
+        "rank": 5
+       },
+       {
+        "key": "n:lonato",
+        "role": "lord of Gaspard",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovb95wtc",
+      "name": "Leicester Alliance",
+      "kind": "alliance",
+      "parentId": "kc_mxwsovb95tws",
+      "about": "",
+      "aliases": [
+       "the Alliance"
+      ],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "n:duke riegan",
+        "role": "head of the roundtable",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:e533a8b1-8109-5675-8a2e-c49f460a670f",
+        "role": "heir of House Riegan",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       },
+       {
+        "key": "n:count gloucester",
+        "role": "roundtable lord",
+        "secret": false,
+        "note": "",
+        "rank": 3
+       },
+       {
+        "key": "n:duke goneril",
+        "role": "roundtable lord",
+        "secret": false,
+        "note": "",
+        "rank": 3
+       },
+       {
+        "key": "n:margrave edmund",
+        "role": "roundtable lord",
+        "secret": false,
+        "note": "",
+        "rank": 3
+       },
+       {
+        "key": "n:count ordelia",
+        "role": "roundtable lord",
+        "secret": false,
+        "note": "",
+        "rank": 3
+       },
+       {
+        "key": "c:4f0a74aa-c2bc-5436-bd11-ad641fa2b156",
+        "role": "Daphnel",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "n:holst",
+        "role": "general",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovb95x6v",
+      "name": "Church of Seiros",
+      "kind": "church",
+      "parentId": "kc_mxwsovb95tws",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:af6d2752-11ae-5b2f-b431-7d244aacf5b0",
+        "role": "Archbishop",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:24c15aa0-1ad0-5f60-8957-b1d76b278f73",
+        "role": "adviser",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       },
+       {
+        "key": "c:5ee4e6c8-a1da-5133-aa35-ccb826c9054d",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovb95ywj",
+      "name": "Knights of Seiros",
+      "kind": "order",
+      "parentId": "kc_mxwsovb95x6v",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:941791b1-44f2-551e-8338-9acd83aa7c69",
+        "role": "captain",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:fa580093-194e-54d0-bc8f-b1d1c4d2c04b",
+        "role": "knight",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       },
+       {
+        "key": "c:0cb64fac-4fa8-52c5-a888-05dbe6b32321",
+        "role": "knight",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:09822372-083c-54af-98c5-95a8ed51c861",
+        "role": "knight",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:19d386b8-8ea4-500b-8839-2921aa0a6b25",
+        "role": "knight",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:7c37be80-01d7-59f8-89b7-271b95c164e1",
+        "role": "squire",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovb95zkw",
+      "name": "Garreg Mach Monastery",
+      "kind": "monastery",
+      "parentId": "kc_mxwsovb95x6v",
+      "about": "The seat of the Church, in the heart of Fódlan.",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:af6d2752-11ae-5b2f-b431-7d244aacf5b0",
+        "role": "head",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:d875c42c-6268-569c-9ac5-c93b053760e2",
+        "role": "librarian, as Tomas",
+        "secret": true,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:7c37be80-01d7-59f8-89b7-271b95c164e1",
+        "role": "servant",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:20fdcae9-e35a-5986-99b5-ff26dca07664",
+        "role": "merchant",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovb960ks",
+      "name": "Officers Academy",
+      "kind": "academy",
+      "parentId": "kc_mxwsovb95zkw",
+      "about": "Trains young nobles and commoners from all three nations.",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:af6d2752-11ae-5b2f-b431-7d244aacf5b0",
+        "role": "headmistress",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:68ca2565-0e83-57f6-8b61-1e251402496e",
+        "role": "professor",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:f56970b6-4133-5209-b6e3-a38614a15f87",
+        "role": "professor",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:7765267d-e2af-5fe7-9133-18a9caf3b6e9",
+        "role": "professor",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:c2f4ccc3-e682-59d6-aff7-78fc61b2f055",
+        "role": "fencing instructor",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovb961x5",
+      "name": "Black Eagles",
+      "kind": "house",
+      "parentId": "kc_mxwsovb960ks",
+      "about": "Students from the Adrestian Empire.",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:2e55cfe5-948d-5b63-a07f-81b97e7e4f0b",
+        "role": "house leader",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:78ef47bf-e0e4-59ce-9513-cfd8433e51c3",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:1222898b-e0c7-5bb9-8208-e2e58f637074",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:15da7996-d808-5b26-a8a5-dc79ae27ebff",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:50d8355d-e9dc-54b3-94e8-051d75ed5314",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:ee9d8262-836f-5755-97f3-5cb128681eb1",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:68353b7d-b611-5b5e-ae60-e03e4895721f",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:24d8c36f-e374-5dc4-92b3-47d9f9e580f1",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovb962z3",
+      "name": "Blue Lions",
+      "kind": "house",
+      "parentId": "kc_mxwsovb960ks",
+      "about": "Students from the Kingdom of Faerghus.",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:a967b1bd-7f53-5560-bb13-241dc9a90d76",
+        "role": "house leader",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:039d9bff-ce61-5803-ac78-59829d857e97",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:d7980107-7b6f-5e2b-a20c-7d738803af53",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:a795cee7-e2e3-585e-aa39-7279f0641ebe",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:2b0c10ce-4d7c-57a8-9d73-e6a8f9708d73",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:42345858-3e54-5966-9a44-c37f8895b794",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:ee24c48d-bcb1-501d-aed0-a77433e8a9f6",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:ecddde32-c926-514f-96f7-2df4059c578c",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovb963pz",
+      "name": "Golden Deer",
+      "kind": "house",
+      "parentId": "kc_mxwsovb960ks",
+      "about": "Students from the Leicester Alliance.",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:e533a8b1-8109-5675-8a2e-c49f460a670f",
+        "role": "house leader",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:812414de-1599-5117-a307-def7e302dba2",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:ea89ab3f-92b3-54d1-9540-0c51d55c25f2",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:2e3d5beb-b65c-5a98-9fc2-f9aea3032579",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:fe566e4b-4424-57d5-9ebe-eaa85e79e91b",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:f7704b4a-3c2e-5fd3-8b30-f997ebbee2f8",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:784ddf7d-dfa1-5787-b0e1-132a8c7d1eab",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:a603cb24-5d73-5bff-9865-3d8b153c31e9",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovb96418",
+      "name": "Ashen Wolves",
+      "kind": "house",
+      "parentId": "kc_mxwsovb960ks",
+      "about": "The hidden fourth house in Abyss, beneath the monastery.",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:eb2db82d-c28f-5215-acaf-2c73d9cb9963",
+        "role": "house leader",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:b2a84d8c-3648-55e5-bc62-633a142257e4",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:d73635e9-8238-51a8-9a12-ec5c450f3bd7",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:35ac1ec4-a2cc-51b3-8a3b-d2a3019cadc5",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovb96529",
+      "name": "Abyss",
+      "kind": "underground city",
+      "parentId": "kc_mxwsovb95zkw",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:eb2db82d-c28f-5215-acaf-2c73d9cb9963",
+        "role": "leader",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:b2a84d8c-3648-55e5-bc62-633a142257e4",
+        "role": "resident",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:d73635e9-8238-51a8-9a12-ec5c450f3bd7",
+        "role": "resident",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:35ac1ec4-a2cc-51b3-8a3b-d2a3019cadc5",
+        "role": "resident",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovb966jb",
+      "name": "Jeralt's Mercenaries",
+      "kind": "mercenary band",
+      "parentId": "",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:941791b1-44f2-551e-8338-9acd83aa7c69",
+        "role": "captain",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:68ca2565-0e83-57f6-8b61-1e251402496e",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovb967k1",
+      "name": "Those Who Slither in the Dark",
+      "kind": "cabal",
+      "parentId": "",
+      "about": "Survivors of ancient Agartha who hate the goddess and the Nabateans.",
+      "aliases": [
+       "the Agarthans"
+      ],
+      "secret": true,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:61a6b583-4331-5384-a15b-ba740bce4626",
+        "role": "leader",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:d875c42c-6268-569c-9ac5-c93b053760e2",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:de15cbef-6c59-5c6f-9a4c-2e6818b9d3f3",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:eb7d1103-fd1f-530e-98c3-7d7dbb73cf62",
+        "role": "agent",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovb9683b",
+      "name": "Flame Emperor's allies",
+      "kind": "conspiracy",
+      "parentId": "",
+      "about": "Edelgard's plot to overthrow the Church and the Crest system.",
+      "aliases": [],
+      "secret": true,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:2e55cfe5-948d-5b63-a07f-81b97e7e4f0b",
+        "role": "the Flame Emperor",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:78ef47bf-e0e4-59ce-9513-cfd8433e51c3",
+        "role": "right hand",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       },
+       {
+        "key": "c:c2f4ccc3-e682-59d6-aff7-78fc61b2f055",
+        "role": "the Death Knight",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovb969sn",
+      "name": "Children of the Goddess",
+      "kind": "bloodline",
+      "parentId": "",
+      "about": "",
+      "aliases": [
+       "Nabateans"
+      ],
+      "secret": true,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:fa662ab7-24bf-5071-b94b-a8e84c04e761",
+        "role": "the goddess",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:af6d2752-11ae-5b2f-b431-7d244aacf5b0",
+        "role": "Seiros",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:24c15aa0-1ad0-5f60-8957-b1d76b278f73",
+        "role": "Cichol",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:5ee4e6c8-a1da-5133-aa35-ccb826c9054d",
+        "role": "Cethleann",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovb96ax0",
+      "name": "Faerghus childhood friends",
+      "kind": "friends",
+      "parentId": "",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": false,
+      "members": [
+       {
+        "key": "c:a967b1bd-7f53-5560-bb13-241dc9a90d76",
+        "role": "friend",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:d7980107-7b6f-5e2b-a20c-7d738803af53",
+        "role": "friend",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:2b0c10ce-4d7c-57a8-9d73-e6a8f9708d73",
+        "role": "friend",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:ecddde32-c926-514f-96f7-2df4059c578c",
+        "role": "friend",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "n:glenn",
+        "role": "late friend",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsovb96b8x",
+      "name": "Mittelfrank Opera Company",
+      "kind": "opera company",
+      "parentId": "",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": false,
+      "members": [
+       {
+        "key": "c:68353b7d-b611-5b5e-ae60-e03e4895721f",
+        "role": "former star",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:7765267d-e2af-5fe7-9133-18a9caf3b6e9",
+        "role": "former diva",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     }
+    ],
+    "conflicts": [
+     {
+      "id": "kx_mxwsovba0b1x",
+      "a": "kc_mxwsovb967k1",
+      "b": "kc_mxwsovb95x6v",
+      "kind": "war",
+      "about": "An ancient hatred of the goddess and her children.",
+      "heat": "high",
+      "secret": true
+     },
+     {
+      "id": "kx_mxwsovbb0ckr",
+      "a": "kc_mxwsovb9683b",
+      "b": "kc_mxwsovb95x6v",
+      "kind": "war",
+      "about": "Edelgard plans to tear the Church down.",
+      "heat": "medium",
+      "secret": true
+     },
+     {
+      "id": "kx_mxwsovbb0dr2",
+      "a": "kc_mxwsovb9683b",
+      "b": "kc_mxwsovb967k1",
+      "kind": "distrust",
+      "about": "An alliance of use; each means to destroy the other later.",
+      "heat": "medium",
+      "secret": true
+     },
+     {
+      "id": "kx_mxwsovbb0e0p",
+      "a": "kc_mxwsovb961x5",
+      "b": "kc_mxwsovb962z3",
+      "kind": "rivals",
+      "about": "House rivalry, ending in the Battle of the Eagle and Lion.",
+      "heat": "low",
+      "secret": false
+     },
+     {
+      "id": "kx_mxwsovbb0f22",
+      "a": "kc_mxwsovb962z3",
+      "b": "kc_mxwsovb963pz",
+      "kind": "rivals",
+      "about": "House rivalry.",
+      "heat": "low",
+      "secret": false
+     },
+     {
+      "id": "kx_mxwsovbb0gfz",
+      "a": "kc_mxwsovb963pz",
+      "b": "kc_mxwsovb961x5",
+      "kind": "rivals",
+      "about": "House rivalry.",
+      "heat": "low",
+      "secret": false
+     }
+    ],
+    "pairSecrets": [
+     {
+      "id": "ks_mxwsovbc7z8z",
+      "a": "c:2e55cfe5-948d-5b63-a07f-81b97e7e4f0b",
+      "b": "c:a967b1bd-7f53-5560-bb13-241dc9a90d76",
+      "knownBy": [
+       "c:2e55cfe5-948d-5b63-a07f-81b97e7e4f0b"
+      ],
+      "cover": "Old childhood acquaintances, nothing more."
+     },
+     {
+      "id": "ks_mxwsovbc80k5",
+      "a": "c:42345858-3e54-5966-9a44-c37f8895b794",
+      "b": "c:c2f4ccc3-e682-59d6-aff7-78fc61b2f055",
+      "knownBy": [
+       "c:c2f4ccc3-e682-59d6-aff7-78fc61b2f055"
+      ],
+      "cover": "Mercedes knows she has a brother named Emile, not that he is Jeritza."
+     }
+    ]
+   }
+  }
  },
  "world": {
   "characters": [

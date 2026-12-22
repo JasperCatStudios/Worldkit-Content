@@ -60,10 +60,11 @@ Combat sheets for a cast from each of the built-in worlds. The rules themselves 
 Take one or the other:
 
 - **A characters file** adds the people to the world you have open: Worldkit menu, Characters, **Import characters**. Then pick the matching world type in the Combat tab.
-- **A world file** (Content Kit tab, **Import**, or Import JSON in the list of worlds) is a separate world (a System) with the same people, the right rules switched on and nothing else. It leaves your other settings alone, and your open world is kept beside it.
+- **A world file** (Content Kit tab, **Import**, or Import JSON in the list of worlds) is a separate world (a System) with the same people, their family trees and circles (houses, squads, divisions and so on), and the right rules switched on. It leaves your other settings alone, and your open world is kept beside it.
 
 Things to know:
 
+- The family trees and circles are in the world files only, and they hold spoilers. What characters hide from each other is marked as a secret, but you can read all of it.
 - Every sheet has a MOV. There are no portraits and no lore, so add your own.
 - **Fire Emblem** numbers come from Serenes Forest: [base stats](https://serenesforest.net/three-houses/characters/base-stats/), [maximum stats](https://serenesforest.net/three-houses/characters/maximum-stats/) and [skill levels](https://serenesforest.net/three-houses/characters/skill-levels/). The game has none for Rodrigue, Judith, Thales, Solon, Kronya and Cornelia: those six are estimates on the same scale. Classes, levels and skill ranks in the war pack are estimates too, and so are Sothis's skill ranks in both.
 - The Academy pack is on a much lower scale than the war pack. Do not mix them in one fight. WorldKit's own enemy list has a half for each.

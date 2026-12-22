@@ -2,7 +2,7 @@
  "version": "2.1.0",
  "metadata": {
   "name": "Black Clover",
-  "description": "50 characters with combat sheets and the Black Clover rules switched on. No portraits, no lorebook.",
+  "description": "50 characters with combat sheets, their family trees and circles, and the Black Clover rules switched on. No portraits, no lorebook.",
   "author": "WorldKit"
  },
  "config": {
@@ -33,7 +33,1817 @@
    "Purple Orcas",
    "Silver Eagles"
   ],
-  "statusTracker": {}
+  "statusTracker": {},
+  "worldKin": {
+   "": {
+    "people": [
+     {
+      "key": "c:d8a97bf7-6333-5ef2-ade0-fb1c31477837",
+      "id": "d8a97bf7-6333-5ef2-ade0-fb1c31477837",
+      "name": "Yami",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:901a9fc7-0240-54ac-acbb-d0004a566c62",
+      "id": "901a9fc7-0240-54ac-acbb-d0004a566c62",
+      "name": "Nacht",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:ac3f3289-cf99-50a7-8ec8-08325095a450",
+      "id": "ac3f3289-cf99-50a7-8ec8-08325095a450",
+      "name": "Zora",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:0a014ee5-a3db-5b9e-94c7-14fb7ee8c8c1",
+      "id": "0a014ee5-a3db-5b9e-94c7-14fb7ee8c8c1",
+      "name": "Asta",
+      "died": false,
+      "words": "m",
+      "note": "An orphan left at the Hage church on the same night as Yuno; raised together like brothers.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:cd641d92-05c1-5b3b-9185-78ed8459f0fa",
+      "id": "cd641d92-05c1-5b3b-9185-78ed8459f0fa",
+      "name": "Magna",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:2fbe09af-b13c-5696-95f3-e07934eb8d2b",
+      "id": "2fbe09af-b13c-5696-95f3-e07934eb8d2b",
+      "name": "Luck",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:f0b667a1-10d3-585c-83e2-101058048796",
+      "id": "f0b667a1-10d3-585c-83e2-101058048796",
+      "name": "Finral",
+      "died": false,
+      "words": "m",
+      "note": "Born Finral Vaude; gave up the family name and heirship to his younger half-brother Langris.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:29b8497e-4d32-5ac2-af15-d1b9b6d7a4d8",
+      "id": "29b8497e-4d32-5ac2-af15-d1b9b6d7a4d8",
+      "name": "Gauche",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:799ff0b0-9faa-5608-913c-af1490911069",
+      "id": "799ff0b0-9faa-5608-913c-af1490911069",
+      "name": "Gordon",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:1e452fe7-24c7-5c30-8825-e52b9ce77488",
+      "id": "1e452fe7-24c7-5c30-8825-e52b9ce77488",
+      "name": "Grey",
+      "died": false,
+      "words": "f",
+      "note": "Uses Transformation Magic to look like a tall man; her true form is a shy young woman.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:19044773-8c9f-5465-a6e4-3b186d488fef",
+      "id": "19044773-8c9f-5465-a6e4-3b186d488fef",
+      "name": "Henry",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:086804c9-4d42-582a-89cb-eb4da4a6f4c9",
+      "id": "086804c9-4d42-582a-89cb-eb4da4a6f4c9",
+      "name": "Yuno",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:13a4cd1c-e248-5952-93a9-07d0919d3166",
+      "id": "13a4cd1c-e248-5952-93a9-07d0919d3166",
+      "name": "Langris",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:d4cc9f6b-d57f-546e-b6e2-81b84f1f49dd",
+      "id": "d4cc9f6b-d57f-546e-b6e2-81b84f1f49dd",
+      "name": "William",
+      "died": false,
+      "words": "m",
+      "note": "Golden Dawn captain. His body was host to Patolli during the Elf Reincarnation.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:f1ddea7d-b0c9-5675-925e-2fd09dbc080b",
+      "id": "f1ddea7d-b0c9-5675-925e-2fd09dbc080b",
+      "name": "Klaus",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:c6fbc02b-8392-5810-9b5d-073f5bc97536",
+      "id": "c6fbc02b-8392-5810-9b5d-073f5bc97536",
+      "name": "Alecdora",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:6c983401-db28-5b18-94a1-dd45ac29deb6",
+      "id": "6c983401-db28-5b18-94a1-dd45ac29deb6",
+      "name": "Fuegoleon",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:1b5d0379-3c33-550f-9e21-adcb5367ef04",
+      "id": "1b5d0379-3c33-550f-9e21-adcb5367ef04",
+      "name": "Randall",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:6bf2ebe2-0943-5cc2-9f23-8ebee9b3ae34",
+      "id": "6bf2ebe2-0943-5cc2-9f23-8ebee9b3ae34",
+      "name": "Leopold",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:6e595c1f-3165-50c2-9be1-60d948b3c147",
+      "id": "6e595c1f-3165-50c2-9be1-60d948b3c147",
+      "name": "Gadjah",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:a4faf495-0918-5d17-a1ae-c336cd654176",
+      "id": "a4faf495-0918-5d17-a1ae-c336cd654176",
+      "name": "King Augustus",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:b3403152-b7da-5acb-9763-49e30278ab6a",
+      "id": "b3403152-b7da-5acb-9763-49e30278ab6a",
+      "name": "Damnatio",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:b588aad8-2fca-5a0e-93c3-264664f0560e",
+      "id": "b588aad8-2fca-5a0e-93c3-264664f0560e",
+      "name": "Julius",
+      "died": false,
+      "words": "m",
+      "note": "Survived the Elf Reincarnation by turning back his own time; now lives in the body of a 13-year-old.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:bebc50cf-9302-58bb-bc40-026e9e07357b",
+      "id": "bebc50cf-9302-58bb-bc40-026e9e07357b",
+      "name": "Owen",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:275210a7-aaf7-5471-bea2-db130eef6040",
+      "id": "275210a7-aaf7-5471-bea2-db130eef6040",
+      "name": "Marx",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:3965ee4c-451a-5d1e-accd-59a3a00878ce",
+      "id": "3965ee4c-451a-5d1e-accd-59a3a00878ce",
+      "name": "Patolli",
+      "died": false,
+      "words": "m",
+      "note": "Elf leader, reincarnated in William Vangeance's body. Survived the Elf Reincarnation while the other elves passed on.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:d0c93d00-75ab-5397-a9cf-fa00622bff04",
+      "id": "d0c93d00-75ab-5397-a9cf-fa00622bff04",
+      "name": "Mars",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:680aaa56-95f3-549c-9676-5d82ee227775",
+      "id": "680aaa56-95f3-549c-9676-5d82ee227775",
+      "name": "Nozel",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:08f5c788-72d0-5838-84c8-f34ee2de4b00",
+      "id": "08f5c788-72d0-5838-84c8-f34ee2de4b00",
+      "name": "Solid",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:54548c75-b266-585a-aae0-4a25bba6493b",
+      "id": "54548c75-b266-585a-aae0-4a25bba6493b",
+      "name": "Jack",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:f9d3bcd0-9129-54eb-824c-2d61e78a2392",
+      "id": "f9d3bcd0-9129-54eb-824c-2d61e78a2392",
+      "name": "Sekke Bronzazza",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:facd368f-72b9-5cb5-89f9-ef68584105e3",
+      "id": "facd368f-72b9-5cb5-89f9-ef68584105e3",
+      "name": "Rill",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:2ce5e62a-ca55-52e2-9179-deba7ef556a2",
+      "id": "2ce5e62a-ca55-52e2-9179-deba7ef556a2",
+      "name": "Kirsch",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:c717df0c-05ca-51c0-a2fc-e7c3484b44f9",
+      "id": "c717df0c-05ca-51c0-a2fc-e7c3484b44f9",
+      "name": "Kaiser",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:553bece7-abc3-5604-9343-856883e2dd40",
+      "id": "553bece7-abc3-5604-9343-856883e2dd40",
+      "name": "Noelle",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:4bc79801-8f7b-539e-b902-a6469962371a",
+      "id": "4bc79801-8f7b-539e-b902-a6469962371a",
+      "name": "Charmy",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:9cfdd332-c14e-5d79-b412-5b58d9f46dbd",
+      "id": "9cfdd332-c14e-5d79-b412-5b58d9f46dbd",
+      "name": "Vanessa",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:99227a02-39ef-5467-ba29-f12b5f0ea95b",
+      "id": "99227a02-39ef-5467-ba29-f12b5f0ea95b",
+      "name": "Secre",
+      "died": false,
+      "words": "f",
+      "note": "Born Secre Swallowtail, alias Nero. Friend of the First Wizard King Lumiere; spent 500 years as a bird with the Black Bulls.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:6eff22d7-98bf-599f-9ba4-e1f0ace8558f",
+      "id": "6eff22d7-98bf-599f-9ba4-e1f0ace8558f",
+      "name": "Mimosa",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:67d3415a-0d28-520e-b1e5-d5ef744c5404",
+      "id": "67d3415a-0d28-520e-b1e5-d5ef744c5404",
+      "name": "Lolopechka",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:fb752614-a53b-5516-bf1f-73ea12ad75d5",
+      "id": "fb752614-a53b-5516-bf1f-73ea12ad75d5",
+      "name": "Mereoleona",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:7720c10b-87c7-5771-90f9-0aa94cd68412",
+      "id": "7720c10b-87c7-5771-90f9-0aa94cd68412",
+      "name": "Theresa",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:5c63c48d-b990-53b9-a6b3-b940612732f3",
+      "id": "5c63c48d-b990-53b9-a6b3-b940612732f3",
+      "name": "Rhya",
+      "died": false,
+      "words": "m",
+      "note": "The elf Rhya passed on after the Elf Reincarnation.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:bf4d0ab8-fc5a-5957-a623-3e1c683353d5",
+      "id": "bf4d0ab8-fc5a-5957-a623-3e1c683353d5",
+      "name": "Fana",
+      "died": false,
+      "words": "f",
+      "note": "Mars's childhood friend from the Diamond Kingdom; the elf soul in her body passed on after the Elf Reincarnation.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:798bf3d5-9c63-5c61-b18c-5e81d799a245",
+      "id": "798bf3d5-9c63-5c61-b18c-5e81d799a245",
+      "name": "Charlotte",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:1af0e0f3-2f6e-5365-bf90-be6605e95739",
+      "id": "1af0e0f3-2f6e-5365-bf90-be6605e95739",
+      "name": "Nebra",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:cc621841-3616-5836-bad4-b996efd1851f",
+      "id": "cc621841-3616-5836-bad4-b996efd1851f",
+      "name": "Dorothy",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:97381b54-4b28-514b-8649-bbdb7c8666c2",
+      "id": "97381b54-4b28-514b-8649-bbdb7c8666c2",
+      "name": "Sol",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:459185d3-a86b-525c-8fa3-db2c5863be6a",
+      "id": "459185d3-a86b-525c-8fa3-db2c5863be6a",
+      "name": "Puli",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:acier silva",
+      "id": "",
+      "name": "Acier Silva",
+      "died": true,
+      "words": "f",
+      "note": "Mother of the four Silva siblings; a famed Magic Knight killed by the Dark Triad's Megicula when Noelle was a baby.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:unknown parent of fuegoleon",
+      "id": "",
+      "name": "Unknown parent of Fuegoleon",
+      "died": false,
+      "words": "n",
+      "note": "",
+      "unknown": true,
+      "family": ""
+     },
+     {
+      "key": "n:unknown parent of kirsch",
+      "id": "",
+      "name": "Unknown parent of Kirsch",
+      "died": false,
+      "words": "n",
+      "note": "",
+      "unknown": true,
+      "family": ""
+     },
+     {
+      "key": "n:vermillion grandparent",
+      "id": "",
+      "name": "Vermillion grandparent",
+      "died": false,
+      "words": "n",
+      "note": "Links the two Vermillion branches as cousins.",
+      "unknown": true,
+      "family": ""
+     },
+     {
+      "key": "n:unknown parent of acier",
+      "id": "",
+      "name": "Unknown parent of Acier",
+      "died": false,
+      "words": "n",
+      "note": "",
+      "unknown": true,
+      "family": ""
+     },
+     {
+      "key": "n:other parent of kirsch",
+      "id": "",
+      "name": "Other parent of Kirsch",
+      "died": false,
+      "words": "n",
+      "note": "Canon names neither parent; this link makes Mimosa and Kirsch cousins of Noelle as well as of the Vermillion siblings.",
+      "unknown": true,
+      "family": ""
+     },
+     {
+      "key": "n:father orsi",
+      "id": "",
+      "name": "Father Orsi",
+      "died": false,
+      "words": "m",
+      "note": "Priest of the Hage church, who raised Asta and Yuno.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:sister lily",
+      "id": "",
+      "name": "Sister Lily",
+      "died": false,
+      "words": "f",
+      "note": "Nun at the Hage church who raised Asta and Yuno.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:marie adlai",
+      "id": "",
+      "name": "Marie Adlai",
+      "died": false,
+      "words": "f",
+      "note": "Gauche's beloved little sister, now living with the Hage church orphans.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:unknown parent of gauche",
+      "id": "",
+      "name": "Unknown parent of Gauche",
+      "died": false,
+      "words": "n",
+      "note": "",
+      "unknown": true,
+      "family": ""
+     },
+     {
+      "key": "n:head of house vaude",
+      "id": "",
+      "name": "Head of House Vaude",
+      "died": false,
+      "words": "m",
+      "note": "Father of Finral and Langris.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:unknown mother of finral",
+      "id": "",
+      "name": "Unknown mother of Finral",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": true,
+      "family": ""
+     },
+     {
+      "key": "n:unknown mother of langris",
+      "id": "",
+      "name": "Unknown mother of Langris",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": true,
+      "family": ""
+     },
+     {
+      "key": "n:zara ideale",
+      "id": "",
+      "name": "Zara Ideale",
+      "died": true,
+      "words": "m",
+      "note": "Zora's father, a commoner Magic Knight killed by a corrupt comrade.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:03c91394-5388-59ec-b141-2c817fa1c73c",
+      "id": "03c91394-5388-59ec-b141-2c817fa1c73c",
+      "name": "Xerx",
+      "died": false,
+      "words": "n",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     }
+    ],
+    "parents": [
+     {
+      "id": "kp_mxwsov9v539l",
+      "parent": "n:acier silva",
+      "child": "c:680aaa56-95f3-549c-9676-5d82ee227775",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov9v54ml",
+      "parent": "n:acier silva",
+      "child": "c:1af0e0f3-2f6e-5365-bf90-be6605e95739",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov9v55tk",
+      "parent": "n:acier silva",
+      "child": "c:08f5c788-72d0-5838-84c8-f34ee2de4b00",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov9v56c0",
+      "parent": "n:acier silva",
+      "child": "c:553bece7-abc3-5604-9343-856883e2dd40",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov9v57l4",
+      "parent": "n:unknown parent of fuegoleon",
+      "child": "c:fb752614-a53b-5516-bf1f-73ea12ad75d5",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov9v58nw",
+      "parent": "n:unknown parent of fuegoleon",
+      "child": "c:6c983401-db28-5b18-94a1-dd45ac29deb6",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov9v59i7",
+      "parent": "n:unknown parent of fuegoleon",
+      "child": "c:6bf2ebe2-0943-5cc2-9f23-8ebee9b3ae34",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov9v5a9l",
+      "parent": "n:unknown parent of kirsch",
+      "child": "c:2ce5e62a-ca55-52e2-9179-deba7ef556a2",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov9v5bsk",
+      "parent": "n:unknown parent of kirsch",
+      "child": "c:6eff22d7-98bf-599f-9ba4-e1f0ace8558f",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov9v5cku",
+      "parent": "n:vermillion grandparent",
+      "child": "n:unknown parent of fuegoleon",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov9v5dk0",
+      "parent": "n:vermillion grandparent",
+      "child": "n:unknown parent of kirsch",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov9v5eie",
+      "parent": "n:unknown parent of acier",
+      "child": "n:acier silva",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov9v5fa0",
+      "parent": "n:unknown parent of acier",
+      "child": "n:other parent of kirsch",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov9v5g24",
+      "parent": "n:other parent of kirsch",
+      "child": "c:2ce5e62a-ca55-52e2-9179-deba7ef556a2",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov9v5hsn",
+      "parent": "n:other parent of kirsch",
+      "child": "c:6eff22d7-98bf-599f-9ba4-e1f0ace8558f",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov9v5iha",
+      "parent": "n:father orsi",
+      "child": "c:0a014ee5-a3db-5b9e-94c7-14fb7ee8c8c1",
+      "kind": "guardian",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov9v5jca",
+      "parent": "n:sister lily",
+      "child": "c:0a014ee5-a3db-5b9e-94c7-14fb7ee8c8c1",
+      "kind": "guardian",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov9v5k38",
+      "parent": "n:father orsi",
+      "child": "c:086804c9-4d42-582a-89cb-eb4da4a6f4c9",
+      "kind": "guardian",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov9w5l7c",
+      "parent": "n:sister lily",
+      "child": "c:086804c9-4d42-582a-89cb-eb4da4a6f4c9",
+      "kind": "guardian",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov9w5mpi",
+      "parent": "n:unknown parent of gauche",
+      "child": "c:29b8497e-4d32-5ac2-af15-d1b9b6d7a4d8",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov9w5n6d",
+      "parent": "n:unknown parent of gauche",
+      "child": "n:marie adlai",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov9w5o0u",
+      "parent": "n:head of house vaude",
+      "child": "c:f0b667a1-10d3-585c-83e2-101058048796",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov9w5pdo",
+      "parent": "n:unknown mother of finral",
+      "child": "c:f0b667a1-10d3-585c-83e2-101058048796",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov9w5qmh",
+      "parent": "n:head of house vaude",
+      "child": "c:13a4cd1c-e248-5952-93a9-07d0919d3166",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov9w5rhu",
+      "parent": "n:unknown mother of langris",
+      "child": "c:13a4cd1c-e248-5952-93a9-07d0919d3166",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov9w5sel",
+      "parent": "n:zara ideale",
+      "child": "c:ac3f3289-cf99-50a7-8ec8-08325095a450",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     }
+    ],
+    "partners": [],
+    "circles": [
+     {
+      "id": "kc_mxwsov9u4i5s",
+      "name": "Clover Kingdom",
+      "kind": "kingdom",
+      "parentId": "",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:a4faf495-0918-5d17-a1ae-c336cd654176",
+        "role": "king",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:b588aad8-2fca-5a0e-93c3-264664f0560e",
+        "role": "Wizard King",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov9u4ju3",
+      "name": "Magic Knights",
+      "kind": "order",
+      "parentId": "kc_mxwsov9u4i5s",
+      "about": "The kingdom's army of mages, in nine squads.",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:b588aad8-2fca-5a0e-93c3-264664f0560e",
+        "role": "Wizard King",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:275210a7-aaf7-5471-bea2-db130eef6040",
+        "role": "aide to the Wizard King",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:bebc50cf-9302-58bb-bc40-026e9e07357b",
+        "role": "healer",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:fb752614-a53b-5516-bf1f-73ea12ad75d5",
+        "role": "former acting captain",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov9u4kko",
+      "name": "Magic Knight Captains",
+      "kind": "council",
+      "parentId": "kc_mxwsov9u4ju3",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": false,
+      "members": [
+       {
+        "key": "c:d8a97bf7-6333-5ef2-ade0-fb1c31477837",
+        "role": "captain",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:d4cc9f6b-d57f-546e-b6e2-81b84f1f49dd",
+        "role": "captain",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:6c983401-db28-5b18-94a1-dd45ac29deb6",
+        "role": "captain",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:798bf3d5-9c63-5c61-b18c-5e81d799a245",
+        "role": "captain",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:680aaa56-95f3-549c-9676-5d82ee227775",
+        "role": "captain",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:54548c75-b266-585a-aae0-4a25bba6493b",
+        "role": "captain",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:facd368f-72b9-5cb5-89f9-ef68584105e3",
+        "role": "captain",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:cc621841-3616-5836-bad4-b996efd1851f",
+        "role": "captain",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:c717df0c-05ca-51c0-a2fc-e7c3484b44f9",
+        "role": "captain",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:b588aad8-2fca-5a0e-93c3-264664f0560e",
+        "role": "Wizard King",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov9u4lls",
+      "name": "Black Bulls",
+      "kind": "squad",
+      "parentId": "kc_mxwsov9u4ju3",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:d8a97bf7-6333-5ef2-ade0-fb1c31477837",
+        "role": "captain",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:901a9fc7-0240-54ac-acbb-d0004a566c62",
+        "role": "vice-captain",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       },
+       {
+        "key": "c:f0b667a1-10d3-585c-83e2-101058048796",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:cd641d92-05c1-5b3b-9185-78ed8459f0fa",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:2fbe09af-b13c-5696-95f3-e07934eb8d2b",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:9cfdd332-c14e-5d79-b412-5b58d9f46dbd",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:29b8497e-4d32-5ac2-af15-d1b9b6d7a4d8",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:4bc79801-8f7b-539e-b902-a6469962371a",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:799ff0b0-9faa-5608-913c-af1490911069",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:1e452fe7-24c7-5c30-8825-e52b9ce77488",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:553bece7-abc3-5604-9343-856883e2dd40",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:0a014ee5-a3db-5b9e-94c7-14fb7ee8c8c1",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:99227a02-39ef-5467-ba29-f12b5f0ea95b",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:19044773-8c9f-5465-a6e4-3b186d488fef",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:ac3f3289-cf99-50a7-8ec8-08325095a450",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov9u4mto",
+      "name": "Golden Dawn",
+      "kind": "squad",
+      "parentId": "kc_mxwsov9u4ju3",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:d4cc9f6b-d57f-546e-b6e2-81b84f1f49dd",
+        "role": "captain",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:13a4cd1c-e248-5952-93a9-07d0919d3166",
+        "role": "vice-captain",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       },
+       {
+        "key": "c:086804c9-4d42-582a-89cb-eb4da4a6f4c9",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:f1ddea7d-b0c9-5675-925e-2fd09dbc080b",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:6eff22d7-98bf-599f-9ba4-e1f0ace8558f",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:c6fbc02b-8392-5810-9b5d-073f5bc97536",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov9u4nsw",
+      "name": "Crimson Lion Kings",
+      "kind": "squad",
+      "parentId": "kc_mxwsov9u4ju3",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:6c983401-db28-5b18-94a1-dd45ac29deb6",
+        "role": "captain",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:6bf2ebe2-0943-5cc2-9f23-8ebee9b3ae34",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:1b5d0379-3c33-550f-9e21-adcb5367ef04",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:fb752614-a53b-5516-bf1f-73ea12ad75d5",
+        "role": "former acting captain",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov9u4ohg",
+      "name": "Silver Eagles",
+      "kind": "squad",
+      "parentId": "kc_mxwsov9u4ju3",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:680aaa56-95f3-549c-9676-5d82ee227775",
+        "role": "captain",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:08f5c788-72d0-5838-84c8-f34ee2de4b00",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:1af0e0f3-2f6e-5365-bf90-be6605e95739",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov9u4prt",
+      "name": "Blue Rose",
+      "kind": "squad",
+      "parentId": "kc_mxwsov9u4ju3",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:798bf3d5-9c63-5c61-b18c-5e81d799a245",
+        "role": "captain",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:97381b54-4b28-514b-8649-bbdb7c8666c2",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:459185d3-a86b-525c-8fa3-db2c5863be6a",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov9u4q3o",
+      "name": "Green Mantis",
+      "kind": "squad",
+      "parentId": "kc_mxwsov9u4ju3",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:54548c75-b266-585a-aae0-4a25bba6493b",
+        "role": "captain",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:f9d3bcd0-9129-54eb-824c-2d61e78a2392",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov9u4r8n",
+      "name": "Azure Deer",
+      "kind": "squad",
+      "parentId": "kc_mxwsov9u4ju3",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:facd368f-72b9-5cb5-89f9-ef68584105e3",
+        "role": "captain",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov9u4stv",
+      "name": "Coral Peacocks",
+      "kind": "squad",
+      "parentId": "kc_mxwsov9u4ju3",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:cc621841-3616-5836-bad4-b996efd1851f",
+        "role": "captain",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:2ce5e62a-ca55-52e2-9179-deba7ef556a2",
+        "role": "vice-captain",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov9u4twz",
+      "name": "Purple Orcas",
+      "kind": "squad",
+      "parentId": "kc_mxwsov9u4ju3",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:c717df0c-05ca-51c0-a2fc-e7c3484b44f9",
+        "role": "captain",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:03c91394-5388-59ec-b141-2c817fa1c73c",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov9u4ulr",
+      "name": "Magic Parliament",
+      "kind": "court",
+      "parentId": "kc_mxwsov9u4i5s",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:b3403152-b7da-5acb-9763-49e30278ab6a",
+        "role": "Head of the Magic Parliament",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:7720c10b-87c7-5771-90f9-0aa94cd68412",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov9u4v4z",
+      "name": "House Silva",
+      "kind": "royal house",
+      "parentId": "kc_mxwsov9u4i5s",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:680aaa56-95f3-549c-9676-5d82ee227775",
+        "role": "head",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:1af0e0f3-2f6e-5365-bf90-be6605e95739",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:08f5c788-72d0-5838-84c8-f34ee2de4b00",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:553bece7-abc3-5604-9343-856883e2dd40",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "n:acier silva",
+        "role": "late member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov9u4wtx",
+      "name": "House Vermillion",
+      "kind": "royal house",
+      "parentId": "kc_mxwsov9u4i5s",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:6c983401-db28-5b18-94a1-dd45ac29deb6",
+        "role": "heir",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:fb752614-a53b-5516-bf1f-73ea12ad75d5",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:6bf2ebe2-0943-5cc2-9f23-8ebee9b3ae34",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:2ce5e62a-ca55-52e2-9179-deba7ef556a2",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:6eff22d7-98bf-599f-9ba4-e1f0ace8558f",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov9u4x5j",
+      "name": "House Vaude",
+      "kind": "noble house",
+      "parentId": "kc_mxwsov9u4i5s",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:13a4cd1c-e248-5952-93a9-07d0919d3166",
+        "role": "heir",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:f0b667a1-10d3-585c-83e2-101058048796",
+        "role": "disowned son",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov9u4ys8",
+      "name": "Hage Church",
+      "kind": "orphanage",
+      "parentId": "kc_mxwsov9u4i5s",
+      "about": "The church in the frontier village of Hage where Asta and Yuno grew up.",
+      "aliases": [],
+      "secret": false,
+      "ranked": false,
+      "members": [
+       {
+        "key": "c:0a014ee5-a3db-5b9e-94c7-14fb7ee8c8c1",
+        "role": "former orphan",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:086804c9-4d42-582a-89cb-eb4da4a6f4c9",
+        "role": "former orphan",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "n:father orsi",
+        "role": "priest",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "n:sister lily",
+        "role": "nun",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov9u4zvh",
+      "name": "Heart Kingdom",
+      "kind": "kingdom",
+      "parentId": "",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:67d3415a-0d28-520e-b1e5-d5ef744c5404",
+        "role": "Queen",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:6e595c1f-3165-50c2-9be1-60d948b3c147",
+        "role": "guard",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov9u505z",
+      "name": "Diamond Kingdom",
+      "kind": "kingdom",
+      "parentId": "",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": false,
+      "members": [
+       {
+        "key": "c:d0c93d00-75ab-5397-a9cf-fa00622bff04",
+        "role": "Shining General",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:bf4d0ab8-fc5a-5957-a623-3e1c683353d5",
+        "role": "former member",
+        "secret": false,
+        "note": "Raised in the same Diamond lab as Mars.",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov9u519b",
+      "name": "Elf Tribe",
+      "kind": "people",
+      "parentId": "",
+      "about": "Elves wiped out 500 years ago, brought back in the Elf Reincarnation.",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:3965ee4c-451a-5d1e-accd-59a3a00878ce",
+        "role": "leader",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:5c63c48d-b990-53b9-a6b3-b940612732f3",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:bf4d0ab8-fc5a-5957-a623-3e1c683353d5",
+        "role": "former host",
+        "secret": false,
+        "note": "The elf in her body passed on.",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov9u52f1",
+      "name": "Eye of the Midnight Sun",
+      "kind": "rebel group",
+      "parentId": "",
+      "about": "The elves' disguise as a terrorist group. Disbanded after the Elf Reincarnation.",
+      "aliases": [],
+      "secret": false,
+      "ranked": false,
+      "members": [
+       {
+        "key": "c:3965ee4c-451a-5d1e-accd-59a3a00878ce",
+        "role": "former leader",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:5c63c48d-b990-53b9-a6b3-b940612732f3",
+        "role": "former member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:bf4d0ab8-fc5a-5957-a623-3e1c683353d5",
+        "role": "former member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     }
+    ],
+    "conflicts": [
+     {
+      "id": "kx_mxwsov9v09sl",
+      "a": "kc_mxwsov9u4i5s",
+      "b": "kc_mxwsov9u505z",
+      "kind": "war",
+      "about": "Border wars over the Clover Kingdom's magic stones.",
+      "heat": "medium",
+      "secret": false
+     },
+     {
+      "id": "kx_mxwsov9v0as5",
+      "a": "kc_mxwsov9u4lls",
+      "b": "kc_mxwsov9u4mto",
+      "kind": "rivals",
+      "about": "The worst squad against the best, and Asta against Yuno for Wizard King.",
+      "heat": "low",
+      "secret": false
+     }
+    ],
+    "pairSecrets": []
+   }
+  }
  },
  "world": {
   "characters": [

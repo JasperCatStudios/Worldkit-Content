@@ -2,7 +2,7 @@
  "version": "2.1.0",
  "metadata": {
   "name": "Bleach, Arrancar arc",
-  "description": "109 characters with combat sheets and the Bleach rules switched on. No portraits, no lorebook.",
+  "description": "109 characters with combat sheets, their family trees and circles, and the Bleach rules switched on. No portraits, no lorebook.",
   "author": "WorldKit"
  },
  "config": {
@@ -30,7 +30,3184 @@
    "Soul Society",
    "Vizard"
   ],
-  "statusTracker": {}
+  "statusTracker": {},
+  "worldKin": {
+   "": {
+    "people": [
+     {
+      "key": "c:86e7ac3a-4688-5323-8520-bd6b3ad1a7fd",
+      "id": "86e7ac3a-4688-5323-8520-bd6b3ad1a7fd",
+      "name": "Ichigo",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:29880795-5b44-53b5-914f-df8f0acb246f",
+      "id": "29880795-5b44-53b5-914f-df8f0acb246f",
+      "name": "Isshin",
+      "died": false,
+      "words": "m",
+      "note": "Secretly Isshin Shiba, a former Gotei 13 captain who gave up his powers for Masaki.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:9645fb40-23d8-5ce4-bff8-7039872ed1db",
+      "id": "9645fb40-23d8-5ce4-bff8-7039872ed1db",
+      "name": "Uryu",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:10005c67-7294-5dcd-9061-c77c99a4b47c",
+      "id": "10005c67-7294-5dcd-9061-c77c99a4b47c",
+      "name": "Ryuken",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:dbe7a867-b0ed-5dc3-8299-60facd57022b",
+      "id": "dbe7a867-b0ed-5dc3-8299-60facd57022b",
+      "name": "Kisuke",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:e4d2b084-2db1-5f85-9b3e-205ad2299f5b",
+      "id": "e4d2b084-2db1-5f85-9b3e-205ad2299f5b",
+      "name": "Chad",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:04bf38f3-a628-5b68-bc43-5dbdfb5bdcb5",
+      "id": "04bf38f3-a628-5b68-bc43-5dbdfb5bdcb5",
+      "name": "Keigo",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:3011ce24-5c64-5061-b09d-595bec3ebdb9",
+      "id": "3011ce24-5c64-5061-b09d-595bec3ebdb9",
+      "name": "Mizuiro",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:7c33ff52-55cd-5ddd-ae13-f956f451c283",
+      "id": "7c33ff52-55cd-5ddd-ae13-f956f451c283",
+      "name": "Jinta",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:5ca35387-11ec-5555-b659-b7e12439f534",
+      "id": "5ca35387-11ec-5555-b659-b7e12439f534",
+      "name": "Tessai",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:edc24183-d2a5-59b7-814a-b6ffd4a3a989",
+      "id": "edc24183-d2a5-59b7-814a-b6ffd4a3a989",
+      "name": "Don Kanonji",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:eaed77b5-41a3-53d9-bd22-858596c9283f",
+      "id": "eaed77b5-41a3-53d9-bd22-858596c9283f",
+      "name": "Kurumadani",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:214d3d40-25ba-53a3-bb8a-fb9760d7ac65",
+      "id": "214d3d40-25ba-53a3-bb8a-fb9760d7ac65",
+      "name": "Yamamoto",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:6ddd1a2e-d33f-587a-9242-6022028d1ee2",
+      "id": "6ddd1a2e-d33f-587a-9242-6022028d1ee2",
+      "name": "Chojiro",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:001867c1-e10c-56ed-b39c-539359e9cbd4",
+      "id": "001867c1-e10c-56ed-b39c-539359e9cbd4",
+      "name": "Omaeda",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:2e3a1277-ff70-5336-90a5-53efcc2ed846",
+      "id": "2e3a1277-ff70-5336-90a5-53efcc2ed846",
+      "name": "Izuru",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:cf55a2f5-945e-51e7-901f-4b02be38e6b2",
+      "id": "cf55a2f5-945e-51e7-901f-4b02be38e6b2",
+      "name": "Byakuya",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:b1f4c9c9-284d-5319-8724-9dd5cf0b9605",
+      "id": "b1f4c9c9-284d-5319-8724-9dd5cf0b9605",
+      "name": "Renji",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:d712546e-8d40-50f2-953d-31f1c4e91f23",
+      "id": "d712546e-8d40-50f2-953d-31f1c4e91f23",
+      "name": "Sajin",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:09ecd45c-6b96-5748-8fb0-a3930f99a92e",
+      "id": "09ecd45c-6b96-5748-8fb0-a3930f99a92e",
+      "name": "Iba",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:2564d4da-e672-5441-8ef0-8e29151e0790",
+      "id": "2564d4da-e672-5441-8ef0-8e29151e0790",
+      "name": "Kyoraku",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:83546699-f921-5b03-8d48-185f6d49a86a",
+      "id": "83546699-f921-5b03-8d48-185f6d49a86a",
+      "name": "Shuhei",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:4b4adbde-4347-5d35-9709-ae45ef8614f4",
+      "id": "4b4adbde-4347-5d35-9709-ae45ef8614f4",
+      "name": "Toshiro",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:fe78d30f-a083-58eb-b087-e1a014d9d549",
+      "id": "fe78d30f-a083-58eb-b087-e1a014d9d549",
+      "name": "Kenpachi",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:821e49a2-fd1f-5304-996b-79c9662bd68a",
+      "id": "821e49a2-fd1f-5304-996b-79c9662bd68a",
+      "name": "Ikkaku",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:33458bcb-5ccc-515f-9357-db9e0d0bcb6e",
+      "id": "33458bcb-5ccc-515f-9357-db9e0d0bcb6e",
+      "name": "Yumichika",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:f7032ccd-8445-5e73-bbf9-4e7fa9594343",
+      "id": "f7032ccd-8445-5e73-bbf9-4e7fa9594343",
+      "name": "Mayuri",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:22db6cba-0e3b-5769-a789-41a1cead7d16",
+      "id": "22db6cba-0e3b-5769-a789-41a1cead7d16",
+      "name": "Akon",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:54d5f7ff-6f08-5c74-b124-41e4243eef36",
+      "id": "54d5f7ff-6f08-5c74-b124-41e4243eef36",
+      "name": "Jushiro",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:0c8032aa-dd3b-5f0c-b2cf-ed88b2900ff5",
+      "id": "0c8032aa-dd3b-5f0c-b2cf-ed88b2900ff5",
+      "name": "Rin",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:6deb1d48-a6f1-594d-bb9c-a8ec355c73f1",
+      "id": "6deb1d48-a6f1-594d-bb9c-a8ec355c73f1",
+      "name": "Hiyosu",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:8e505c9c-a31b-5d66-beaa-9bd52d8bc01e",
+      "id": "8e505c9c-a31b-5d66-beaa-9bd52d8bc01e",
+      "name": "Hanataro",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:4eef1299-a027-56d4-b925-7be3471a3456",
+      "id": "4eef1299-a027-56d4-b925-7be3471a3456",
+      "name": "Shusuke",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:2817994b-c066-5d62-8249-99d95202176c",
+      "id": "2817994b-c066-5d62-8249-99d95202176c",
+      "name": "Sentaro",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:77e232ac-a10a-5d78-a549-8950116befad",
+      "id": "77e232ac-a10a-5d78-a549-8950116befad",
+      "name": "Aizen",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:3a11e650-b43b-52a4-b641-7fdd300ff1b0",
+      "id": "3a11e650-b43b-52a4-b641-7fdd300ff1b0",
+      "name": "Gin",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:cc055e11-3c16-549b-ac48-55bed73b9675",
+      "id": "cc055e11-3c16-549b-ac48-55bed73b9675",
+      "name": "Tosen",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:3ff806da-032f-5c6f-9c35-8f3a7f4a529d",
+      "id": "3ff806da-032f-5c6f-9c35-8f3a7f4a529d",
+      "name": "Starrk",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:f4664e18-4742-5b8a-a0e3-c01828961c54",
+      "id": "f4664e18-4742-5b8a-a0e3-c01828961c54",
+      "name": "Baraggan",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:670ffadc-f5f7-5a96-bc1f-46ffa60ac435",
+      "id": "670ffadc-f5f7-5a96-bc1f-46ffa60ac435",
+      "name": "Nnoitra",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:eadd7f0f-8a1a-595e-91fd-09ccc055b364",
+      "id": "eadd7f0f-8a1a-595e-91fd-09ccc055b364",
+      "name": "Grimmjow",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:839af685-c311-568e-8b21-509c6af705a8",
+      "id": "839af685-c311-568e-8b21-509c6af705a8",
+      "name": "Luppi",
+      "died": true,
+      "words": "m",
+      "note": "Killed by Grimmjow, who took back the 6th seat.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:a28e808e-7a01-5df2-8424-c907533db481",
+      "id": "a28e808e-7a01-5df2-8424-c907533db481",
+      "name": "Szayelaporro",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:789fe475-b688-5aad-bf6f-ef528d8626a1",
+      "id": "789fe475-b688-5aad-bf6f-ef528d8626a1",
+      "name": "Aaroniero",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:00d17c18-e6dc-59ce-bf1a-109f979f5b35",
+      "id": "00d17c18-e6dc-59ce-bf1a-109f979f5b35",
+      "name": "Yammy",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:dd34d78b-459b-5c2a-ad66-c2f48da0822c",
+      "id": "dd34d78b-459b-5c2a-ad66-c2f48da0822c",
+      "name": "Ulquiorra",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:47e8ca15-5cd6-5a6c-ac9c-414ddf7d3588",
+      "id": "47e8ca15-5cd6-5a6c-ac9c-414ddf7d3588",
+      "name": "Zommari",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:57daea56-cb79-567a-b2b8-d9dfea3ffd16",
+      "id": "57daea56-cb79-567a-b2b8-d9dfea3ffd16",
+      "name": "Dordoni",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:1ebef2f6-da96-5e7d-bc5a-0c89ab065e1b",
+      "id": "1ebef2f6-da96-5e7d-bc5a-0c89ab065e1b",
+      "name": "Gantenbainne",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:5379ec86-7c18-5d5f-8fd3-f9478482d8cc",
+      "id": "5379ec86-7c18-5d5f-8fd3-f9478482d8cc",
+      "name": "Nirgge",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:a605d5c6-9df7-502f-aaa7-2766f40e17aa",
+      "id": "a605d5c6-9df7-502f-aaa7-2766f40e17aa",
+      "name": "Findorr",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:e19ad473-bdb9-5a13-900e-e50b8cd535e1",
+      "id": "e19ad473-bdb9-5a13-900e-e50b8cd535e1",
+      "name": "Abirama",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:eb3b8aa5-166a-5f88-860f-180610767c33",
+      "id": "eb3b8aa5-166a-5f88-860f-180610767c33",
+      "name": "Ggio",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:49b65fc7-43da-565d-ba06-466bb0ad540f",
+      "id": "49b65fc7-43da-565d-ba06-466bb0ad540f",
+      "name": "Tesla",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:5f436ec3-fe3a-5f81-9e1b-52219a0e0dcd",
+      "id": "5f436ec3-fe3a-5f81-9e1b-52219a0e0dcd",
+      "name": "Edrad",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:4b410823-cb6c-5076-904c-4e2268804e8e",
+      "id": "4b410823-cb6c-5076-904c-4e2268804e8e",
+      "name": "Shawlong",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:ad36b23a-9c45-5f2b-8705-2be8b69af412",
+      "id": "ad36b23a-9c45-5f2b-8705-2be8b69af412",
+      "name": "Yylfordt",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:bdd17395-3df6-5e5b-a3d3-f3cb7ad4a945",
+      "id": "bdd17395-3df6-5e5b-a3d3-f3cb7ad4a945",
+      "name": "Pesche",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:b9a4d8fe-e0f7-5a56-9800-7f5bbb2c5b3b",
+      "id": "b9a4d8fe-e0f7-5a56-9800-7f5bbb2c5b3b",
+      "name": "Dondochakka",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:3570faf0-2f7d-5740-a1fe-a2d437532c34",
+      "id": "3570faf0-2f7d-5740-a1fe-a2d437532c34",
+      "name": "Kon",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:ae5e334d-b472-5f36-ba5c-6e37786555fc",
+      "id": "ae5e334d-b472-5f36-ba5c-6e37786555fc",
+      "name": "Shinji",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:5b919931-c349-57d4-aea8-0bd3383debcf",
+      "id": "5b919931-c349-57d4-aea8-0bd3383debcf",
+      "name": "Aikawa",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:5bc454f9-eec0-5041-bbe7-eef07775577e",
+      "id": "5bc454f9-eec0-5041-bbe7-eef07775577e",
+      "name": "Rose",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:9d570949-4f39-573c-b523-066b36cca3dd",
+      "id": "9d570949-4f39-573c-b523-066b36cca3dd",
+      "name": "Kensei",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:8371808f-5679-5195-a019-c483622ea63d",
+      "id": "8371808f-5679-5195-a019-c483622ea63d",
+      "name": "Hachi",
+      "died": false,
+      "words": "m",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:168f7025-768d-595f-a42d-09be1ef5a90d",
+      "id": "168f7025-768d-595f-a42d-09be1ef5a90d",
+      "name": "Kariya",
+      "died": true,
+      "words": "m",
+      "note": "Died in the Bount conflict, before the Arrancar arc.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:8289df83-b750-5a28-bfd8-b83a005c8b58",
+      "id": "8289df83-b750-5a28-bfd8-b83a005c8b58",
+      "name": "Ugaki",
+      "died": true,
+      "words": "m",
+      "note": "Died in the Bount conflict, before the Arrancar arc.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:01f3f0e8-922b-5a58-9a70-4b34a919601a",
+      "id": "01f3f0e8-922b-5a58-9a70-4b34a919601a",
+      "name": "Yoshi",
+      "died": true,
+      "words": "m",
+      "note": "Died in the Bount conflict, before the Arrancar arc.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:ac23b6b8-d03e-51e9-b032-6837b104ca63",
+      "id": "ac23b6b8-d03e-51e9-b032-6837b104ca63",
+      "name": "Koga",
+      "died": true,
+      "words": "m",
+      "note": "Died in the Bount conflict, before the Arrancar arc.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:46541d37-3d27-5e82-8d05-714816de5b22",
+      "id": "46541d37-3d27-5e82-8d05-714816de5b22",
+      "name": "Sawatari",
+      "died": true,
+      "words": "m",
+      "note": "Died in the Bount conflict, before the Arrancar arc.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:719c6359-346f-5a85-9c28-f6e11a5bc04b",
+      "id": "719c6359-346f-5a85-9c28-f6e11a5bc04b",
+      "name": "Mabashi",
+      "died": true,
+      "words": "m",
+      "note": "Died in the Bount conflict, before the Arrancar arc.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:masaki",
+      "id": "",
+      "name": "Masaki",
+      "died": true,
+      "words": "f",
+      "note": "Killed by Grand Fisher six years before the story.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:62c82baa-9398-5aea-bb4b-5b75bb350f45",
+      "id": "62c82baa-9398-5aea-bb4b-5b75bb350f45",
+      "name": "Karin",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:0cf6b5db-1e5e-5b14-98c2-ae036cb2020b",
+      "id": "0cf6b5db-1e5e-5b14-98c2-ae036cb2020b",
+      "name": "Yuzu",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:f84f63ec-395d-59bf-a44a-5a24c8f370c0",
+      "id": "f84f63ec-395d-59bf-a44a-5a24c8f370c0",
+      "name": "Yoruichi",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:5503b89e-ec80-59aa-a6fe-58d65e0d85c2",
+      "id": "5503b89e-ec80-59aa-a6fe-58d65e0d85c2",
+      "name": "Orihime",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:a8296816-6895-58af-b277-b5b6f982701e",
+      "id": "a8296816-6895-58af-b277-b5b6f982701e",
+      "name": "Tatsuki",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:e6cf2e56-abc3-57a6-b80d-26b6c8806e8e",
+      "id": "e6cf2e56-abc3-57a6-b80d-26b6c8806e8e",
+      "name": "Chizuru",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:396b6a6b-bbbc-5d23-aff8-c3e4fd417946",
+      "id": "396b6a6b-bbbc-5d23-aff8-c3e4fd417946",
+      "name": "Ururu",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:3816962a-0520-5c07-bd48-cad15736438e",
+      "id": "3816962a-0520-5c07-bd48-cad15736438e",
+      "name": "Soi Fon",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:da928e42-e33d-522f-99fa-ce3a5dbb7d36",
+      "id": "da928e42-e33d-522f-99fa-ce3a5dbb7d36",
+      "name": "Unohana",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:524141bd-a690-57b0-bfc5-f51c29f70224",
+      "id": "524141bd-a690-57b0-bfc5-f51c29f70224",
+      "name": "Isane",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:65457ba7-19ff-5904-8ed2-0037bda8fb2f",
+      "id": "65457ba7-19ff-5904-8ed2-0037bda8fb2f",
+      "name": "Momo",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:65ff74ba-6031-5661-acba-93993cc2092f",
+      "id": "65ff74ba-6031-5661-acba-93993cc2092f",
+      "name": "Nanao",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:d1b7fb7f-659f-5290-8a88-2186030bb615",
+      "id": "d1b7fb7f-659f-5290-8a88-2186030bb615",
+      "name": "Rangiku",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:44c27b0c-42e3-5cda-9e5f-c2a6b0096c87",
+      "id": "44c27b0c-42e3-5cda-9e5f-c2a6b0096c87",
+      "name": "Nemu",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:c295e497-fce4-55c4-8823-086ad308a065",
+      "id": "c295e497-fce4-55c4-8823-086ad308a065",
+      "name": "Rukia",
+      "died": false,
+      "words": "f",
+      "note": "Adopted into the Kuchiki clan as Byakuya's younger sister, keeping his promise to Hisana.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:6c2f30c1-e2d0-5e9b-9a64-6d871b8dbfd9",
+      "id": "6c2f30c1-e2d0-5e9b-9a64-6d871b8dbfd9",
+      "name": "Kiyone",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:d972484e-485e-5831-b448-2f4d0cfb0eee",
+      "id": "d972484e-485e-5831-b448-2f4d0cfb0eee",
+      "name": "Yachiru",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:f710ebea-8608-5d8a-830a-57611b15fd43",
+      "id": "f710ebea-8608-5d8a-830a-57611b15fd43",
+      "name": "Harribel",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:b4dc25d5-6457-50b1-91ab-6fb1ae4189b6",
+      "id": "b4dc25d5-6457-50b1-91ab-6fb1ae4189b6",
+      "name": "Neliel",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:fa9ff6ee-7f0a-5c61-a534-bc13c25ffa27",
+      "id": "fa9ff6ee-7f0a-5c61-a534-bc13c25ffa27",
+      "name": "Lilynette",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:49dfc90d-4e0f-570e-9f76-9491f363ff5d",
+      "id": "49dfc90d-4e0f-570e-9f76-9491f363ff5d",
+      "name": "Charlotte",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:88b9e8f7-bbdb-5cd7-b4c3-d3d5616f5013",
+      "id": "88b9e8f7-bbdb-5cd7-b4c3-d3d5616f5013",
+      "name": "Cirucci",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:3bb5db5f-63bf-5f96-aa6b-c891b14645a5",
+      "id": "3bb5db5f-63bf-5f96-aa6b-c891b14645a5",
+      "name": "Loly",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:e53c90ff-0abe-559e-99e1-b1fd9d1c29b9",
+      "id": "e53c90ff-0abe-559e-99e1-b1fd9d1c29b9",
+      "name": "Menoly",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:230ed2b0-07bd-5e92-bfce-ba506e5dd8d3",
+      "id": "230ed2b0-07bd-5e92-bfce-ba506e5dd8d3",
+      "name": "Sung-Sun",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:a0f5b9bb-7059-5fb3-ad07-a328a150e3d4",
+      "id": "a0f5b9bb-7059-5fb3-ad07-a328a150e3d4",
+      "name": "Mila Rose",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:97dd7eba-2326-5584-a3e5-6a7686dfaa34",
+      "id": "97dd7eba-2326-5584-a3e5-6a7686dfaa34",
+      "name": "Emilou",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:5980864a-8979-594c-8fdb-867ff0974fb9",
+      "id": "5980864a-8979-594c-8fdb-867ff0974fb9",
+      "name": "Hiyori",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:30ed0fd6-a053-520e-b8da-01f112d71be5",
+      "id": "30ed0fd6-a053-520e-b8da-01f112d71be5",
+      "name": "Mashiro",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:997e2e83-e3dc-5870-9c8e-b86ef4c9ea31",
+      "id": "997e2e83-e3dc-5870-9c8e-b86ef4c9ea31",
+      "name": "Lisa",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:24141baa-3890-541c-af2a-c814d7f4d392",
+      "id": "24141baa-3890-541c-af2a-c814d7f4d392",
+      "name": "Yoshino",
+      "died": true,
+      "words": "f",
+      "note": "Died in the Bount conflict, before the Arrancar arc.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:3ab29d7e-474c-59a7-aad0-ca1fd867e32b",
+      "id": "3ab29d7e-474c-59a7-aad0-ca1fd867e32b",
+      "name": "Ran tao",
+      "died": false,
+      "words": "f",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:kanae katagiri",
+      "id": "",
+      "name": "Kanae Katagiri",
+      "died": true,
+      "words": "f",
+      "note": "Ryuken's wife and Uryu's mother.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:soken ishida",
+      "id": "",
+      "name": "Soken Ishida",
+      "died": true,
+      "words": "m",
+      "note": "Uryu's grandfather and teacher.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:hisana",
+      "id": "",
+      "name": "Hisana",
+      "died": true,
+      "words": "f",
+      "note": "Byakuya's late wife and Rukia's older sister.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:sojun kuchiki",
+      "id": "",
+      "name": "Sojun Kuchiki",
+      "died": true,
+      "words": "m",
+      "note": "Byakuya's late father.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:unknown parent of hisana",
+      "id": "",
+      "name": "Unknown parent of Hisana",
+      "died": false,
+      "words": "n",
+      "note": "",
+      "unknown": true,
+      "family": ""
+     },
+     {
+      "key": "n:sora inoue",
+      "id": "",
+      "name": "Sora Inoue",
+      "died": true,
+      "words": "m",
+      "note": "Orihime's older brother, who raised her.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:unknown parent of orihime",
+      "id": "",
+      "name": "Unknown parent of Orihime",
+      "died": false,
+      "words": "n",
+      "note": "",
+      "unknown": true,
+      "family": ""
+     },
+     {
+      "key": "n:unknown parent of isane",
+      "id": "",
+      "name": "Unknown parent of Isane",
+      "died": false,
+      "words": "n",
+      "note": "",
+      "unknown": true,
+      "family": ""
+     },
+     {
+      "key": "n:unknown parent of szayelaporro",
+      "id": "",
+      "name": "Unknown parent of Szayelaporro",
+      "died": false,
+      "words": "n",
+      "note": "",
+      "unknown": true,
+      "family": ""
+     },
+     {
+      "key": "n:granny hinamori",
+      "id": "",
+      "name": "Granny Hinamori",
+      "died": false,
+      "words": "f",
+      "note": "The Rukongai grandmother who raised Toshiro and Momo.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:yushiro shihoin",
+      "id": "",
+      "name": "Yushiro Shihoin",
+      "died": false,
+      "words": "m",
+      "note": "Yoruichi's younger brother, head of the Shihoin clan.",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "n:unknown parent of yoruichi",
+      "id": "",
+      "name": "Unknown parent of Yoruichi",
+      "died": false,
+      "words": "n",
+      "note": "",
+      "unknown": true,
+      "family": ""
+     },
+     {
+      "key": "c:05dd17d9-f9d7-59ce-8be0-107b82e046de",
+      "id": "05dd17d9-f9d7-59ce-8be0-107b82e046de",
+      "name": "Kurodo",
+      "died": false,
+      "words": "n",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:64483ffb-2f50-533e-8f76-28d71bf20b23",
+      "id": "64483ffb-2f50-533e-8f76-28d71bf20b23",
+      "name": "Nova",
+      "died": false,
+      "words": "n",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:f78e130d-b9e1-5e81-9ae1-e4594ea80a83",
+      "id": "f78e130d-b9e1-5e81-9ae1-e4594ea80a83",
+      "name": "Ririn",
+      "died": false,
+      "words": "n",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:461168e1-d242-5986-9bdd-44515bc608db",
+      "id": "461168e1-d242-5986-9bdd-44515bc608db",
+      "name": "Bawabawa",
+      "died": false,
+      "words": "n",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:60de7c18-a1e9-5b0f-9399-0db87ae700e0",
+      "id": "60de7c18-a1e9-5b0f-9399-0db87ae700e0",
+      "name": "Ho",
+      "died": false,
+      "words": "n",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     },
+     {
+      "key": "c:d9b77646-db7a-5d7b-87a5-193027936258",
+      "id": "d9b77646-db7a-5d7b-87a5-193027936258",
+      "name": "Ban",
+      "died": false,
+      "words": "n",
+      "note": "",
+      "unknown": false,
+      "family": ""
+     }
+    ],
+    "parents": [
+     {
+      "id": "kp_mxwsov461b8d",
+      "parent": "c:29880795-5b44-53b5-914f-df8f0acb246f",
+      "child": "c:86e7ac3a-4688-5323-8520-bd6b3ad1a7fd",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov471cg2",
+      "parent": "n:masaki",
+      "child": "c:86e7ac3a-4688-5323-8520-bd6b3ad1a7fd",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov471d8j",
+      "parent": "c:29880795-5b44-53b5-914f-df8f0acb246f",
+      "child": "c:62c82baa-9398-5aea-bb4b-5b75bb350f45",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov471etq",
+      "parent": "n:masaki",
+      "child": "c:62c82baa-9398-5aea-bb4b-5b75bb350f45",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov471f2i",
+      "parent": "c:29880795-5b44-53b5-914f-df8f0acb246f",
+      "child": "c:0cf6b5db-1e5e-5b14-98c2-ae036cb2020b",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov471g1p",
+      "parent": "n:masaki",
+      "child": "c:0cf6b5db-1e5e-5b14-98c2-ae036cb2020b",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov471hmf",
+      "parent": "c:10005c67-7294-5dcd-9061-c77c99a4b47c",
+      "child": "c:9645fb40-23d8-5ce4-bff8-7039872ed1db",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov471ivp",
+      "parent": "n:kanae katagiri",
+      "child": "c:9645fb40-23d8-5ce4-bff8-7039872ed1db",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov471j4f",
+      "parent": "n:soken ishida",
+      "child": "c:10005c67-7294-5dcd-9061-c77c99a4b47c",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov471ksq",
+      "parent": "n:soken ishida",
+      "child": "n:masaki",
+      "kind": "guardian",
+      "secret": {
+       "on": true,
+       "knownBy": [
+        "c:29880795-5b44-53b5-914f-df8f0acb246f",
+        "c:10005c67-7294-5dcd-9061-c77c99a4b47c",
+        "c:dbe7a867-b0ed-5dc3-8299-60facd57022b",
+        "c:f84f63ec-395d-59bf-a44a-5a24c8f370c0"
+       ],
+       "cover": "Masaki was an ordinary young woman."
+      },
+      "note": "Masaki was a pure-blood Quincy taken in by the Ishida family."
+     },
+     {
+      "id": "kp_mxwsov471l8p",
+      "parent": "n:sojun kuchiki",
+      "child": "c:cf55a2f5-945e-51e7-901f-4b02be38e6b2",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov471mho",
+      "parent": "n:unknown parent of hisana",
+      "child": "n:hisana",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov471no6",
+      "parent": "n:unknown parent of hisana",
+      "child": "c:c295e497-fce4-55c4-8823-086ad308a065",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov471okj",
+      "parent": "n:sora inoue",
+      "child": "c:5503b89e-ec80-59aa-a6fe-58d65e0d85c2",
+      "kind": "guardian",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": "Raised Orihime after they left their parents."
+     },
+     {
+      "id": "kp_mxwsov471p6x",
+      "parent": "n:unknown parent of orihime",
+      "child": "c:5503b89e-ec80-59aa-a6fe-58d65e0d85c2",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov471qfa",
+      "parent": "n:unknown parent of orihime",
+      "child": "n:sora inoue",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov471r8d",
+      "parent": "n:unknown parent of isane",
+      "child": "c:524141bd-a690-57b0-bfc5-f51c29f70224",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov471ska",
+      "parent": "n:unknown parent of isane",
+      "child": "c:6c2f30c1-e2d0-5e9b-9a64-6d871b8dbfd9",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov471tbb",
+      "parent": "n:unknown parent of szayelaporro",
+      "child": "c:a28e808e-7a01-5df2-8424-c907533db481",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": "Brothers in life, before they became Hollows."
+     },
+     {
+      "id": "kp_mxwsov471ulx",
+      "parent": "n:unknown parent of szayelaporro",
+      "child": "c:ad36b23a-9c45-5f2b-8705-2be8b69af412",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": "Brothers in life, before they became Hollows."
+     },
+     {
+      "id": "kp_mxwsov471v5o",
+      "parent": "n:granny hinamori",
+      "child": "c:4b4adbde-4347-5d35-9709-ae45ef8614f4",
+      "kind": "guardian",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov471wlu",
+      "parent": "n:granny hinamori",
+      "child": "c:65457ba7-19ff-5904-8ed2-0037bda8fb2f",
+      "kind": "guardian",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov471xr1",
+      "parent": "c:f7032ccd-8445-5e73-bbf9-4e7fa9594343",
+      "child": "c:44c27b0c-42e3-5cda-9e5f-c2a6b0096c87",
+      "kind": "adoptive",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": "His own artificial creation; he calls her his daughter."
+     },
+     {
+      "id": "kp_mxwsov471ybo",
+      "parent": "c:fe78d30f-a083-58eb-b087-e1a014d9d549",
+      "child": "c:d972484e-485e-5831-b448-2f4d0cfb0eee",
+      "kind": "guardian",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": "He found her in the Rukongai and gave her his old name."
+     },
+     {
+      "id": "kp_mxwsov471z3c",
+      "parent": "c:dbe7a867-b0ed-5dc3-8299-60facd57022b",
+      "child": "c:7c33ff52-55cd-5ddd-ae13-f956f451c283",
+      "kind": "guardian",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov4720j7",
+      "parent": "c:dbe7a867-b0ed-5dc3-8299-60facd57022b",
+      "child": "c:396b6a6b-bbbc-5d23-aff8-c3e4fd417946",
+      "kind": "guardian",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov4723m3",
+      "parent": "n:unknown parent of yoruichi",
+      "child": "c:f84f63ec-395d-59bf-a44a-5a24c8f370c0",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kp_mxwsov47241i",
+      "parent": "n:unknown parent of yoruichi",
+      "child": "n:yushiro shihoin",
+      "kind": "birth",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     }
+    ],
+    "partners": [
+     {
+      "id": "kr_mxwsov4725bu",
+      "a": "c:29880795-5b44-53b5-914f-df8f0acb246f",
+      "b": "n:masaki",
+      "kind": "widowed",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kr_mxwsov47262g",
+      "a": "c:10005c67-7294-5dcd-9061-c77c99a4b47c",
+      "b": "n:kanae katagiri",
+      "kind": "widowed",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     },
+     {
+      "id": "kr_mxwsov4727qn",
+      "a": "c:cf55a2f5-945e-51e7-901f-4b02be38e6b2",
+      "b": "n:hisana",
+      "kind": "widowed",
+      "secret": {
+       "on": false,
+       "knownBy": [],
+       "cover": ""
+      },
+      "note": ""
+     }
+    ],
+    "circles": [
+     {
+      "id": "kc_mxwsov40019n",
+      "name": "Soul Society",
+      "kind": "realm",
+      "parentId": "",
+      "about": "The afterlife where Soul Reapers live.",
+      "aliases": [],
+      "secret": false,
+      "ranked": false,
+      "members": []
+     },
+     {
+      "id": "kc_mxwsov4002ot",
+      "name": "Gotei 13",
+      "kind": "army",
+      "parentId": "kc_mxwsov40019n",
+      "about": "Soul Society's thirteen court guard divisions.",
+      "aliases": [
+       "Thirteen Court Guard Squads"
+      ],
+      "secret": false,
+      "ranked": false,
+      "members": [
+       {
+        "key": "c:214d3d40-25ba-53a3-bb8a-fb9760d7ac65",
+        "role": "Captain-Commander",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov400350",
+      "name": "Division 1",
+      "kind": "division",
+      "parentId": "kc_mxwsov4002ot",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:214d3d40-25ba-53a3-bb8a-fb9760d7ac65",
+        "role": "captain",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:6ddd1a2e-d33f-587a-9242-6022028d1ee2",
+        "role": "lieutenant",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov4004q6",
+      "name": "Division 2",
+      "kind": "division",
+      "parentId": "kc_mxwsov4002ot",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:3816962a-0520-5c07-bd48-cad15736438e",
+        "role": "captain",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:001867c1-e10c-56ed-b39c-539359e9cbd4",
+        "role": "lieutenant",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       },
+       {
+        "key": "c:f84f63ec-395d-59bf-a44a-5a24c8f370c0",
+        "role": "former captain",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov4005hh",
+      "name": "Division 3",
+      "kind": "division",
+      "parentId": "kc_mxwsov4002ot",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:2e3a1277-ff70-5336-90a5-53efcc2ed846",
+        "role": "lieutenant",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       },
+       {
+        "key": "c:3a11e650-b43b-52a4-b641-7fdd300ff1b0",
+        "role": "former captain",
+        "secret": false,
+        "note": "Defected to Hueco Mundo with Aizen.",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov4006jy",
+      "name": "Division 4",
+      "kind": "division",
+      "parentId": "kc_mxwsov4002ot",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:da928e42-e33d-522f-99fa-ce3a5dbb7d36",
+        "role": "captain",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:524141bd-a690-57b0-bfc5-f51c29f70224",
+        "role": "lieutenant",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       },
+       {
+        "key": "c:8e505c9c-a31b-5d66-beaa-9bd52d8bc01e",
+        "role": "seventh seat",
+        "secret": false,
+        "note": "",
+        "rank": 7
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov4007y7",
+      "name": "Division 5",
+      "kind": "division",
+      "parentId": "kc_mxwsov4002ot",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:65457ba7-19ff-5904-8ed2-0037bda8fb2f",
+        "role": "lieutenant",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       },
+       {
+        "key": "c:77e232ac-a10a-5d78-a549-8950116befad",
+        "role": "former captain",
+        "secret": false,
+        "note": "Defected to Hueco Mundo.",
+        "rank": 0
+       },
+       {
+        "key": "c:ae5e334d-b472-5f36-ba5c-6e37786555fc",
+        "role": "former captain",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov40080f",
+      "name": "Division 6",
+      "kind": "division",
+      "parentId": "kc_mxwsov4002ot",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:cf55a2f5-945e-51e7-901f-4b02be38e6b2",
+        "role": "captain",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:b1f4c9c9-284d-5319-8724-9dd5cf0b9605",
+        "role": "lieutenant",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov4009ij",
+      "name": "Division 7",
+      "kind": "division",
+      "parentId": "kc_mxwsov4002ot",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:d712546e-8d40-50f2-953d-31f1c4e91f23",
+        "role": "captain",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:09ecd45c-6b96-5748-8fb0-a3930f99a92e",
+        "role": "lieutenant",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       },
+       {
+        "key": "c:5b919931-c349-57d4-aea8-0bd3383debcf",
+        "role": "former captain",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov400aq9",
+      "name": "Division 8",
+      "kind": "division",
+      "parentId": "kc_mxwsov4002ot",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:2564d4da-e672-5441-8ef0-8e29151e0790",
+        "role": "captain",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:65ff74ba-6031-5661-acba-93993cc2092f",
+        "role": "lieutenant",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       },
+       {
+        "key": "c:997e2e83-e3dc-5870-9c8e-b86ef4c9ea31",
+        "role": "former lieutenant",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov400btg",
+      "name": "Division 9",
+      "kind": "division",
+      "parentId": "kc_mxwsov4002ot",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:83546699-f921-5b03-8d48-185f6d49a86a",
+        "role": "lieutenant",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       },
+       {
+        "key": "c:cc055e11-3c16-549b-ac48-55bed73b9675",
+        "role": "former captain",
+        "secret": false,
+        "note": "Defected to Hueco Mundo with Aizen.",
+        "rank": 0
+       },
+       {
+        "key": "c:9d570949-4f39-573c-b523-066b36cca3dd",
+        "role": "former captain",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:30ed0fd6-a053-520e-b8da-01f112d71be5",
+        "role": "former lieutenant",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov400cdb",
+      "name": "Division 10",
+      "kind": "division",
+      "parentId": "kc_mxwsov4002ot",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:4b4adbde-4347-5d35-9709-ae45ef8614f4",
+        "role": "captain",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:d1b7fb7f-659f-5290-8a88-2186030bb615",
+        "role": "lieutenant",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       },
+       {
+        "key": "c:29880795-5b44-53b5-914f-df8f0acb246f",
+        "role": "former captain",
+        "secret": true,
+        "note": "Nobody in the Gotei 13 knows he is alive and in the World of the Living.",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov400dpt",
+      "name": "Division 11",
+      "kind": "division",
+      "parentId": "kc_mxwsov4002ot",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:fe78d30f-a083-58eb-b087-e1a014d9d549",
+        "role": "captain",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:d972484e-485e-5831-b448-2f4d0cfb0eee",
+        "role": "lieutenant",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       },
+       {
+        "key": "c:821e49a2-fd1f-5304-996b-79c9662bd68a",
+        "role": "third seat",
+        "secret": false,
+        "note": "",
+        "rank": 3
+       },
+       {
+        "key": "c:33458bcb-5ccc-515f-9357-db9e0d0bcb6e",
+        "role": "fifth seat",
+        "secret": false,
+        "note": "",
+        "rank": 5
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov400erd",
+      "name": "Division 12",
+      "kind": "division",
+      "parentId": "kc_mxwsov4002ot",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:f7032ccd-8445-5e73-bbf9-4e7fa9594343",
+        "role": "captain",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:44c27b0c-42e3-5cda-9e5f-c2a6b0096c87",
+        "role": "lieutenant",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       },
+       {
+        "key": "c:22db6cba-0e3b-5769-a789-41a1cead7d16",
+        "role": "third seat",
+        "secret": false,
+        "note": "",
+        "rank": 3
+       },
+       {
+        "key": "c:0c8032aa-dd3b-5f0c-b2cf-ed88b2900ff5",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:6deb1d48-a6f1-594d-bb9c-a8ec355c73f1",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:dbe7a867-b0ed-5dc3-8299-60facd57022b",
+        "role": "former captain",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:5980864a-8979-594c-8fdb-867ff0974fb9",
+        "role": "former lieutenant",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov400fsc",
+      "name": "Division 13",
+      "kind": "division",
+      "parentId": "kc_mxwsov4002ot",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:54d5f7ff-6f08-5c74-b124-41e4243eef36",
+        "role": "captain",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:6c2f30c1-e2d0-5e9b-9a64-6d871b8dbfd9",
+        "role": "third seat",
+        "secret": false,
+        "note": "",
+        "rank": 3
+       },
+       {
+        "key": "c:2817994b-c066-5d62-8249-99d95202176c",
+        "role": "third seat",
+        "secret": false,
+        "note": "",
+        "rank": 3
+       },
+       {
+        "key": "c:c295e497-fce4-55c4-8823-086ad308a065",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov400glr",
+      "name": "Shinigami Research and Development Institute",
+      "kind": "institute",
+      "parentId": "kc_mxwsov40019n",
+      "about": "",
+      "aliases": [
+       "SRDI"
+      ],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:f7032ccd-8445-5e73-bbf9-4e7fa9594343",
+        "role": "president",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:22db6cba-0e3b-5769-a789-41a1cead7d16",
+        "role": "vice-president",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       },
+       {
+        "key": "c:0c8032aa-dd3b-5f0c-b2cf-ed88b2900ff5",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:6deb1d48-a6f1-594d-bb9c-a8ec355c73f1",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:44c27b0c-42e3-5cda-9e5f-c2a6b0096c87",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:dbe7a867-b0ed-5dc3-8299-60facd57022b",
+        "role": "founder",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov400h29",
+      "name": "Kuchiki Clan",
+      "kind": "noble house",
+      "parentId": "kc_mxwsov40019n",
+      "about": "One of the four great noble houses.",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:cf55a2f5-945e-51e7-901f-4b02be38e6b2",
+        "role": "head",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:c295e497-fce4-55c4-8823-086ad308a065",
+        "role": "adopted member",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov400i4y",
+      "name": "Shihoin Clan",
+      "kind": "noble house",
+      "parentId": "kc_mxwsov40019n",
+      "about": "One of the four great noble houses.",
+      "aliases": [],
+      "secret": false,
+      "ranked": false,
+      "members": [
+       {
+        "key": "c:f84f63ec-395d-59bf-a44a-5a24c8f370c0",
+        "role": "former head",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "n:yushiro shihoin",
+        "role": "head",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov400jyv",
+      "name": "Hitsugaya Advance Team",
+      "kind": "squad",
+      "parentId": "kc_mxwsov4002ot",
+      "about": "Sent to Karakura Town to guard it from the Arrancar.",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:4b4adbde-4347-5d35-9709-ae45ef8614f4",
+        "role": "leader",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:d1b7fb7f-659f-5290-8a88-2186030bb615",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       },
+       {
+        "key": "c:b1f4c9c9-284d-5319-8724-9dd5cf0b9605",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:821e49a2-fd1f-5304-996b-79c9662bd68a",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:33458bcb-5ccc-515f-9357-db9e0d0bcb6e",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:c295e497-fce4-55c4-8823-086ad308a065",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov400k6m",
+      "name": "Yamamoto's first students",
+      "kind": "friends",
+      "parentId": "",
+      "about": "The first captains trained by Yamamoto himself.",
+      "aliases": [],
+      "secret": false,
+      "ranked": false,
+      "members": [
+       {
+        "key": "c:2564d4da-e672-5441-8ef0-8e29151e0790",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:54d5f7ff-6f08-5c74-b124-41e4243eef36",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov400lf4",
+      "name": "Karakura Town",
+      "kind": "town",
+      "parentId": "",
+      "about": "Ichigo's home town, where spiritual power gathers.",
+      "aliases": [],
+      "secret": false,
+      "ranked": false,
+      "members": []
+     },
+     {
+      "id": "kc_mxwsov400mrl",
+      "name": "Karakura High Class 1-3",
+      "kind": "class",
+      "parentId": "kc_mxwsov400lf4",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": false,
+      "members": [
+       {
+        "key": "c:86e7ac3a-4688-5323-8520-bd6b3ad1a7fd",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:5503b89e-ec80-59aa-a6fe-58d65e0d85c2",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:9645fb40-23d8-5ce4-bff8-7039872ed1db",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:e4d2b084-2db1-5f85-9b3e-205ad2299f5b",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:a8296816-6895-58af-b277-b5b6f982701e",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:04bf38f3-a628-5b68-bc43-5dbdfb5bdcb5",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:3011ce24-5c64-5061-b09d-595bec3ebdb9",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:e6cf2e56-abc3-57a6-b80d-26b6c8806e8e",
+        "role": "student",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:c295e497-fce4-55c4-8823-086ad308a065",
+        "role": "student",
+        "secret": false,
+        "note": "Enrolled while posted to Karakura.",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov400n2x",
+      "name": "Urahara Shop",
+      "kind": "shop",
+      "parentId": "kc_mxwsov400lf4",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:dbe7a867-b0ed-5dc3-8299-60facd57022b",
+        "role": "owner",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:5ca35387-11ec-5555-b659-b7e12439f534",
+        "role": "manager",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       },
+       {
+        "key": "c:7c33ff52-55cd-5ddd-ae13-f956f451c283",
+        "role": "helper",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:396b6a6b-bbbc-5d23-aff8-c3e4fd417946",
+        "role": "helper",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:f84f63ec-395d-59bf-a44a-5a24c8f370c0",
+        "role": "ally",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov400oba",
+      "name": "Kurosaki Clinic",
+      "kind": "family clinic",
+      "parentId": "kc_mxwsov400lf4",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:29880795-5b44-53b5-914f-df8f0acb246f",
+        "role": "doctor",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:86e7ac3a-4688-5323-8520-bd6b3ad1a7fd",
+        "role": "family",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:62c82baa-9398-5aea-bb4b-5b75bb350f45",
+        "role": "family",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:0cf6b5db-1e5e-5b14-98c2-ae036cb2020b",
+        "role": "family",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:3570faf0-2f7d-5740-a1fe-a2d437532c34",
+        "role": "resident",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov400ppk",
+      "name": "Spirit Journey",
+      "kind": "TV show",
+      "parentId": "kc_mxwsov400lf4",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:edc24183-d2a5-59b7-814a-b6ffd4a3a989",
+        "role": "host",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov400qp6",
+      "name": "Ichigo's friends",
+      "kind": "friends",
+      "parentId": "",
+      "about": "The group that invaded Soul Society to save Rukia.",
+      "aliases": [],
+      "secret": false,
+      "ranked": false,
+      "members": [
+       {
+        "key": "c:86e7ac3a-4688-5323-8520-bd6b3ad1a7fd",
+        "role": "friend",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:5503b89e-ec80-59aa-a6fe-58d65e0d85c2",
+        "role": "friend",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:9645fb40-23d8-5ce4-bff8-7039872ed1db",
+        "role": "friend",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:e4d2b084-2db1-5f85-9b3e-205ad2299f5b",
+        "role": "friend",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:c295e497-fce4-55c4-8823-086ad308a065",
+        "role": "friend",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:b1f4c9c9-284d-5319-8724-9dd5cf0b9605",
+        "role": "friend",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov400rko",
+      "name": "Vizard",
+      "kind": "group",
+      "parentId": "",
+      "about": "Former Soul Reapers who gained Hollow powers through Aizen's experiment 110 years ago.",
+      "aliases": [
+       "Vizard",
+       "Vizards"
+      ],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:ae5e334d-b472-5f36-ba5c-6e37786555fc",
+        "role": "leader",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:5980864a-8979-594c-8fdb-867ff0974fb9",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:5b919931-c349-57d4-aea8-0bd3383debcf",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:5bc454f9-eec0-5041-bbe7-eef07775577e",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:9d570949-4f39-573c-b523-066b36cca3dd",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:30ed0fd6-a053-520e-b8da-01f112d71be5",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:8371808f-5679-5195-a019-c483622ea63d",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:997e2e83-e3dc-5870-9c8e-b86ef4c9ea31",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov400s8m",
+      "name": "Mod Souls",
+      "kind": "group",
+      "parentId": "",
+      "about": "Artificial souls made for combat.",
+      "aliases": [],
+      "secret": false,
+      "ranked": false,
+      "members": [
+       {
+        "key": "c:3570faf0-2f7d-5740-a1fe-a2d437532c34",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:05dd17d9-f9d7-59ce-8be0-107b82e046de",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:64483ffb-2f50-533e-8f76-28d71bf20b23",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:f78e130d-b9e1-5e81-9ae1-e4594ea80a83",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov400tje",
+      "name": "Hueco Mundo",
+      "kind": "realm",
+      "parentId": "",
+      "about": "The desert world of the Hollows.",
+      "aliases": [],
+      "secret": false,
+      "ranked": false,
+      "members": []
+     },
+     {
+      "id": "kc_mxwsov400upo",
+      "name": "Aizen's Army",
+      "kind": "army",
+      "parentId": "kc_mxwsov400tje",
+      "about": "",
+      "aliases": [
+       "Arrancar Army"
+      ],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:77e232ac-a10a-5d78-a549-8950116befad",
+        "role": "leader",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:3a11e650-b43b-52a4-b641-7fdd300ff1b0",
+        "role": "second-in-command",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       },
+       {
+        "key": "c:cc055e11-3c16-549b-ac48-55bed73b9675",
+        "role": "second-in-command",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       },
+       {
+        "key": "c:3bb5db5f-63bf-5f96-aa6b-c891b14645a5",
+        "role": "attendant",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:e53c90ff-0abe-559e-99e1-b1fd9d1c29b9",
+        "role": "attendant",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov400vnt",
+      "name": "Espada",
+      "kind": "elite",
+      "parentId": "kc_mxwsov400upo",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:3ff806da-032f-5c6f-9c35-8f3a7f4a529d",
+        "role": "Primera Espada",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:f4664e18-4742-5b8a-a0e3-c01828961c54",
+        "role": "Segunda Espada",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       },
+       {
+        "key": "c:f710ebea-8608-5d8a-830a-57611b15fd43",
+        "role": "Tercera Espada",
+        "secret": false,
+        "note": "",
+        "rank": 3
+       },
+       {
+        "key": "c:dd34d78b-459b-5c2a-ad66-c2f48da0822c",
+        "role": "Cuarta Espada",
+        "secret": false,
+        "note": "",
+        "rank": 4
+       },
+       {
+        "key": "c:670ffadc-f5f7-5a96-bc1f-46ffa60ac435",
+        "role": "Quinta Espada",
+        "secret": false,
+        "note": "",
+        "rank": 5
+       },
+       {
+        "key": "c:eadd7f0f-8a1a-595e-91fd-09ccc055b364",
+        "role": "Sexta Espada",
+        "secret": false,
+        "note": "",
+        "rank": 6
+       },
+       {
+        "key": "c:47e8ca15-5cd6-5a6c-ac9c-414ddf7d3588",
+        "role": "Septima Espada",
+        "secret": false,
+        "note": "",
+        "rank": 7
+       },
+       {
+        "key": "c:a28e808e-7a01-5df2-8424-c907533db481",
+        "role": "Octava Espada",
+        "secret": false,
+        "note": "",
+        "rank": 8
+       },
+       {
+        "key": "c:789fe475-b688-5aad-bf6f-ef528d8626a1",
+        "role": "Noveno Espada",
+        "secret": false,
+        "note": "",
+        "rank": 9
+       },
+       {
+        "key": "c:00d17c18-e6dc-59ce-bf1a-109f979f5b35",
+        "role": "Décimo Espada",
+        "secret": false,
+        "note": "",
+        "rank": 10
+       },
+       {
+        "key": "c:b4dc25d5-6457-50b1-91ab-6fb1ae4189b6",
+        "role": "former Tercera Espada",
+        "secret": false,
+        "note": "Lost her rank after Nnoitra's ambush; now a child called Nel.",
+        "rank": 0
+       },
+       {
+        "key": "c:839af685-c311-568e-8b21-509c6af705a8",
+        "role": "former Sexta Espada",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov400wli",
+      "name": "Privaron Espada",
+      "kind": "former Espada",
+      "parentId": "kc_mxwsov400upo",
+      "about": "Former Espada who lost their numbers.",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:57daea56-cb79-567a-b2b8-d9dfea3ffd16",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 103
+       },
+       {
+        "key": "c:88b9e8f7-bbdb-5cd7-b4c3-d3d5616f5013",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 105
+       },
+       {
+        "key": "c:1ebef2f6-da96-5e7d-bc5a-0c89ab065e1b",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 107
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov400x36",
+      "name": "Starrk's Fracción",
+      "kind": "fracción",
+      "parentId": "kc_mxwsov400upo",
+      "about": "Starrk and Lilynette are one soul split in two.",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:3ff806da-032f-5c6f-9c35-8f3a7f4a529d",
+        "role": "master",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:fa9ff6ee-7f0a-5c61-a534-bc13c25ffa27",
+        "role": "fracción",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov400ylu",
+      "name": "Baraggan's Fracción",
+      "kind": "fracción",
+      "parentId": "kc_mxwsov400upo",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:f4664e18-4742-5b8a-a0e3-c01828961c54",
+        "role": "master",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:eb3b8aa5-166a-5f88-860f-180610767c33",
+        "role": "fracción",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:5379ec86-7c18-5d5f-8fd3-f9478482d8cc",
+        "role": "fracción",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:49dfc90d-4e0f-570e-9f76-9491f363ff5d",
+        "role": "fracción",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:a605d5c6-9df7-502f-aaa7-2766f40e17aa",
+        "role": "fracción",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:e19ad473-bdb9-5a13-900e-e50b8cd535e1",
+        "role": "fracción",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov400zwg",
+      "name": "Harribel's Fracción",
+      "kind": "fracción",
+      "parentId": "kc_mxwsov400upo",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:f710ebea-8608-5d8a-830a-57611b15fd43",
+        "role": "master",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:97dd7eba-2326-5584-a3e5-6a7686dfaa34",
+        "role": "fracción",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:a0f5b9bb-7059-5fb3-ad07-a328a150e3d4",
+        "role": "fracción",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:230ed2b0-07bd-5e92-bfce-ba506e5dd8d3",
+        "role": "fracción",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov4010w7",
+      "name": "Nnoitra's Fracción",
+      "kind": "fracción",
+      "parentId": "kc_mxwsov400upo",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:670ffadc-f5f7-5a96-bc1f-46ffa60ac435",
+        "role": "master",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:49b65fc7-43da-565d-ba06-466bb0ad540f",
+        "role": "fracción",
+        "secret": false,
+        "note": "",
+        "rank": 2
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov4011tb",
+      "name": "Grimmjow's Fracción",
+      "kind": "fracción",
+      "parentId": "kc_mxwsov400upo",
+      "about": "",
+      "aliases": [],
+      "secret": false,
+      "ranked": true,
+      "members": [
+       {
+        "key": "c:eadd7f0f-8a1a-595e-91fd-09ccc055b364",
+        "role": "master",
+        "secret": false,
+        "note": "",
+        "rank": 1
+       },
+       {
+        "key": "c:5f436ec3-fe3a-5f81-9e1b-52219a0e0dcd",
+        "role": "fracción",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:4b410823-cb6c-5076-904c-4e2268804e8e",
+        "role": "fracción",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:ad36b23a-9c45-5f2b-8705-2be8b69af412",
+        "role": "fracción",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov401226",
+      "name": "Nel's family",
+      "kind": "friends",
+      "parentId": "kc_mxwsov400tje",
+      "about": "Nel's former Fracción, who play \"eternal tag\" with her in the desert.",
+      "aliases": [],
+      "secret": false,
+      "ranked": false,
+      "members": [
+       {
+        "key": "c:b4dc25d5-6457-50b1-91ab-6fb1ae4189b6",
+        "role": "former master",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:bdd17395-3df6-5e5b-a3d3-f3cb7ad4a945",
+        "role": "fracción",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:b9a4d8fe-e0f7-5a56-9800-7f5bbb2c5b3b",
+        "role": "fracción",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:461168e1-d242-5986-9bdd-44515bc608db",
+        "role": "pet",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     },
+     {
+      "id": "kc_mxwsov4018vv",
+      "name": "Bounts",
+      "kind": "clan",
+      "parentId": "",
+      "about": "Humans who live on by absorbing souls. Kariya's band was wiped out before the Arrancar arc.",
+      "aliases": [],
+      "secret": false,
+      "ranked": false,
+      "members": [
+       {
+        "key": "c:168f7025-768d-595f-a42d-09be1ef5a90d",
+        "role": "former leader",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:24141baa-3890-541c-af2a-c814d7f4d392",
+        "role": "former member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:8289df83-b750-5a28-bfd8-b83a005c8b58",
+        "role": "former member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:01f3f0e8-922b-5a58-9a70-4b34a919601a",
+        "role": "former member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:ac23b6b8-d03e-51e9-b032-6837b104ca63",
+        "role": "former member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:46541d37-3d27-5e82-8d05-714816de5b22",
+        "role": "former member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:719c6359-346f-5a85-9c28-f6e11a5bc04b",
+        "role": "former member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:3ab29d7e-474c-59a7-aad0-ca1fd867e32b",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:60de7c18-a1e9-5b0f-9399-0db87ae700e0",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       },
+       {
+        "key": "c:d9b77646-db7a-5d7b-87a5-193027936258",
+        "role": "member",
+        "secret": false,
+        "note": "",
+        "rank": 0
+       }
+      ]
+     }
+    ],
+    "conflicts": [
+     {
+      "id": "kx_mxwsov4601wv",
+      "a": "kc_mxwsov4002ot",
+      "b": "kc_mxwsov400upo",
+      "kind": "war",
+      "about": "Aizen betrayed Soul Society and is preparing to make the King's Key from Karakura Town.",
+      "heat": "high",
+      "secret": false
+     },
+     {
+      "id": "kx_mxwsov4602k3",
+      "a": "kc_mxwsov400rko",
+      "b": "kc_mxwsov400upo",
+      "kind": "feud",
+      "about": "Aizen turned them into Hollows 110 years ago and got them exiled.",
+      "heat": "high",
+      "secret": false
+     },
+     {
+      "id": "kx_mxwsov4603em",
+      "a": "kc_mxwsov400rko",
+      "b": "kc_mxwsov4002ot",
+      "kind": "distrust",
+      "about": "The Gotei 13 sentenced them to death; they keep their distance.",
+      "heat": "medium",
+      "secret": false
+     }
+    ],
+    "pairSecrets": []
+   }
+  }
  },
  "world": {
   "characters": [
