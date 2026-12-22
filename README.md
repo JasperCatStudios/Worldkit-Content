@@ -6,7 +6,7 @@ Optional sample content for the [Worldkit extension](https://github.com/JasperCa
 
 **Getting it by hand:** press the green **Code** button on this page and choose **Download ZIP**, then unzip it anywhere (not inside SillyTavern's extensions folder). Import the files you want from there, as described below.
 
-**For the repository's owner:** after adding or renaming a file, run `node tools/build-catalog.mjs` and commit `catalog.json` with the change. A new folder under `art/`, `sounds/`, `sprites/` or `maps/` becomes a pack people can choose by itself. WorldKit itself carries no game art: it belongs here, and nothing here is ever required.
+**For the repository's owner:** after adding or renaming a file, run `node tools/build-catalog.mjs` and commit `catalog.json` with the change. After changing a family tree in a world file, run `node tools/build-families.mjs <path to WorldKit>` first. A new folder under `art/`, `sounds/`, `sprites/` or `maps/` becomes a pack people can choose by itself. WorldKit itself carries no game art: it belongs here, and nothing here is ever required.
 
 ```
 Worldkit-Content/
@@ -64,7 +64,7 @@ Take one or the other:
 
 Things to know:
 
-- The family trees and circles are in the world files only, and they hold spoilers. What characters hide from each other is marked as a secret, but you can read all of it.
+- The family trees and circles are in the world files, and on their own in `families/` for people who have the characters already. Open the chat you want them in before you import one: the ties and secrets only reach a chat while it is open. They hold spoilers. What characters hide from each other is marked as a secret, but you can read all of it.
 - Every sheet has a MOV. There are no portraits and no lore, so add your own.
 - **Fire Emblem** numbers come from Serenes Forest: [base stats](https://serenesforest.net/three-houses/characters/base-stats/), [maximum stats](https://serenesforest.net/three-houses/characters/maximum-stats/) and [skill levels](https://serenesforest.net/three-houses/characters/skill-levels/). The game has none for Rodrigue, Judith, Thales, Solon, Kronya and Cornelia: those six are estimates on the same scale. Classes, levels and skill ranks in the war pack are estimates too, and so are Sothis's skill ranks in both.
 - The Academy pack is on a much lower scale than the war pack. Do not mix them in one fight. WorldKit's own enemy list has a half for each.

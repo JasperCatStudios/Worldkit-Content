@@ -1,0 +1,1905 @@
+{
+ "format": "worldkit-families",
+ "version": 1,
+ "name": "Bleach, Lost Agent arc",
+ "world": "",
+ "people": [
+  {
+   "name": "Ichigo",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Isshin",
+   "died": false,
+   "words": "m",
+   "note": "Isshin Shiba, a former Gotei 13 captain who gave up his powers for Masaki."
+  },
+  {
+   "name": "Uryu",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Ryuken",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Kisuke",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Chad",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Keigo",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Mizuiro",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Jinta",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Tessai",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Don Kanonji",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Kurumadani",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Yamamoto",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Chojiro",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Omaeda",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Izuru",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Byakuya",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Renji",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Sajin",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Iba",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Kyoraku",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Shuhei",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Toshiro",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Kenpachi",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Ikkaku",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Yumichika",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Mayuri",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Akon",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Jushiro",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Rin",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Hiyosu",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Hanataro",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Shusuke",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Sentaro",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Aizen",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Grimmjow",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Gantenbainne",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Ginjo",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Tsukishima",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Giriko",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Yukio",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Pesche",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Dondochakka",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Kon",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Shinji",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Aikawa",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Rose",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Kensei",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Hachi",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Masaki",
+   "died": true,
+   "words": "f",
+   "note": "Killed by Grand Fisher when Ichigo was nine."
+  },
+  {
+   "name": "Karin",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Yuzu",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Yoruichi",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Orihime",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Tatsuki",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Chizuru",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Ururu",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Soi Fon",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Unohana",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Isane",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Momo",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Nanao",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Rangiku",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Nemu",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Rukia",
+   "died": false,
+   "words": "f",
+   "note": "Adopted into the Kuchiki clan as Byakuya's younger sister, keeping his promise to Hisana."
+  },
+  {
+   "name": "Kiyone",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Yachiru",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Harribel",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Neliel",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Loly",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Menoly",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Sung-Sun",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Mila Rose",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Emilou",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Riruka",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Jackie",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Moe",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Hiyori",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Mashiro",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Lisa",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Kanae Katagiri",
+   "died": true,
+   "words": "f",
+   "note": "Ryuken's wife and Uryu's mother."
+  },
+  {
+   "name": "Soken Ishida",
+   "died": true,
+   "words": "m",
+   "note": "Uryu's grandfather and teacher."
+  },
+  {
+   "name": "Hisana",
+   "died": true,
+   "words": "f",
+   "note": "Byakuya's late wife and Rukia's older sister."
+  },
+  {
+   "name": "Sojun Kuchiki",
+   "died": true,
+   "words": "m",
+   "note": "Byakuya's late father."
+  },
+  {
+   "name": "Unknown parent of Hisana",
+   "died": false,
+   "words": "n",
+   "note": "",
+   "unknown": true
+  },
+  {
+   "name": "Sora Inoue",
+   "died": true,
+   "words": "m",
+   "note": "Orihime's older brother, who raised her."
+  },
+  {
+   "name": "Unknown parent of Orihime",
+   "died": false,
+   "words": "n",
+   "note": "",
+   "unknown": true
+  },
+  {
+   "name": "Unknown parent of Isane",
+   "died": false,
+   "words": "n",
+   "note": "",
+   "unknown": true
+  },
+  {
+   "name": "Granny Hinamori",
+   "died": false,
+   "words": "f",
+   "note": "The Rukongai grandmother who raised Toshiro and Momo."
+  },
+  {
+   "name": "Yushiro Shihoin",
+   "died": false,
+   "words": "m",
+   "note": "Yoruichi's younger brother, head of the Shihoin clan."
+  },
+  {
+   "name": "Unknown parent of Yoruichi",
+   "died": false,
+   "words": "n",
+   "note": "",
+   "unknown": true
+  },
+  {
+   "name": "Kurodo",
+   "died": false,
+   "words": "n",
+   "note": ""
+  },
+  {
+   "name": "Nova",
+   "died": false,
+   "words": "n",
+   "note": ""
+  },
+  {
+   "name": "Ririn",
+   "died": false,
+   "words": "n",
+   "note": ""
+  },
+  {
+   "name": "Bawabawa",
+   "died": false,
+   "words": "n",
+   "note": ""
+  }
+ ],
+ "parents": [
+  {
+   "parent": "Isshin",
+   "child": "Ichigo",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Masaki",
+   "child": "Ichigo",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Isshin",
+   "child": "Karin",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Masaki",
+   "child": "Karin",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Isshin",
+   "child": "Yuzu",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Masaki",
+   "child": "Yuzu",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Ryuken",
+   "child": "Uryu",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Kanae Katagiri",
+   "child": "Uryu",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Soken Ishida",
+   "child": "Ryuken",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Soken Ishida",
+   "child": "Masaki",
+   "kind": "guardian",
+   "note": "Masaki was a pure-blood Quincy taken in by the Ishida family.",
+   "secret": {
+    "on": true,
+    "knownBy": [
+     "Isshin",
+     "Ryuken",
+     "Kisuke",
+     "Yoruichi"
+    ],
+    "cover": "Masaki was an ordinary young woman."
+   }
+  },
+  {
+   "parent": "Sojun Kuchiki",
+   "child": "Byakuya",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Unknown parent of Hisana",
+   "child": "Hisana",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Unknown parent of Hisana",
+   "child": "Rukia",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Sora Inoue",
+   "child": "Orihime",
+   "kind": "guardian",
+   "note": "Raised Orihime after they left their parents."
+  },
+  {
+   "parent": "Unknown parent of Orihime",
+   "child": "Orihime",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Unknown parent of Orihime",
+   "child": "Sora Inoue",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Unknown parent of Isane",
+   "child": "Isane",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Unknown parent of Isane",
+   "child": "Kiyone",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Granny Hinamori",
+   "child": "Toshiro",
+   "kind": "guardian",
+   "note": ""
+  },
+  {
+   "parent": "Granny Hinamori",
+   "child": "Momo",
+   "kind": "guardian",
+   "note": ""
+  },
+  {
+   "parent": "Mayuri",
+   "child": "Nemu",
+   "kind": "adoptive",
+   "note": "His own artificial creation; he calls her his daughter."
+  },
+  {
+   "parent": "Kenpachi",
+   "child": "Yachiru",
+   "kind": "guardian",
+   "note": "He found her in the Rukongai and gave her his old name."
+  },
+  {
+   "parent": "Kisuke",
+   "child": "Jinta",
+   "kind": "guardian",
+   "note": ""
+  },
+  {
+   "parent": "Kisuke",
+   "child": "Ururu",
+   "kind": "guardian",
+   "note": ""
+  },
+  {
+   "parent": "Unknown parent of Yoruichi",
+   "child": "Yoruichi",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Unknown parent of Yoruichi",
+   "child": "Yushiro Shihoin",
+   "kind": "birth",
+   "note": ""
+  }
+ ],
+ "partners": [
+  {
+   "a": "Isshin",
+   "b": "Masaki",
+   "kind": "widowed",
+   "note": ""
+  },
+  {
+   "a": "Ryuken",
+   "b": "Kanae Katagiri",
+   "kind": "widowed",
+   "note": ""
+  },
+  {
+   "a": "Byakuya",
+   "b": "Hisana",
+   "kind": "widowed",
+   "note": ""
+  }
+ ],
+ "circles": [
+  {
+   "name": "Soul Society",
+   "kind": "realm",
+   "inside": "",
+   "about": "The afterlife where Soul Reapers live.",
+   "aliases": [],
+   "secret": false,
+   "members": []
+  },
+  {
+   "name": "Gotei 13",
+   "kind": "army",
+   "inside": "Soul Society",
+   "about": "Soul Society's thirteen court guard divisions.",
+   "aliases": [
+    "Thirteen Court Guard Squads"
+   ],
+   "secret": false,
+   "members": [
+    {
+     "name": "Yamamoto",
+     "role": "Captain-Commander",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "name": "Division 1",
+   "kind": "division",
+   "inside": "Gotei 13",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Yamamoto",
+     "role": "captain",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Chojiro",
+     "role": "lieutenant",
+     "secret": false,
+     "note": "",
+     "rank": 2
+    }
+   ]
+  },
+  {
+   "name": "Division 2",
+   "kind": "division",
+   "inside": "Gotei 13",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Soi Fon",
+     "role": "captain",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Omaeda",
+     "role": "lieutenant",
+     "secret": false,
+     "note": "",
+     "rank": 2
+    },
+    {
+     "name": "Yoruichi",
+     "role": "former captain",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Division 3",
+   "kind": "division",
+   "inside": "Gotei 13",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Izuru",
+     "role": "lieutenant",
+     "secret": false,
+     "note": "",
+     "rank": 2
+    },
+    {
+     "name": "Rose",
+     "role": "captain",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Division 4",
+   "kind": "division",
+   "inside": "Gotei 13",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Unohana",
+     "role": "captain",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Isane",
+     "role": "lieutenant",
+     "secret": false,
+     "note": "",
+     "rank": 2
+    },
+    {
+     "name": "Hanataro",
+     "role": "seventh seat",
+     "secret": false,
+     "note": "",
+     "rank": 7
+    }
+   ]
+  },
+  {
+   "name": "Division 5",
+   "kind": "division",
+   "inside": "Gotei 13",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Momo",
+     "role": "lieutenant",
+     "secret": false,
+     "note": "",
+     "rank": 2
+    },
+    {
+     "name": "Aizen",
+     "role": "former captain",
+     "secret": false,
+     "note": "Went over to Aizen."
+    },
+    {
+     "name": "Shinji",
+     "role": "captain",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Division 6",
+   "kind": "division",
+   "inside": "Gotei 13",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Byakuya",
+     "role": "captain",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Renji",
+     "role": "lieutenant",
+     "secret": false,
+     "note": "",
+     "rank": 2
+    }
+   ]
+  },
+  {
+   "name": "Division 7",
+   "kind": "division",
+   "inside": "Gotei 13",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Sajin",
+     "role": "captain",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Iba",
+     "role": "lieutenant",
+     "secret": false,
+     "note": "",
+     "rank": 2
+    },
+    {
+     "name": "Aikawa",
+     "role": "former captain",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Division 8",
+   "kind": "division",
+   "inside": "Gotei 13",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Kyoraku",
+     "role": "captain",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Nanao",
+     "role": "lieutenant",
+     "secret": false,
+     "note": "",
+     "rank": 2
+    },
+    {
+     "name": "Lisa",
+     "role": "former lieutenant",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Division 9",
+   "kind": "division",
+   "inside": "Gotei 13",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Shuhei",
+     "role": "lieutenant",
+     "secret": false,
+     "note": "",
+     "rank": 2
+    },
+    {
+     "name": "Kensei",
+     "role": "captain",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Mashiro",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Division 10",
+   "kind": "division",
+   "inside": "Gotei 13",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Toshiro",
+     "role": "captain",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Rangiku",
+     "role": "lieutenant",
+     "secret": false,
+     "note": "",
+     "rank": 2
+    },
+    {
+     "name": "Isshin",
+     "role": "former captain",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Division 11",
+   "kind": "division",
+   "inside": "Gotei 13",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Kenpachi",
+     "role": "captain",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Yachiru",
+     "role": "lieutenant",
+     "secret": false,
+     "note": "",
+     "rank": 2
+    },
+    {
+     "name": "Ikkaku",
+     "role": "third seat",
+     "secret": false,
+     "note": "",
+     "rank": 3
+    },
+    {
+     "name": "Yumichika",
+     "role": "fifth seat",
+     "secret": false,
+     "note": "",
+     "rank": 5
+    }
+   ]
+  },
+  {
+   "name": "Division 12",
+   "kind": "division",
+   "inside": "Gotei 13",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Mayuri",
+     "role": "captain",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Nemu",
+     "role": "lieutenant",
+     "secret": false,
+     "note": "",
+     "rank": 2
+    },
+    {
+     "name": "Akon",
+     "role": "third seat",
+     "secret": false,
+     "note": "",
+     "rank": 3
+    },
+    {
+     "name": "Rin",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Hiyosu",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Kisuke",
+     "role": "former captain",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Hiyori",
+     "role": "former lieutenant",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Division 13",
+   "kind": "division",
+   "inside": "Gotei 13",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Jushiro",
+     "role": "captain",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Kiyone",
+     "role": "third seat",
+     "secret": false,
+     "note": "",
+     "rank": 3
+    },
+    {
+     "name": "Sentaro",
+     "role": "third seat",
+     "secret": false,
+     "note": "",
+     "rank": 3
+    },
+    {
+     "name": "Rukia",
+     "role": "lieutenant",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Shinigami Research and Development Institute",
+   "kind": "institute",
+   "inside": "Soul Society",
+   "about": "",
+   "aliases": [
+    "SRDI"
+   ],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Mayuri",
+     "role": "president",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Akon",
+     "role": "vice-president",
+     "secret": false,
+     "note": "",
+     "rank": 2
+    },
+    {
+     "name": "Rin",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Hiyosu",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Nemu",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Kisuke",
+     "role": "founder",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Kuchiki Clan",
+   "kind": "noble house",
+   "inside": "Soul Society",
+   "about": "One of the four great noble houses.",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Byakuya",
+     "role": "head",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Rukia",
+     "role": "adopted member",
+     "secret": false,
+     "note": "",
+     "rank": 2
+    }
+   ]
+  },
+  {
+   "name": "Shihoin Clan",
+   "kind": "noble house",
+   "inside": "Soul Society",
+   "about": "One of the four great noble houses.",
+   "aliases": [],
+   "secret": false,
+   "members": [
+    {
+     "name": "Yoruichi",
+     "role": "former head",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Yushiro Shihoin",
+     "role": "head",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Yamamoto's first students",
+   "kind": "friends",
+   "inside": "",
+   "about": "The first captains trained by Yamamoto himself.",
+   "aliases": [],
+   "secret": false,
+   "members": [
+    {
+     "name": "Kyoraku",
+     "role": "student",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Jushiro",
+     "role": "student",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Karakura Town",
+   "kind": "town",
+   "inside": "",
+   "about": "Ichigo's home town, where spiritual power gathers.",
+   "aliases": [],
+   "secret": false,
+   "members": []
+  },
+  {
+   "name": "Karakura High School",
+   "kind": "class",
+   "inside": "Karakura Town",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "members": [
+    {
+     "name": "Ichigo",
+     "role": "student",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Orihime",
+     "role": "student",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Uryu",
+     "role": "student",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Chad",
+     "role": "student",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Tatsuki",
+     "role": "student",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Keigo",
+     "role": "student",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Mizuiro",
+     "role": "student",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Chizuru",
+     "role": "student",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Rukia",
+     "role": "former student",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Urahara Shop",
+   "kind": "shop",
+   "inside": "Karakura Town",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Kisuke",
+     "role": "owner",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Tessai",
+     "role": "manager",
+     "secret": false,
+     "note": "",
+     "rank": 2
+    },
+    {
+     "name": "Jinta",
+     "role": "helper",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Ururu",
+     "role": "helper",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Yoruichi",
+     "role": "ally",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Kurosaki Clinic",
+   "kind": "family clinic",
+   "inside": "Karakura Town",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Isshin",
+     "role": "doctor",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Ichigo",
+     "role": "family",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Karin",
+     "role": "family",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Yuzu",
+     "role": "family",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Kon",
+     "role": "resident",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Spirit Journey",
+   "kind": "TV show",
+   "inside": "Karakura Town",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Don Kanonji",
+     "role": "host",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "name": "Ichigo's friends",
+   "kind": "friends",
+   "inside": "",
+   "about": "The group that invaded Soul Society to save Rukia.",
+   "aliases": [],
+   "secret": false,
+   "members": [
+    {
+     "name": "Ichigo",
+     "role": "friend",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Orihime",
+     "role": "friend",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Uryu",
+     "role": "friend",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Chad",
+     "role": "friend",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Rukia",
+     "role": "friend",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Renji",
+     "role": "friend",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Vizard",
+   "kind": "group",
+   "inside": "",
+   "about": "Former Soul Reapers who gained Hollow powers through Aizen's experiment. Three of them are captains again.",
+   "aliases": [
+    "Vizard",
+    "Vizards"
+   ],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Shinji",
+     "role": "leader",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Hiyori",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Aikawa",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Rose",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Kensei",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Mashiro",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Hachi",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Lisa",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Mod Souls",
+   "kind": "group",
+   "inside": "",
+   "about": "Artificial souls made for combat.",
+   "aliases": [],
+   "secret": false,
+   "members": [
+    {
+     "name": "Kon",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Kurodo",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Nova",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Ririn",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Hueco Mundo",
+   "kind": "realm",
+   "inside": "",
+   "about": "The desert world of the Hollows.",
+   "aliases": [],
+   "secret": false,
+   "members": []
+  },
+  {
+   "name": "Aizen's Army",
+   "kind": "army",
+   "inside": "Hueco Mundo",
+   "about": "Broken when Aizen was beaten and locked up.",
+   "aliases": [
+    "Arrancar Army"
+   ],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Aizen",
+     "role": "former leader, imprisoned",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Loly",
+     "role": "former attendant",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Menoly",
+     "role": "former attendant",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Espada",
+   "kind": "elite",
+   "inside": "Aizen's Army",
+   "about": "Aizen's strongest Arrancar. Few are left.",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Harribel",
+     "role": "Tercera Espada",
+     "secret": false,
+     "note": "",
+     "rank": 3
+    },
+    {
+     "name": "Grimmjow",
+     "role": "Sexta Espada",
+     "secret": false,
+     "note": "",
+     "rank": 6
+    },
+    {
+     "name": "Neliel",
+     "role": "former Tercera Espada",
+     "secret": false,
+     "note": "Lost her rank after Nnoitra's ambush; now a child called Nel."
+    }
+   ]
+  },
+  {
+   "name": "Privaron Espada",
+   "kind": "former Espada",
+   "inside": "Aizen's Army",
+   "about": "Former Espada who lost their numbers.",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Gantenbainne",
+     "role": "member",
+     "secret": false,
+     "note": "",
+     "rank": 107
+    }
+   ]
+  },
+  {
+   "name": "Harribel's Fracción",
+   "kind": "fracción",
+   "inside": "Aizen's Army",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Harribel",
+     "role": "master",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Emilou",
+     "role": "fracción",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Mila Rose",
+     "role": "fracción",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Sung-Sun",
+     "role": "fracción",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Grimmjow's Fracción",
+   "kind": "fracción",
+   "inside": "Aizen's Army",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Grimmjow",
+     "role": "master",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "name": "Nel's family",
+   "kind": "friends",
+   "inside": "Hueco Mundo",
+   "about": "Nel's former Fracción, who play \"eternal tag\" with her in the desert.",
+   "aliases": [],
+   "secret": false,
+   "members": [
+    {
+     "name": "Neliel",
+     "role": "former master",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Pesche",
+     "role": "fracción",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Dondochakka",
+     "role": "fracción",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Bawabawa",
+     "role": "pet",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Xcution",
+   "kind": "group",
+   "inside": "",
+   "about": "Fullbringers hiding in Karakura Town. Ginjo was the first Substitute Soul Reaper.",
+   "aliases": [],
+   "secret": true,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Ginjo",
+     "role": "leader",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Tsukishima",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Riruka",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Jackie",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Giriko",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Yukio",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Moe",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "a": "Xcution",
+   "b": "Gotei 13",
+   "kind": "feud",
+   "about": "Ginjo holds a grudge over the Substitute badge. Secret for now.",
+   "heat": "low",
+   "secret": true
+  }
+ ],
+ "pairSecrets": []
+}

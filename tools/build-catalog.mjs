@@ -45,6 +45,13 @@ for (const f of list('characters', n => n.endsWith('.characters.json'))) {
     items.push({ type: 'characters', name: titleCase(f.replace('.characters.json', '')), file: `characters/${f}`, description: count ? `${count} characters with combat sheets filled in. No portraits or lore.` : '' });
 }
 
+// Family trees and circles on their own, for people who have the characters already
+for (const f of list('families', n => n.endsWith('.families.json'))) {
+    const d = json(`families/${f}`);
+    if (d.format !== 'worldkit-families') throw new Error(`families/${f} is not a families file.`);
+    items.push({ type: 'families', name: String(d.name || titleCase(f.replace('.families.json', ''))), file: `families/${f}`, description: `${d.parents.length + d.partners.length} family links and ${d.circles.length} circles. Import the characters first. Holds spoilers.` });
+}
+
 // Lorebooks
 for (const f of list('lorebooks', n => n.endsWith('.json'))) {
     items.push({ type: 'lorebook', name: titleCase(f.replace(/\.lorebook\.json$|\.json$/g, '')), file: `lorebooks/${f}`, description: 'A SillyTavern lorebook (World Info).' });

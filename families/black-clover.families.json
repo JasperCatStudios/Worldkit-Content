@@ -1,0 +1,1322 @@
+{
+ "format": "worldkit-families",
+ "version": 1,
+ "name": "Black Clover",
+ "world": "",
+ "people": [
+  {
+   "name": "Yami",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Nacht",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Zora",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Asta",
+   "died": false,
+   "words": "m",
+   "note": "An orphan left at the Hage church on the same night as Yuno; raised together like brothers."
+  },
+  {
+   "name": "Magna",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Luck",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Finral",
+   "died": false,
+   "words": "m",
+   "note": "Born Finral Vaude; gave up the family name and heirship to his younger half-brother Langris."
+  },
+  {
+   "name": "Gauche",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Gordon",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Grey",
+   "died": false,
+   "words": "f",
+   "note": "Uses Transformation Magic to look like a tall man; her true form is a shy young woman."
+  },
+  {
+   "name": "Henry",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Yuno",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Langris",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "William",
+   "died": false,
+   "words": "m",
+   "note": "Golden Dawn captain. His body was host to Patolli during the Elf Reincarnation."
+  },
+  {
+   "name": "Klaus",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Alecdora",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Fuegoleon",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Randall",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Leopold",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Gadjah",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "King Augustus",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Damnatio",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Julius",
+   "died": false,
+   "words": "m",
+   "note": "Survived the Elf Reincarnation by turning back his own time; now lives in the body of a 13-year-old."
+  },
+  {
+   "name": "Owen",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Marx",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Patolli",
+   "died": false,
+   "words": "m",
+   "note": "Elf leader, reincarnated in William Vangeance's body. Survived the Elf Reincarnation while the other elves passed on."
+  },
+  {
+   "name": "Mars",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Nozel",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Solid",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Jack",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Sekke Bronzazza",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Rill",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Kirsch",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Kaiser",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Noelle",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Charmy",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Vanessa",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Secre",
+   "died": false,
+   "words": "f",
+   "note": "Born Secre Swallowtail, alias Nero. Friend of the First Wizard King Lumiere; spent 500 years as a bird with the Black Bulls."
+  },
+  {
+   "name": "Mimosa",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Lolopechka",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Mereoleona",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Theresa",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Rhya",
+   "died": false,
+   "words": "m",
+   "note": "The elf Rhya passed on after the Elf Reincarnation."
+  },
+  {
+   "name": "Fana",
+   "died": false,
+   "words": "f",
+   "note": "Mars's childhood friend from the Diamond Kingdom; the elf soul in her body passed on after the Elf Reincarnation."
+  },
+  {
+   "name": "Charlotte",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Nebra",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Dorothy",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Sol",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Puli",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Acier Silva",
+   "died": true,
+   "words": "f",
+   "note": "Mother of the four Silva siblings; a famed Magic Knight killed by the Dark Triad's Megicula when Noelle was a baby."
+  },
+  {
+   "name": "Unknown parent of Fuegoleon",
+   "died": false,
+   "words": "n",
+   "note": "",
+   "unknown": true
+  },
+  {
+   "name": "Unknown parent of Kirsch",
+   "died": false,
+   "words": "n",
+   "note": "",
+   "unknown": true
+  },
+  {
+   "name": "Vermillion grandparent",
+   "died": false,
+   "words": "n",
+   "note": "Links the two Vermillion branches as cousins.",
+   "unknown": true
+  },
+  {
+   "name": "Unknown parent of Acier",
+   "died": false,
+   "words": "n",
+   "note": "",
+   "unknown": true
+  },
+  {
+   "name": "Other parent of Kirsch",
+   "died": false,
+   "words": "n",
+   "note": "Canon names neither parent; this link makes Mimosa and Kirsch cousins of Noelle as well as of the Vermillion siblings.",
+   "unknown": true
+  },
+  {
+   "name": "Father Orsi",
+   "died": false,
+   "words": "m",
+   "note": "Priest of the Hage church, who raised Asta and Yuno."
+  },
+  {
+   "name": "Sister Lily",
+   "died": false,
+   "words": "f",
+   "note": "Nun at the Hage church who raised Asta and Yuno."
+  },
+  {
+   "name": "Marie Adlai",
+   "died": false,
+   "words": "f",
+   "note": "Gauche's beloved little sister, now living with the Hage church orphans."
+  },
+  {
+   "name": "Unknown parent of Gauche",
+   "died": false,
+   "words": "n",
+   "note": "",
+   "unknown": true
+  },
+  {
+   "name": "Head of House Vaude",
+   "died": false,
+   "words": "m",
+   "note": "Father of Finral and Langris."
+  },
+  {
+   "name": "Unknown mother of Finral",
+   "died": false,
+   "words": "f",
+   "note": "",
+   "unknown": true
+  },
+  {
+   "name": "Unknown mother of Langris",
+   "died": false,
+   "words": "f",
+   "note": "",
+   "unknown": true
+  },
+  {
+   "name": "Zara Ideale",
+   "died": true,
+   "words": "m",
+   "note": "Zora's father, a commoner Magic Knight killed by a corrupt comrade."
+  },
+  {
+   "name": "Xerx",
+   "died": false,
+   "words": "n",
+   "note": ""
+  }
+ ],
+ "parents": [
+  {
+   "parent": "Acier Silva",
+   "child": "Nozel",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Acier Silva",
+   "child": "Nebra",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Acier Silva",
+   "child": "Solid",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Acier Silva",
+   "child": "Noelle",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Unknown parent of Fuegoleon",
+   "child": "Mereoleona",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Unknown parent of Fuegoleon",
+   "child": "Fuegoleon",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Unknown parent of Fuegoleon",
+   "child": "Leopold",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Unknown parent of Kirsch",
+   "child": "Kirsch",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Unknown parent of Kirsch",
+   "child": "Mimosa",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Vermillion grandparent",
+   "child": "Unknown parent of Fuegoleon",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Vermillion grandparent",
+   "child": "Unknown parent of Kirsch",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Unknown parent of Acier",
+   "child": "Acier Silva",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Unknown parent of Acier",
+   "child": "Other parent of Kirsch",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Other parent of Kirsch",
+   "child": "Kirsch",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Other parent of Kirsch",
+   "child": "Mimosa",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Father Orsi",
+   "child": "Asta",
+   "kind": "guardian",
+   "note": ""
+  },
+  {
+   "parent": "Sister Lily",
+   "child": "Asta",
+   "kind": "guardian",
+   "note": ""
+  },
+  {
+   "parent": "Father Orsi",
+   "child": "Yuno",
+   "kind": "guardian",
+   "note": ""
+  },
+  {
+   "parent": "Sister Lily",
+   "child": "Yuno",
+   "kind": "guardian",
+   "note": ""
+  },
+  {
+   "parent": "Unknown parent of Gauche",
+   "child": "Gauche",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Unknown parent of Gauche",
+   "child": "Marie Adlai",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Head of House Vaude",
+   "child": "Finral",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Unknown mother of Finral",
+   "child": "Finral",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Head of House Vaude",
+   "child": "Langris",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Unknown mother of Langris",
+   "child": "Langris",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Zara Ideale",
+   "child": "Zora",
+   "kind": "birth",
+   "note": ""
+  }
+ ],
+ "partners": [],
+ "circles": [
+  {
+   "name": "Clover Kingdom",
+   "kind": "kingdom",
+   "inside": "",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "King Augustus",
+     "role": "king",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Julius",
+     "role": "Wizard King",
+     "secret": false,
+     "note": "",
+     "rank": 2
+    }
+   ]
+  },
+  {
+   "name": "Magic Knights",
+   "kind": "order",
+   "inside": "Clover Kingdom",
+   "about": "The kingdom's army of mages, in nine squads.",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Julius",
+     "role": "Wizard King",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Marx",
+     "role": "aide to the Wizard King",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Owen",
+     "role": "healer",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Mereoleona",
+     "role": "former acting captain",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Magic Knight Captains",
+   "kind": "council",
+   "inside": "Magic Knights",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "members": [
+    {
+     "name": "Yami",
+     "role": "captain",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "William",
+     "role": "captain",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Fuegoleon",
+     "role": "captain",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Charlotte",
+     "role": "captain",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Nozel",
+     "role": "captain",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Jack",
+     "role": "captain",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Rill",
+     "role": "captain",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Dorothy",
+     "role": "captain",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Kaiser",
+     "role": "captain",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Julius",
+     "role": "Wizard King",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Black Bulls",
+   "kind": "squad",
+   "inside": "Magic Knights",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Yami",
+     "role": "captain",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Nacht",
+     "role": "vice-captain",
+     "secret": false,
+     "note": "",
+     "rank": 2
+    },
+    {
+     "name": "Finral",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Magna",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Luck",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Vanessa",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Gauche",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Charmy",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Gordon",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Grey",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Noelle",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Asta",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Secre",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Henry",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Zora",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Golden Dawn",
+   "kind": "squad",
+   "inside": "Magic Knights",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "William",
+     "role": "captain",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Langris",
+     "role": "vice-captain",
+     "secret": false,
+     "note": "",
+     "rank": 2
+    },
+    {
+     "name": "Yuno",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Klaus",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Mimosa",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Alecdora",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Crimson Lion Kings",
+   "kind": "squad",
+   "inside": "Magic Knights",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Fuegoleon",
+     "role": "captain",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Leopold",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Randall",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Mereoleona",
+     "role": "former acting captain",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Silver Eagles",
+   "kind": "squad",
+   "inside": "Magic Knights",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Nozel",
+     "role": "captain",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Solid",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Nebra",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Blue Rose",
+   "kind": "squad",
+   "inside": "Magic Knights",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Charlotte",
+     "role": "captain",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Sol",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Puli",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Green Mantis",
+   "kind": "squad",
+   "inside": "Magic Knights",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Jack",
+     "role": "captain",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Sekke Bronzazza",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Azure Deer",
+   "kind": "squad",
+   "inside": "Magic Knights",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Rill",
+     "role": "captain",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "name": "Coral Peacocks",
+   "kind": "squad",
+   "inside": "Magic Knights",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Dorothy",
+     "role": "captain",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Kirsch",
+     "role": "vice-captain",
+     "secret": false,
+     "note": "",
+     "rank": 2
+    }
+   ]
+  },
+  {
+   "name": "Purple Orcas",
+   "kind": "squad",
+   "inside": "Magic Knights",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Kaiser",
+     "role": "captain",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Xerx",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Magic Parliament",
+   "kind": "court",
+   "inside": "Clover Kingdom",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Damnatio",
+     "role": "Head of the Magic Parliament",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Theresa",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "House Silva",
+   "kind": "royal house",
+   "inside": "Clover Kingdom",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Nozel",
+     "role": "head",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Nebra",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Solid",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Noelle",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Acier Silva",
+     "role": "late member",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "House Vermillion",
+   "kind": "royal house",
+   "inside": "Clover Kingdom",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Fuegoleon",
+     "role": "heir",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Mereoleona",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Leopold",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Kirsch",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Mimosa",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "House Vaude",
+   "kind": "noble house",
+   "inside": "Clover Kingdom",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Langris",
+     "role": "heir",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Finral",
+     "role": "disowned son",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Hage Church",
+   "kind": "orphanage",
+   "inside": "Clover Kingdom",
+   "about": "The church in the frontier village of Hage where Asta and Yuno grew up.",
+   "aliases": [],
+   "secret": false,
+   "members": [
+    {
+     "name": "Asta",
+     "role": "former orphan",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Yuno",
+     "role": "former orphan",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Father Orsi",
+     "role": "priest",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Sister Lily",
+     "role": "nun",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Heart Kingdom",
+   "kind": "kingdom",
+   "inside": "",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Lolopechka",
+     "role": "Queen",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Gadjah",
+     "role": "guard",
+     "secret": false,
+     "note": "",
+     "rank": 2
+    }
+   ]
+  },
+  {
+   "name": "Diamond Kingdom",
+   "kind": "kingdom",
+   "inside": "",
+   "about": "",
+   "aliases": [],
+   "secret": false,
+   "members": [
+    {
+     "name": "Mars",
+     "role": "Shining General",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Fana",
+     "role": "former member",
+     "secret": false,
+     "note": "Raised in the same Diamond lab as Mars."
+    }
+   ]
+  },
+  {
+   "name": "Elf Tribe",
+   "kind": "people",
+   "inside": "",
+   "about": "Elves wiped out 500 years ago, brought back in the Elf Reincarnation.",
+   "aliases": [],
+   "secret": false,
+   "ranked": true,
+   "members": [
+    {
+     "name": "Patolli",
+     "role": "leader",
+     "secret": false,
+     "note": "",
+     "rank": 1
+    },
+    {
+     "name": "Rhya",
+     "role": "member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Fana",
+     "role": "former host",
+     "secret": false,
+     "note": "The elf in her body passed on."
+    }
+   ]
+  },
+  {
+   "name": "Eye of the Midnight Sun",
+   "kind": "rebel group",
+   "inside": "",
+   "about": "The elves' disguise as a terrorist group. Disbanded after the Elf Reincarnation.",
+   "aliases": [],
+   "secret": false,
+   "members": [
+    {
+     "name": "Patolli",
+     "role": "former leader",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Rhya",
+     "role": "former member",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Fana",
+     "role": "former member",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "a": "Clover Kingdom",
+   "b": "Diamond Kingdom",
+   "kind": "war",
+   "about": "Border wars over the Clover Kingdom's magic stones.",
+   "heat": "medium",
+   "secret": false
+  },
+  {
+   "a": "Black Bulls",
+   "b": "Golden Dawn",
+   "kind": "rivals",
+   "about": "The worst squad against the best, and Asta against Yuno for Wizard King.",
+   "heat": "low",
+   "secret": false
+  }
+ ],
+ "pairSecrets": []
+}

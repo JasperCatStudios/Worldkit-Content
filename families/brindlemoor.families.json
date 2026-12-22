@@ -1,0 +1,294 @@
+{
+ "format": "worldkit-families",
+ "version": 1,
+ "name": "Brindlemoor",
+ "world": "",
+ "people": [
+  {
+   "name": "Wren Halloway",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Aldous Halloway",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Tamsin Vey",
+   "died": false,
+   "words": "f",
+   "note": ""
+  },
+  {
+   "name": "Corin Ashdown",
+   "died": false,
+   "words": "n",
+   "note": ""
+  },
+  {
+   "name": "Silas Marrow",
+   "died": false,
+   "words": "m",
+   "note": ""
+  },
+  {
+   "name": "Eleanor Halloway",
+   "died": true,
+   "words": "f",
+   "note": "Wren's mother. Died of fen fever eleven winters ago."
+  },
+  {
+   "name": "Marta Vey",
+   "died": true,
+   "words": "f",
+   "note": "Tamsin's mother, a herb seller. Died three years ago."
+  },
+  {
+   "name": "Ivo Vey",
+   "died": false,
+   "words": "m",
+   "note": "A net mender. Raised Tamsin as his own."
+  },
+  {
+   "name": "Pip Ashdown",
+   "died": false,
+   "words": "m",
+   "note": "Wren and Corin's son, seven years old."
+  },
+  {
+   "name": "Odile Marrow",
+   "died": false,
+   "words": "f",
+   "note": "Runs the eel market. Hears every rumour first."
+  },
+  {
+   "name": "Bram Marrow",
+   "died": false,
+   "words": "m",
+   "note": "A watchman in the Fen Watch."
+  }
+ ],
+ "parents": [
+  {
+   "parent": "Aldous Halloway",
+   "child": "Wren Halloway",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Eleanor Halloway",
+   "child": "Wren Halloway",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Marta Vey",
+   "child": "Tamsin Vey",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Aldous Halloway",
+   "child": "Tamsin Vey",
+   "kind": "birth",
+   "note": "From a short affair while Eleanor was alive.",
+   "secret": {
+    "on": true,
+    "knownBy": [
+     "Aldous Halloway",
+     "Marta Vey"
+    ],
+    "cover": "Tamsin Vey's father was a sailor lost at sea."
+   }
+  },
+  {
+   "parent": "Ivo Vey",
+   "child": "Tamsin Vey",
+   "kind": "step",
+   "note": "Married Marta when Tamsin was four."
+  },
+  {
+   "parent": "Wren Halloway",
+   "child": "Pip Ashdown",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Corin Ashdown",
+   "child": "Pip Ashdown",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Odile Marrow",
+   "child": "Silas Marrow",
+   "kind": "birth",
+   "note": ""
+  },
+  {
+   "parent": "Odile Marrow",
+   "child": "Bram Marrow",
+   "kind": "birth",
+   "note": ""
+  }
+ ],
+ "partners": [
+  {
+   "a": "Aldous Halloway",
+   "b": "Eleanor Halloway",
+   "kind": "widowed",
+   "note": ""
+  },
+  {
+   "a": "Ivo Vey",
+   "b": "Marta Vey",
+   "kind": "widowed",
+   "note": ""
+  },
+  {
+   "a": "Wren Halloway",
+   "b": "Corin Ashdown",
+   "kind": "spouse",
+   "note": "Married eight years."
+  },
+  {
+   "a": "Wren Halloway",
+   "b": "Silas Marrow",
+   "kind": "ex",
+   "note": "Married young. Wren left Silas a week after the levee failed."
+  }
+ ],
+ "circles": [
+  {
+   "name": "Town Council",
+   "kind": "council",
+   "inside": "",
+   "about": "Seven seats that decide the levee money.",
+   "aliases": [],
+   "secret": false,
+   "members": [
+    {
+     "name": "Aldous Halloway",
+     "role": "elder",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Wren Halloway",
+     "role": "councillor",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Fen Watch",
+   "kind": "watch",
+   "inside": "Town Council",
+   "about": "The town guard, answerable to the council.",
+   "aliases": [
+    "the Watch"
+   ],
+   "secret": false,
+   "members": [
+    {
+     "name": "Corin Ashdown",
+     "role": "captain",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Night Patrol",
+   "kind": "patrol",
+   "inside": "Fen Watch",
+   "about": "The watchmen who walk the stilt-walks after curfew.",
+   "aliases": [],
+   "secret": false,
+   "members": [
+    {
+     "name": "Bram Marrow",
+     "role": "watchman",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Ferry Guild",
+   "kind": "guild",
+   "inside": "",
+   "about": "Every ferry and pole-boat on the river.",
+   "aliases": [],
+   "secret": false,
+   "members": [
+    {
+     "name": "Wren Halloway",
+     "role": "guild master",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Silas Marrow",
+     "role": "former ferryman",
+     "secret": false,
+     "note": "Left after the levee failed."
+    }
+   ]
+  },
+  {
+   "name": "Apothecaries' Hall",
+   "kind": "hall",
+   "inside": "",
+   "about": "The healers and herb sellers.",
+   "aliases": [
+    "the Hall"
+   ],
+   "secret": false,
+   "members": [
+    {
+     "name": "Aldous Halloway",
+     "role": "retired master",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Tamsin Vey",
+     "role": "apprentice",
+     "secret": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "The Reed Knives",
+   "kind": "smuggling ring",
+   "inside": "",
+   "about": "Smugglers who move goods under the eel trade.",
+   "aliases": [
+    "the Knives"
+   ],
+   "secret": true,
+   "members": [
+    {
+     "name": "Silas Marrow",
+     "role": "leader",
+     "secret": false,
+     "note": ""
+    },
+    {
+     "name": "Tamsin Vey",
+     "role": "runner",
+     "secret": true,
+     "note": "Working off Marta Vey's debt."
+    }
+   ]
+  }
+ ],
+ "conflicts": [],
+ "pairSecrets": []
+}

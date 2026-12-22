@@ -108,6 +108,55 @@
       "size": 7049
     },
     {
+      "type": "families",
+      "name": "Black Clover",
+      "file": "families/black-clover.families.json",
+      "description": "26 family links and 21 circles. Import the characters first. Holds spoilers.",
+      "size": 22620
+    },
+    {
+      "type": "families",
+      "name": "Bleach, Arrancar arc",
+      "file": "families/bleach-arrancar-arc.families.json",
+      "description": "31 family links and 39 circles. Import the characters first. Holds spoilers.",
+      "size": 39177
+    },
+    {
+      "type": "families",
+      "name": "Bleach, Thousand-Year Blood War",
+      "file": "families/bleach-blood-war-arc.families.json",
+      "description": "31 family links and 39 circles. Import the characters first. Holds spoilers.",
+      "size": 38058
+    },
+    {
+      "type": "families",
+      "name": "Bleach, Lost Agent arc",
+      "file": "families/bleach-lost-agent-arc.families.json",
+      "description": "29 family links and 35 circles. Import the characters first. Holds spoilers.",
+      "size": 30946
+    },
+    {
+      "type": "families",
+      "name": "Brindlemoor",
+      "file": "families/brindlemoor.families.json",
+      "description": "13 family links and 6 circles. Import the characters first. Holds spoilers.",
+      "size": 5314
+    },
+    {
+      "type": "families",
+      "name": "Fire Emblem: Three Houses, Academy phase",
+      "file": "families/fire-emblem-three-houses-academy.families.json",
+      "description": "63 family links and 19 circles. Import the characters first. Holds spoilers.",
+      "size": 31777
+    },
+    {
+      "type": "families",
+      "name": "Fire Emblem: Three Houses, War phase",
+      "file": "families/fire-emblem-three-houses-war.families.json",
+      "description": "63 family links and 20 circles. Import the characters first. Holds spoilers.",
+      "size": 33458
+    },
+    {
       "type": "lorebook",
       "name": "Lantern Coast",
       "file": "lorebooks/Lantern_Coast.lorebook.json",
