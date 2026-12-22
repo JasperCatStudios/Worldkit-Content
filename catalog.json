@@ -10,6 +10,55 @@
       "size": 13080
     },
     {
+      "type": "system",
+      "name": "Black Clover",
+      "file": "worlds/black-clover_system.json",
+      "description": "50 characters with combat sheets and the Black Clover rules switched on. No portraits, no lorebook.",
+      "size": 108673
+    },
+    {
+      "type": "system",
+      "name": "Bleach, Arrancar arc",
+      "file": "worlds/bleach-arrancar-arc_system.json",
+      "description": "109 characters with combat sheets and the Bleach rules switched on. No portraits, no lorebook.",
+      "size": 242467
+    },
+    {
+      "type": "system",
+      "name": "Bleach, Thousand-Year Blood War",
+      "file": "worlds/bleach-blood-war-arc_system.json",
+      "description": "111 characters with combat sheets and the Bleach rules switched on. No portraits, no lorebook.",
+      "size": 248783
+    },
+    {
+      "type": "system",
+      "name": "Bleach, Lost Agent arc",
+      "file": "worlds/bleach-lost-agent-arc_system.json",
+      "description": "83 characters with combat sheets and the Bleach rules switched on. No portraits, no lorebook.",
+      "size": 182863
+    },
+    {
+      "type": "system",
+      "name": "Brindlemoor",
+      "file": "worlds/brindlemoor_system.json",
+      "description": "A small fen town for trying Cognition, family trees and circles: five characters, six relatives with no card, six circles. The Cognition file in cognition/ fills a chat with memories, secrets, lies and open loops.",
+      "size": 40719
+    },
+    {
+      "type": "system",
+      "name": "Fire Emblem: Three Houses, Academy phase",
+      "file": "worlds/fire-emblem-three-houses-academy_system.json",
+      "description": "49 characters with combat sheets and the Fire Emblem rules switched on. No portraits, no lorebook.",
+      "size": 91349
+    },
+    {
+      "type": "system",
+      "name": "Fire Emblem: Three Houses, War phase",
+      "file": "worlds/fire-emblem-three-houses-war_system.json",
+      "description": "49 characters with combat sheets and the Fire Emblem rules switched on. No portraits, no lorebook.",
+      "size": 90615
+    },
+    {
       "type": "characters",
       "name": "Black Clover",
       "file": "characters/black-clover.characters.json",

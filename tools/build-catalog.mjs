@@ -30,6 +30,14 @@ for (const f of list('worlds', n => n.endsWith('.world.json'))) {
     items.push({ type: 'world', name, file: `worlds/${f}`, description: description || 'A world type: the rules of a fight.' });
 }
 
+// Whole worlds: people, and the rules switched on (a System)
+for (const f of list('worlds', n => n.endsWith('_system.json'))) {
+    const d = json(`worlds/${f}`);
+    if (!d.config || !d.metadata?.name) throw new Error(`worlds/${f} is not a world file.`);
+    const n = (d.world?.characters || []).length;
+    items.push({ type: 'system', name: String(d.metadata.name), file: `worlds/${f}`, description: String(d.metadata.description || `A whole world with ${n} characters.`) });
+}
+
 // Character packs
 for (const f of list('characters', n => n.endsWith('.characters.json'))) {
     let count = 0;

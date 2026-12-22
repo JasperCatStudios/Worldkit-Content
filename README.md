@@ -60,7 +60,7 @@ Combat sheets for a cast from each of the built-in worlds. The rules themselves 
 Take one or the other:
 
 - **A characters file** adds the people to the world you have open: Worldkit menu, Characters, **Import characters**. Then pick the matching world type in the Combat tab.
-- **A world file** is a separate world (a System) with the same people, the right rules switched on and nothing else. It leaves your other settings alone, and your open world is kept beside it.
+- **A world file** (Content Kit tab, **Import**, or Import JSON in the list of worlds) is a separate world (a System) with the same people, the right rules switched on and nothing else. It leaves your other settings alone, and your open world is kept beside it.
 
 Things to know:
 
