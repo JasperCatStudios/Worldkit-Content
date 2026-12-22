@@ -21,7 +21,7 @@ Worldkit-Content/
   loras/         (planned) picture styles: small .lora.json files with a link, because the files are too big for git
   animation/     (planned) movement data for making battle figures
   sounds/        sound packs: one folder with a map.json is one pack
-  art/           optional Fire Emblem artwork: house banners, weapon icons and crest icons
+  art/           optional Fire Emblem artwork: house banners
   narrator-cards/ an example narrator card (one card that voices a whole cast) with original names; import it in SillyTavern like any character card
   presets/       SillyTavern Chat Completion presets (a simple "Assistant" preset for use with the modules); import it from the Content Kit under Presets
   workflows/     ComfyUI workflows for the Phone's pictures: selfie workflows and a general one
@@ -76,7 +76,7 @@ Things to know:
 
 ## 4. Artwork (optional)
 
-`art/fire-emblem/` has `banners/` (Ashen Wolves, Black Eagles, Blue Lions, Golden Deer, Knights of Seiros and a neutral one), `weapon-icons/` (axe, sword, lance, bow and the other class icons) and `crests/`. They are presentation only: nothing depends on them, and a world that has none falls back to plain built-in icons. Use them as the faction banners and weapon or crest icons for the Fire Emblem world, or swap in your own.
+`art/fire-emblem/` has `banners/` (Ashen Wolves, Black Eagles, Blue Lions, Golden Deer, Knights of Seiros and a neutral one). They are presentation only: nothing depends on them, and a world that has none falls back to plain built-in icons. Weapon and crest pictures are not included: WorldKit shows its own built-in icons for those, or your own pictures from `data/<your user>/user/images/worldkit-art/fire-emblem/weapon-icons/` and `crests/`.
 
 `art/activities/tea/` is the anime-style Tea Time picture set for the Activities module: `table.webp` (a garden tea table), `tabletop.webp` (a top-down empty tabletop to choose from), `teas/` (eight cups of tea: berry, citrus, flower, herb, spice, apple, black, leaf) and `snacks/` (ten snacks: shortcake, macarons, cookies, tart, scone, honeycake, sandwiches, cheese, pastry, skewer), each cut out so it can be hovered and picked. The Tea Time screen finds them in the installed Content Kit, or in `data/<your user>/user/images/worldkit-art/activities/tea/`, and falls back to plain icons when it finds neither. Generated with fal.ai (Nano Banana 2); generic items only, no characters.
 
@@ -95,7 +95,7 @@ Two workflows for the Phone's picture settings, already set up with the placehol
 | `workflows/selfie-character-sheet-uncensored-minimax-h3.workflow.json` | The same job as the selfie workflow above, on **MiniMax H3 Image**, for people who find the FLUX one too restrictive (in the author's use it would not make a swimsuit photo). Use one selfie workflow at a time. | `%image%` (the character sheet), `%prompt%`, `%seed%` |
 | `workflows/general-text-to-image-moss.workflow.json` | Drawings, places and things, with no character in them. You give a short idea, a prompt helper (Qwen 3.5) writes the long prompt, and MOSS-Image draws it. | `%prompt%` (the idea), `%seed%`, `%width%`, `%height%` |
 
-**To use them:** in the Phone settings, under ComfyUI, press **Load a workflow file** for the slot you want (**Selfie workflow** or **Your own workflow**) and pick the file. It is kept in SillyTavern's own workflow folder, `data/<your user>/user/workflows/`, so you can pick it again from the drop-down, and your phone sees it too. Give each contact a character sheet in their Gallery page for the selfie workflow.
+**To use them:** press **Import** beside one in WorldKit's Content menu. It is saved in your profile's workflow folder, `data/<your user>/user/workflows/`; then pick it from the drop-down in the Phone settings, under ComfyUI. By hand instead: in the Phone settings, under ComfyUI, press **Load a workflow file** for the slot you want (**Selfie workflow** or **Your own workflow**) and pick the file. It is kept in SillyTavern's own workflow folder, `data/<your user>/user/workflows/`, so you can pick it again from the drop-down, and your phone sees it too. Give each contact a character sheet in their Gallery page for the selfie workflow.
 
 Things to know:
 

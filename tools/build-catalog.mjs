@@ -128,7 +128,7 @@ for (const f of list('presets', n => n.endsWith('.preset.json'))) {
 
 // Workflows
 for (const f of list('workflows', n => n.endsWith('.json'))) {
-    items.push({ type: 'workflow', name: titleCase(f.replace('.workflow.json', '')), file: `workflows/${f}`, description: 'A ComfyUI workflow for the Phone. Copy it, then paste it into the Phone\'s ComfyUI workflow box.' });
+    items.push({ type: 'workflow', name: titleCase(f.replace('.workflow.json', '')), file: `workflows/${f}`, description: 'A ComfyUI workflow for the Phone. Import saves it in your profile\'s workflows folder (user/workflows).' });
 }
 
 // LoRAs are too big for a git repository. loras/<name>.lora.json says what one is and where it can be downloaded:
@@ -147,7 +147,7 @@ for (const f of list('animation', n => /\.(json|zip)$/i.test(n))) {
 // Folders under art/, sprites/ and maps/ are not listed here: the Content Kit finds them by itself. The one entry below is
 // for versions of Worldkit that do not.
 if (fs.existsSync(path.join(root, 'art', 'fire-emblem'))) {
-    items.push({ type: 'art', name: 'Fire Emblem artwork', file: 'art/fire-emblem/banners/neutral.png', description: 'House banners, weapon icons and crest icons. Used straight from the download.' });
+    items.push({ type: 'art', name: 'Fire Emblem artwork', file: 'art/fire-emblem/banners/neutral.png', description: 'House banners. Used straight from the download.' });
 }
 
 // Sizes, in bytes, so the extension can show what a download weighs before anyone presses it. An item is its file;

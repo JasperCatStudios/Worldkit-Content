@@ -1114,36 +1114,36 @@
       "type": "workflow",
       "name": "General Text To Image Moss",
       "file": "workflows/general-text-to-image-moss.workflow.json",
-      "description": "A ComfyUI workflow for the Phone. Copy it, then paste it into the Phone's ComfyUI workflow box.",
+      "description": "A ComfyUI workflow for the Phone. Import saves it in your profile's workflows folder (user/workflows).",
       "size": 28558
     },
     {
       "type": "workflow",
       "name": "Selfie Character Sheet Qwen21 Fast",
       "file": "workflows/selfie-character-sheet-qwen21-fast.workflow.json",
-      "description": "A ComfyUI workflow for the Phone. Copy it, then paste it into the Phone's ComfyUI workflow box.",
+      "description": "A ComfyUI workflow for the Phone. Import saves it in your profile's workflows folder (user/workflows).",
       "size": 28923
     },
     {
       "type": "workflow",
       "name": "Selfie Character Sheet Uncensored Minimax H3",
       "file": "workflows/selfie-character-sheet-uncensored-minimax-h3.workflow.json",
-      "description": "A ComfyUI workflow for the Phone. Copy it, then paste it into the Phone's ComfyUI workflow box.",
+      "description": "A ComfyUI workflow for the Phone. Import saves it in your profile's workflows folder (user/workflows).",
       "size": 25537
     },
     {
       "type": "workflow",
       "name": "Selfie Character Sheet",
       "file": "workflows/selfie-character-sheet.workflow.json",
-      "description": "A ComfyUI workflow for the Phone. Copy it, then paste it into the Phone's ComfyUI workflow box.",
+      "description": "A ComfyUI workflow for the Phone. Import saves it in your profile's workflows folder (user/workflows).",
       "size": 25493
     },
     {
       "type": "art",
       "name": "Fire Emblem artwork",
       "file": "art/fire-emblem/banners/neutral.png",
-      "description": "House banners, weapon icons and crest icons. Used straight from the download.",
-      "size": 16213024
+      "description": "House banners. Used straight from the download.",
+      "size": 16085396
     }
   ]
 }
