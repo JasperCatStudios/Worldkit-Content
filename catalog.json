@@ -13,22 +13,43 @@
       "type": "characters",
       "name": "Black Clover",
       "file": "characters/black-clover.characters.json",
-      "description": "10 characters with combat sheets filled in. No portraits or lore.",
-      "size": 25244
+      "description": "50 characters with combat sheets filled in. No portraits or lore.",
+      "size": 97987
     },
     {
       "type": "characters",
       "name": "Bleach Arrancar Arc",
       "file": "characters/bleach-arrancar-arc.characters.json",
-      "description": "15 characters with combat sheets filled in. No portraits or lore.",
-      "size": 33392
+      "description": "109 characters with combat sheets filled in. No portraits or lore.",
+      "size": 219695
     },
     {
       "type": "characters",
-      "name": "Fire Emblem Three Houses",
-      "file": "characters/fire-emblem-three-houses.characters.json",
-      "description": "47 characters with combat sheets filled in. No portraits or lore.",
-      "size": 159301
+      "name": "Bleach Blood War Arc",
+      "file": "characters/bleach-blood-war-arc.characters.json",
+      "description": "111 characters with combat sheets filled in. No portraits or lore.",
+      "size": 225513
+    },
+    {
+      "type": "characters",
+      "name": "Bleach Lost Agent Arc",
+      "file": "characters/bleach-lost-agent-arc.characters.json",
+      "description": "83 characters with combat sheets filled in. No portraits or lore.",
+      "size": 165488
+    },
+    {
+      "type": "characters",
+      "name": "Fire Emblem Three Houses Academy",
+      "file": "characters/fire-emblem-three-houses-academy.characters.json",
+      "description": "49 characters with combat sheets filled in. No portraits or lore.",
+      "size": 81374
+    },
+    {
+      "type": "characters",
+      "name": "Fire Emblem Three Houses War",
+      "file": "characters/fire-emblem-three-houses-war.characters.json",
+      "description": "49 characters with combat sheets filled in. No portraits or lore.",
+      "size": 80675
     },
     {
       "type": "characters",

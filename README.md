@@ -46,19 +46,28 @@ A harbour-town world, made with the **Create a world type** editor (Combat tab, 
 
 ## 2. Franchise cast packs
 
-Combat sheets for a cast from each of the built-in worlds. Import the pack, then pick the matching world type in the Combat tab.
+Combat sheets for a cast from each of the built-in worlds. The rules themselves (Fire Emblem, Bleach, Black Clover) are already in WorldKit, so there is no world type to import: a pack brings the people.
 
-| File | World type | Who |
-| --- | --- | --- |
-| `characters/fire-emblem-three-houses.characters.json` | Fire Emblem | 47 characters across the Houses, the Church, the Ashen Wolves and the Enemy |
-| `characters/bleach-arrancar-arc.characters.json` | Bleach | 15 characters (Soul Society, Vizards, Karakura, Espada) as they stand in the Arrancar arc |
-| `characters/black-clover.characters.json` | Black Clover | 10 Magic Knights, with grimoires and the elemental wheel set |
+| Characters | World file | World type | Who |
+| --- | --- | --- | --- |
+| `characters/fire-emblem-three-houses-academy.characters.json` | `worlds/fire-emblem-three-houses-academy_system.json` | Fire Emblem | 49 people on their official starting stats. Byleth is the protagonist |
+| `characters/fire-emblem-three-houses-war.characters.json` | `worlds/fire-emblem-three-houses-war_system.json` | Fire Emblem | the same 49 on their official maximum stats, for after the timeskip |
+| `characters/bleach-arrancar-arc.characters.json` | `worlds/bleach-arrancar-arc_system.json` | Bleach | 109 people as they stand in the Arrancar arc |
+| `characters/bleach-lost-agent-arc.characters.json` | `worlds/bleach-lost-agent-arc_system.json` | Bleach | 83 people, with Xcution |
+| `characters/bleach-blood-war-arc.characters.json` | `worlds/bleach-blood-war-arc_system.json` | Bleach | 111 people, with the Sternritter |
+| `characters/black-clover.characters.json` | `worlds/black-clover_system.json` | Black Clover | 50 people with grimoires and magic |
+
+Take one or the other:
+
+- **A characters file** adds the people to the world you have open: Worldkit menu, Characters, **Import characters**. Then pick the matching world type in the Combat tab.
+- **A world file** is a separate world (a System) with the same people, the right rules switched on and nothing else. It leaves your other settings alone, and your open world is kept beside it.
 
 Things to know:
 
-- The numbers are one fan's reading of the canon, not official stats. Change anything in the Combat tab roster.
-- The Bleach sheets are converted from nine-stat tables to the eight stats of the Bleach world type (for example Reiatsu is the average of Magic and Resistance). Treat them as a starting point.
-- A pack carries sheets and gear only. There are no portraits and no lore, so add your own.
+- Every sheet has a MOV. There are no portraits and no lore, so add your own.
+- **Fire Emblem** numbers come from Serenes Forest: [base stats](https://serenesforest.net/three-houses/characters/base-stats/), [maximum stats](https://serenesforest.net/three-houses/characters/maximum-stats/) and [skill levels](https://serenesforest.net/three-houses/characters/skill-levels/). The game has none for Rodrigue, Judith, Thales, Solon, Kronya and Cornelia: those six are estimates on the same scale. Classes, levels and skill ranks in the war pack are estimates too, and so are Sothis's skill ranks in both.
+- The Academy pack is on a much lower scale than the war pack. Do not mix them in one fight. WorldKit's own enemy list has a half for each.
+- **Bleach** and **Black Clover** have no official stats. Bleach sheets were set by rank and then tuned by thousands of test fights, so the higher rank usually wins, a close match can go either way, and no faction is hopeless. Change anything in the Combat tab roster.
 
 ## 3. Regex scripts
 

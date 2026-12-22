@@ -1,0 +1,5562 @@
+{
+ "version": "2.1.0",
+ "metadata": {
+  "name": "Black Clover",
+  "description": "50 characters with combat sheets and the Black Clover rules switched on. No portraits, no lorebook.",
+  "author": "WorldKit"
+ },
+ "config": {
+  "combat": {
+   "enabled": true,
+   "activeType": "bc",
+   "reviewGrowth": true,
+   "playDifficulty": "",
+   "playStakes": "",
+   "trackerMap": {
+    "health": "",
+    "condition": ""
+   },
+   "migrations": []
+  },
+  "categories": [
+   "Azure Deer",
+   "Black Bulls",
+   "Blue Rose",
+   "Clover Kingdom",
+   "Coral Peacocks",
+   "Crimson Lion Kings",
+   "Diamond Kingdom",
+   "Elves",
+   "Golden Dawn",
+   "Green Mantis",
+   "Heart Kingdom",
+   "Purple Orcas",
+   "Silver Eagles"
+  ],
+  "statusTracker": {}
+ },
+ "world": {
+  "characters": [
+   {
+    "id": "d8a97bf7-6333-5ef2-ade0-fb1c31477837",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Yami",
+    "color": "#6B7D3E",
+    "category": "Black Bulls",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Yami Sukehiro",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 98,
+        "str": 96,
+        "dex": 82,
+        "mag": 90,
+        "spd": 88,
+        "lck": 55,
+        "cha": 70,
+        "def": 90,
+        "res": 84,
+        "mov": 3
+       },
+       "meta": {
+        "affinity": "Dark Magic",
+        "grade": "S",
+        "level": 45
+       },
+       "profs": {
+        "mana_control": {
+         "rank": "A",
+         "xp": 0
+        },
+        "mana_sensory": {
+         "rank": "S",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "S",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Black Katana",
+        "prof": "hand_to_hand",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "dark_minor",
+        "dark_mid",
+        "ki_strike",
+        "crushing_blow",
+        "ki_sense"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Black Katana",
+          "kind": "sword",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         },
+         {
+          "id": "g2",
+          "name": "Three-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "tempered_three",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": "g2"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "901a9fc7-0240-54ac-acbb-d0004a566c62",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Nacht",
+    "color": "#8A6BBE",
+    "category": "Black Bulls",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Nacht Faust",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 80,
+        "str": 70,
+        "dex": 94,
+        "mag": 92,
+        "spd": 95,
+        "lck": 20,
+        "cha": 72,
+        "def": 60,
+        "res": 88,
+        "mov": 3
+       },
+       "meta": {
+        "grade": "A",
+        "affinity": "Dark Magic",
+        "level": 36
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "A",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "A",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "B",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "A",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "B",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "dark_minor",
+        "dark_mid",
+        "dark_major",
+        "mana_zone",
+        "mana_sensing"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Four-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "four_leaf",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "ac3f3289-cf99-50a7-8ec8-08325095a450",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Zora",
+    "color": "#A05AA6",
+    "category": "Black Bulls",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Zora Ideale",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 70,
+        "str": 60,
+        "dex": 95,
+        "mag": 78,
+        "spd": 82,
+        "lck": 62,
+        "cha": 45,
+        "def": 58,
+        "res": 88,
+        "mov": 3
+       },
+       "meta": {
+        "grade": "B",
+        "affinity": "Other (GM-ruled)",
+        "level": 26
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "C",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "A",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "B",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "B",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "counter_spell",
+        "forged_arms",
+        "mana_skin",
+        "mana_sensing",
+        "mana_surge"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Tempered Three-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "tempered_three",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "086804c9-4d42-582a-89cb-eb4da4a6f4c9",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Yuno",
+    "color": "#3C9B92",
+    "category": "Golden Dawn",
+    "imageFit": "",
+    "aliases": [],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 75,
+        "str": 50,
+        "dex": 88,
+        "mag": 96,
+        "spd": 94,
+        "lck": 90,
+        "cha": 85,
+        "def": 55,
+        "res": 90,
+        "mov": 4
+       },
+       "meta": {
+        "grade": "A",
+        "affinity": "Wind Magic",
+        "level": 30
+       },
+       "profs": {
+        "mana_control": {
+         "rank": "S",
+         "xp": 0
+        },
+        "mana_sensory": {
+         "rank": "S",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "B",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "B",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "wind_minor",
+        "wind_mid",
+        "wind_major",
+        "spirit_dive",
+        "mana_sensing"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Four-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "awakened_four",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "6c983401-db28-5b18-94a1-dd45ac29deb6",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Fuegoleon",
+    "color": "#C65A32",
+    "category": "Crimson Lion Kings",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Fuegoleon Vermillion",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 88,
+        "str": 78,
+        "dex": 80,
+        "mag": 95,
+        "spd": 84,
+        "lck": 65,
+        "cha": 92,
+        "def": 78,
+        "res": 94,
+        "mov": 3
+       },
+       "meta": {
+        "grade": "A",
+        "affinity": "Fire Magic",
+        "level": 38
+       },
+       "profs": {
+        "mana_control": {
+         "rank": "S",
+         "xp": 0
+        },
+        "mana_sensory": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "B",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "fire_minor",
+        "fire_mid",
+        "fire_major",
+        "elemental_barrier",
+        "squad_tactics"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Four-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "four_leaf",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "6e595c1f-3165-50c2-9be1-60d948b3c147",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Gadjah",
+    "color": "#4F9A72",
+    "category": "Heart Kingdom",
+    "imageFit": "",
+    "aliases": [],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 85,
+        "str": 78,
+        "dex": 92,
+        "mag": 90,
+        "spd": 97,
+        "lck": 60,
+        "cha": 80,
+        "def": 70,
+        "res": 88,
+        "mov": 4
+       },
+       "meta": {
+        "grade": "S",
+        "affinity": "Lightning Magic",
+        "level": 48
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "A",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "S",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "A",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "A",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "lightning_minor",
+        "lightning_mid",
+        "lightning_major",
+        "mana_zone",
+        "spirit_dive"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Four-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "four_leaf",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "a4faf495-0918-5d17-a1ae-c336cd654176",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "King Augustus",
+    "color": "#557AA3",
+    "category": "Clover Kingdom",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Augustus Kira Clover XIII",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 30,
+        "str": 15,
+        "dex": 30,
+        "mag": 50,
+        "spd": 30,
+        "lck": 70,
+        "cha": 80,
+        "def": 25,
+        "res": 40,
+        "mov": 2
+       },
+       "meta": {
+        "grade": "E",
+        "affinity": "Light Magic",
+        "level": 5
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "E",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "D",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "E",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "E",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "E",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "light_minor",
+        "mana_skin"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Three-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "three_leaf",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "67d3415a-0d28-520e-b1e5-d5ef744c5404",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Lolopechka",
+    "color": "#9A68B5",
+    "category": "Heart Kingdom",
+    "imageFit": "",
+    "aliases": [],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 60,
+        "str": 15,
+        "dex": 40,
+        "mag": 99,
+        "spd": 70,
+        "lck": 50,
+        "cha": 95,
+        "def": 30,
+        "res": 98,
+        "mov": 3
+       },
+       "meta": {
+        "grade": "S",
+        "affinity": "Water Magic",
+        "level": 50
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "S",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "S",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "E",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "E",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "S",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "water_minor",
+        "water_mid",
+        "water_major",
+        "mana_zone",
+        "mana_sensing"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Awakened Four-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "awakened_four",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "b3403152-b7da-5acb-9763-49e30278ab6a",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Damnatio",
+    "color": "#77783F",
+    "category": "Clover Kingdom",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Damnatio Kira",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 68,
+        "str": 40,
+        "dex": 70,
+        "mag": 94,
+        "spd": 78,
+        "lck": 50,
+        "cha": 65,
+        "def": 55,
+        "res": 98,
+        "mov": 3
+       },
+       "meta": {
+        "grade": "S",
+        "affinity": "Other (GM-ruled)",
+        "level": 44
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "S",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "S",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "C",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "C",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "B",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "barrier_dome",
+        "mana_zone",
+        "counter_spell",
+        "mana_sensing",
+        "mana_skin"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Four-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "four_leaf",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "3965ee4c-451a-5d1e-accd-59a3a00878ce",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Patolli",
+    "color": "#5D7FA8",
+    "category": "Elves",
+    "imageFit": "",
+    "aliases": [],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 80,
+        "str": 50,
+        "dex": 90,
+        "mag": 98,
+        "spd": 100,
+        "lck": 30,
+        "cha": 85,
+        "def": 60,
+        "res": 94,
+        "mov": 3
+       },
+       "meta": {
+        "grade": "S",
+        "affinity": "Light Magic",
+        "level": 60
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "S",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "S",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "A",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "B",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "light_minor",
+        "light_mid",
+        "light_major",
+        "ultimate_magic",
+        "mana_sensing"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Awakened Four-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "awakened_four",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "5c63c48d-b990-53b9-a6b3-b940612732f3",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Rhya",
+    "color": "#B06A58",
+    "category": "Elves",
+    "imageFit": "",
+    "aliases": [],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 78,
+        "str": 55,
+        "dex": 95,
+        "mag": 95,
+        "spd": 88,
+        "lck": 70,
+        "cha": 80,
+        "def": 58,
+        "res": 90,
+        "mov": 3
+       },
+       "meta": {
+        "grade": "S",
+        "affinity": "Other (GM-ruled)",
+        "level": 56
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "S",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "S",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "A",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "B",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "B",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "ultimate_magic",
+        "mana_zone",
+        "spatial_portal",
+        "recovery_magic",
+        "counter_spell"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Awakened Four-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "awakened_four",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "d0c93d00-75ab-5397-a9cf-fa00622bff04",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Mars",
+    "color": "#9B5545",
+    "category": "Diamond Kingdom",
+    "imageFit": "",
+    "aliases": [],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 92,
+        "str": 84,
+        "dex": 68,
+        "mag": 90,
+        "spd": 70,
+        "lck": 50,
+        "cha": 62,
+        "def": 96,
+        "res": 88,
+        "mov": 3
+       },
+       "meta": {
+        "grade": "A",
+        "affinity": "Earth Magic",
+        "level": 40
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "B",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "A",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "A",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "S",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "A",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "earth_minor",
+        "earth_mid",
+        "earth_major",
+        "forged_arms",
+        "reinforced_guard"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Four-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "four_leaf",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "bf4d0ab8-fc5a-5957-a623-3e1c683353d5",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Fana",
+    "color": "#C45A68",
+    "category": "Diamond Kingdom",
+    "imageFit": "",
+    "aliases": [],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 68,
+        "str": 40,
+        "dex": 78,
+        "mag": 94,
+        "spd": 86,
+        "lck": 45,
+        "cha": 80,
+        "def": 45,
+        "res": 90,
+        "mov": 3
+       },
+       "meta": {
+        "grade": "A",
+        "affinity": "Fire Magic",
+        "level": 34
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "B",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "S",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "C",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "D",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "B",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "fire_minor",
+        "fire_mid",
+        "fire_major",
+        "recovery_magic",
+        "mana_surge"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Four-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "four_leaf",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "0a014ee5-a3db-5b9e-94c7-14fb7ee8c8c1",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Asta",
+    "color": "#252B35",
+    "category": "Black Bulls",
+    "imageFit": "",
+    "aliases": [],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 95,
+        "str": 98,
+        "dex": 85,
+        "mag": 0,
+        "spd": 92,
+        "lck": 40,
+        "cha": 78,
+        "def": 88,
+        "res": 100,
+        "mov": 3
+       },
+       "meta": {
+        "grade": "A",
+        "affinity": "Anti-Magic",
+        "level": 30
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "C",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "S",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "B",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Demon-Slayer Sword",
+        "prof": "hand_to_hand",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "black_meteorite",
+        "black_divider",
+        "anti_magic_deflect",
+        "ki_sense",
+        "last_stand"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Demon-Slayer Sword",
+          "kind": "anti_magic_blade",
+          "tier": "relic",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         },
+         {
+          "id": "g2",
+          "name": "Five-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "five_leaf",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": "g2"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "553bece7-abc3-5604-9343-856883e2dd40",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Noelle",
+    "color": "#397DB5",
+    "category": "Black Bulls",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Noelle Silva",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 72,
+        "str": 35,
+        "dex": 74,
+        "mag": 96,
+        "spd": 85,
+        "lck": 60,
+        "cha": 88,
+        "def": 50,
+        "res": 92,
+        "mov": 3
+       },
+       "meta": {
+        "grade": "B",
+        "affinity": "Water Magic",
+        "level": 22
+       },
+       "profs": {
+        "mana_control": {
+         "rank": "A",
+         "xp": 0
+        },
+        "mana_sensory": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "D",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "water_minor",
+        "water_mid",
+        "water_major",
+        "mana_skin",
+        "mana_surge"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Three-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "tempered_three",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "cd641d92-05c1-5b3b-9185-78ed8459f0fa",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Magna",
+    "color": "#C75A32",
+    "category": "Black Bulls",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Magna Swing",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 78,
+        "str": 72,
+        "dex": 88,
+        "mag": 45,
+        "spd": 82,
+        "lck": 50,
+        "cha": 68,
+        "def": 65,
+        "res": 60,
+        "mov": 3
+       },
+       "meta": {
+        "grade": "C",
+        "affinity": "Fire Magic",
+        "level": 18
+       },
+       "profs": {
+        "mana_control": {
+         "rank": "C",
+         "xp": 0
+        },
+        "mana_sensory": {
+         "rank": "D",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "B",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "fire_minor",
+        "fire_mid",
+        "reinforced_strike",
+        "mana_surge"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Three-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "three_leaf",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "2fbe09af-b13c-5696-95f3-e07934eb8d2b",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Luck",
+    "color": "#D0A52A",
+    "category": "Black Bulls",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Luck Voltia",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 70,
+        "str": 65,
+        "dex": 92,
+        "mag": 88,
+        "spd": 98,
+        "lck": 77,
+        "cha": 70,
+        "def": 48,
+        "res": 80,
+        "mov": 4
+       },
+       "meta": {
+        "grade": "B",
+        "affinity": "Lightning Magic",
+        "level": 24
+       },
+       "profs": {
+        "mana_control": {
+         "rank": "B",
+         "xp": 0
+        },
+        "mana_sensory": {
+         "rank": "B",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "A",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "lightning_minor",
+        "lightning_mid",
+        "lightning_major",
+        "mana_surge",
+        "last_stand"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Three-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "three_leaf",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "f0b667a1-10d3-585c-83e2-101058048796",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Finral",
+    "color": "#6B8FC1",
+    "category": "Black Bulls",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Finral Roulacase",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 60,
+        "str": 30,
+        "dex": 92,
+        "mag": 78,
+        "spd": 95,
+        "lck": 50,
+        "cha": 82,
+        "def": 40,
+        "res": 75,
+        "mov": 4
+       },
+       "meta": {
+        "grade": "B",
+        "affinity": "Spatial Magic",
+        "level": 24
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "B",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "B",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "C",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "B",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "B",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "spatial_portal",
+        "mana_skin",
+        "counter_spell",
+        "mana_sensing",
+        "squad_tactics"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Tempered Three-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "tempered_three",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "fb752614-a53b-5516-bf1f-73ea12ad75d5",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Mereoleona",
+    "color": "#B7352C",
+    "category": "Clover Kingdom",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Mereoleona Vermillion",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 96,
+        "str": 95,
+        "dex": 88,
+        "mag": 94,
+        "spd": 95,
+        "lck": 50,
+        "cha": 75,
+        "def": 82,
+        "res": 90,
+        "mov": 3
+       },
+       "meta": {
+        "grade": "S",
+        "affinity": "Fire Magic",
+        "level": 50
+       },
+       "profs": {
+        "mana_control": {
+         "rank": "S",
+         "xp": 0
+        },
+        "mana_sensory": {
+         "rank": "A",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "S",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "S",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "B",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "fire_minor",
+        "fire_mid",
+        "fire_major",
+        "full_body_reinforcement",
+        "ki_strike"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Four-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "four_leaf",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "798bf3d5-9c63-5c61-b18c-5e81d799a245",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Charlotte",
+    "color": "#477A9E",
+    "category": "Blue Rose",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Charlotte Roselei",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 78,
+        "str": 62,
+        "dex": 88,
+        "mag": 91,
+        "spd": 84,
+        "lck": 50,
+        "cha": 85,
+        "def": 70,
+        "res": 89,
+        "mov": 3
+       },
+       "meta": {
+        "grade": "B",
+        "affinity": "Plant Magic",
+        "level": 28
+       },
+       "profs": {
+        "mana_control": {
+         "rank": "A",
+         "xp": 0
+        },
+        "mana_sensory": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "D",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "B",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "plant_minor",
+        "plant_mid",
+        "plant_major",
+        "mana_skin",
+        "combination_magic"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Three-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "tempered_three",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "b588aad8-2fca-5a0e-93c3-264664f0560e",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Julius",
+    "color": "#8065B5",
+    "category": "Clover Kingdom",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Julius Novachrono",
+      "isRegex": false
+     },
+     {
+      "pattern": "The wizard king",
+      "isRegex": false
+     },
+     {
+      "pattern": "wizard king",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 40,
+        "str": 20,
+        "dex": 60,
+        "mag": 99,
+        "spd": 95,
+        "lck": 70,
+        "cha": 90,
+        "def": 30,
+        "res": 90,
+        "mov": 3
+       },
+       "meta": {
+        "grade": "S",
+        "affinity": "Time Magic",
+        "level": 70
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "S",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "S",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "A",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "B",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "S",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "time_stasis",
+        "mana_zone",
+        "ultimate_magic",
+        "mana_sensing",
+        "counter_spell"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Awakened Four-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "awakened_four",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "4bc79801-8f7b-539e-b902-a6469962371a",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Charmy",
+    "color": "#9C6B3E",
+    "category": "Black Bulls",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Charmy Pappitson",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 80,
+        "str": 40,
+        "dex": 70,
+        "mag": 95,
+        "spd": 72,
+        "lck": 90,
+        "cha": 75,
+        "def": 55,
+        "res": 94,
+        "mov": 3
+       },
+       "meta": {
+        "grade": "B",
+        "affinity": "Other (GM-ruled)",
+        "level": 26
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "C",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "A",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "D",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "D",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "guardian_construct",
+        "elemental_barrier",
+        "mana_regeneration",
+        "mana_surge",
+        "squad_tactics"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Tempered Three-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "tempered_three",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "9cfdd332-c14e-5d79-b412-5b58d9f46dbd",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Vanessa",
+    "color": "#A64F7A",
+    "category": "Black Bulls",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Vanessa Enoteca",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 65,
+        "str": 40,
+        "dex": 88,
+        "mag": 91,
+        "spd": 82,
+        "lck": 100,
+        "cha": 94,
+        "def": 45,
+        "res": 88,
+        "mov": 3
+       },
+       "meta": {
+        "grade": "B",
+        "affinity": "Other (GM-ruled)",
+        "level": 28
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "A",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "A",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "C",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "C",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "elemental_barrier",
+        "barrier_dome",
+        "counter_spell",
+        "mana_sensing",
+        "squad_tactics"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Tempered Three-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "tempered_three",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "29b8497e-4d32-5ac2-af15-d1b9b6d7a4d8",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Gauche",
+    "color": "#A89B72",
+    "category": "Black Bulls",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Gauche Adlai",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 70,
+        "str": 55,
+        "dex": 80,
+        "mag": 85,
+        "spd": 84,
+        "lck": 45,
+        "cha": 40,
+        "def": 62,
+        "res": 78,
+        "mov": 3
+       },
+       "meta": {
+        "grade": "B",
+        "affinity": "Illusion Magic",
+        "level": 24
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "B",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "A",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "C",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "D",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "illusion_minor",
+        "illusion_mid",
+        "elemental_barrier",
+        "mana_surge",
+        "counter_spell"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Tempered Three-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "tempered_three",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "799ff0b0-9faa-5608-913c-af1490911069",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Gordon",
+    "color": "#655A86",
+    "category": "Black Bulls",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Gordon Agrippa",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 68,
+        "str": 40,
+        "dex": 65,
+        "mag": 88,
+        "spd": 70,
+        "lck": 50,
+        "cha": 35,
+        "def": 52,
+        "res": 95,
+        "mov": 3
+       },
+       "meta": {
+        "grade": "C",
+        "affinity": "Other (GM-ruled)",
+        "level": 18
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "C",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "B",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "D",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "E",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "B",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "healing_mend",
+        "mana_skin",
+        "elemental_barrier",
+        "mana_sensing",
+        "squad_tactics"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Three-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "three_leaf",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "99227a02-39ef-5467-ba29-f12b5f0ea95b",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Secre",
+    "color": "#c0736a",
+    "category": "Black Bulls",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Secre Swallowtail",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 55,
+        "str": 25,
+        "dex": 88,
+        "mag": 88,
+        "spd": 82,
+        "lck": 70,
+        "cha": 68,
+        "def": 45,
+        "res": 95,
+        "mov": 3
+       },
+       "meta": {
+        "grade": "B",
+        "affinity": "Sealing Magic",
+        "level": 26
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "A",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "B",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "C",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "D",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "elemental_barrier",
+        "barrier_dome",
+        "mana_skin",
+        "mana_sensing",
+        "squad_tactics"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Tempered Three-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "tempered_three",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "1e452fe7-24c7-5c30-8825-e52b9ce77488",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Grey",
+    "color": "#8B7A72",
+    "category": "Black Bulls",
+    "imageFit": "",
+    "aliases": [],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 60,
+        "str": 30,
+        "dex": 70,
+        "mag": 92,
+        "spd": 65,
+        "lck": 58,
+        "cha": 65,
+        "def": 40,
+        "res": 85,
+        "mov": 2
+       },
+       "meta": {
+        "grade": "C",
+        "affinity": "Other (GM-ruled)",
+        "level": 20
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "C",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "A",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "D",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "E",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "B",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "forged_arms",
+        "guardian_construct",
+        "mana_skin",
+        "healing_mend",
+        "squad_tactics"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Tempered Three-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "tempered_three",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "13a4cd1c-e248-5952-93a9-07d0919d3166",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Langris",
+    "color": "#536FA3",
+    "category": "Golden Dawn",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Langris Vaude",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 68,
+        "str": 40,
+        "dex": 82,
+        "mag": 92,
+        "spd": 89,
+        "lck": 45,
+        "cha": 65,
+        "def": 48,
+        "res": 88,
+        "mov": 4
+       },
+       "meta": {
+        "grade": "A",
+        "affinity": "Spatial Magic",
+        "level": 32
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "A",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "A",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "B",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "B",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "D",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "spatial_portal",
+        "mana_zone",
+        "mana_surge",
+        "counter_spell",
+        "mana_skin"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Tempered Three-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "tempered_three",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "d4cc9f6b-d57f-546e-b6e2-81b84f1f49dd",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "William",
+    "color": "#628B55",
+    "category": "Golden Dawn",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "William Vangeance",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 80,
+        "str": 45,
+        "dex": 78,
+        "mag": 95,
+        "spd": 75,
+        "lck": 50,
+        "cha": 92,
+        "def": 60,
+        "res": 94,
+        "mov": 3
+       },
+       "meta": {
+        "grade": "A",
+        "affinity": "Plant Magic",
+        "level": 34
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "A",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "S",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "C",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "C",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "plant_minor",
+        "plant_mid",
+        "plant_major",
+        "elemental_barrier",
+        "recovery_magic"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Four-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "four_leaf",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "1af0e0f3-2f6e-5365-bf90-be6605e95739",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Nebra",
+    "color": "#8B6A9F",
+    "category": "Silver Eagles",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Nebra Silva",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 60,
+        "str": 30,
+        "dex": 82,
+        "mag": 85,
+        "spd": 86,
+        "lck": 55,
+        "cha": 70,
+        "def": 42,
+        "res": 80,
+        "mov": 3
+       },
+       "meta": {
+        "grade": "C",
+        "affinity": "Water Magic",
+        "level": 22
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "B",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "B",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "D",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "D",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "water_minor",
+        "water_mid",
+        "mana_skin",
+        "counter_spell",
+        "mana_sensing"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Three-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "three_leaf",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "08f5c788-72d0-5838-84c8-f34ee2de4b00",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Solid",
+    "color": "#557A8C",
+    "category": "Silver Eagles",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Solid Silva",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 68,
+        "str": 48,
+        "dex": 70,
+        "mag": 88,
+        "spd": 80,
+        "lck": 45,
+        "cha": 65,
+        "def": 55,
+        "res": 78,
+        "mov": 3
+       },
+       "meta": {
+        "grade": "C",
+        "affinity": "Water Magic",
+        "level": 20
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "C",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "B",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "D",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "C",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "water_minor",
+        "water_mid",
+        "water_major",
+        "mana_skin",
+        "mana_surge"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Three-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "three_leaf",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "54548c75-b266-585a-aae0-4a25bba6493b",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Jack",
+    "color": "#68752F",
+    "category": "Green Mantis",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Jack the ripper",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 85,
+        "str": 78,
+        "dex": 94,
+        "mag": 88,
+        "spd": 96,
+        "lck": 50,
+        "cha": 32,
+        "def": 65,
+        "res": 80,
+        "mov": 3
+       },
+       "meta": {
+        "grade": "A",
+        "affinity": "Other (GM-ruled)",
+        "level": 36
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "A",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "A",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "A",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "S",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "crushing_blow",
+        "ki_strike",
+        "full_body_reinforcement",
+        "mana_zone",
+        "surpassing_limits"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Four-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "four_leaf",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "f9d3bcd0-9129-54eb-824c-2d61e78a2392",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Sekke Bronzazza",
+    "color": "#90753A",
+    "category": "Green Mantis",
+    "imageFit": "",
+    "aliases": [],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 55,
+        "str": 48,
+        "dex": 60,
+        "mag": 58,
+        "spd": 70,
+        "lck": 88,
+        "cha": 65,
+        "def": 74,
+        "res": 62,
+        "mov": 3
+       },
+       "meta": {
+        "grade": "D",
+        "affinity": "Earth Magic",
+        "level": 8
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "D",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "D",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "C",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "D",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "D",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "earth_minor",
+        "forged_arms",
+        "mana_skin",
+        "mana_surge"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Three-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "three_leaf",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "facd368f-72b9-5cb5-89f9-ef68584105e3",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Rill",
+    "color": "#4D9B9B",
+    "category": "Azure Deer",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Rill Boismortier",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 70,
+        "str": 40,
+        "dex": 88,
+        "mag": 95,
+        "spd": 82,
+        "lck": 75,
+        "cha": 80,
+        "def": 55,
+        "res": 90,
+        "mov": 3
+       },
+       "meta": {
+        "grade": "A",
+        "affinity": "Other (GM-ruled)",
+        "level": 32
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "A",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "S",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "B",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "S",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "C",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "forged_arms",
+        "guardian_construct",
+        "elemental_barrier",
+        "mana_surge",
+        "mana_sensing"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Four-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "four_leaf",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "459185d3-a86b-525c-8fa3-db2c5863be6a",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Puli",
+    "color": "#B06D8C",
+    "category": "Blue Rose",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Puli Angel",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 64,
+        "str": 40,
+        "dex": 82,
+        "mag": 80,
+        "spd": 95,
+        "lck": 70,
+        "cha": 90,
+        "def": 45,
+        "res": 78,
+        "mov": 4
+       },
+       "meta": {
+        "grade": "C",
+        "affinity": "Wind Magic",
+        "level": 22
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "B",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "B",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "D",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "C",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "wind_minor",
+        "wind_mid",
+        "mana_skin",
+        "mana_sensing",
+        "squad_tactics"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Three-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "three_leaf",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "cc621841-3616-5836-bad4-b996efd1851f",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Dorothy",
+    "color": "#8A579C",
+    "category": "Coral Peacocks",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Dorothy Unsworth",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 60,
+        "str": 20,
+        "dex": 70,
+        "mag": 98,
+        "spd": 75,
+        "lck": 85,
+        "cha": 72,
+        "def": 40,
+        "res": 95,
+        "mov": 3
+       },
+       "meta": {
+        "grade": "A",
+        "affinity": "Illusion Magic",
+        "level": 32
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "A",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "S",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "D",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "S",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "E",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "illusion_minor",
+        "illusion_mid",
+        "illusion_major",
+        "spirit_dive",
+        "elemental_barrier"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Four-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "four_leaf",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "2ce5e62a-ca55-52e2-9179-deba7ef556a2",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Kirsch",
+    "color": "#C05B86",
+    "category": "Coral Peacocks",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Kirsch Vermillion",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 70,
+        "str": 48,
+        "dex": 88,
+        "mag": 90,
+        "spd": 82,
+        "lck": 65,
+        "cha": 95,
+        "def": 55,
+        "res": 86,
+        "mov": 3
+       },
+       "meta": {
+        "grade": "B",
+        "affinity": "Plant Magic",
+        "level": 26
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "B",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "A",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "C",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "C",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "plant_minor",
+        "plant_mid",
+        "mana_skin",
+        "mana_sensing",
+        "squad_tactics"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Tempered Three-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "tempered_three",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "c717df0c-05ca-51c0-a2fc-e7c3484b44f9",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Kaiser",
+    "color": "#626B82",
+    "category": "Purple Orcas",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Kaiser Granvorka",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 85,
+        "str": 60,
+        "dex": 45,
+        "mag": 88,
+        "spd": 40,
+        "lck": 50,
+        "cha": 68,
+        "def": 96,
+        "res": 98,
+        "mov": 2
+       },
+       "meta": {
+        "grade": "A",
+        "affinity": "Other (GM-ruled)",
+        "level": 32
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "C",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "A",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "A",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "B",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "B",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "barrier_dome",
+        "elemental_barrier",
+        "reinforced_guard",
+        "mana_skin",
+        "mana_surge"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Tempered Three-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "tempered_three",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "bebc50cf-9302-58bb-bc40-026e9e07357b",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Owen",
+    "color": "#557C82",
+    "category": "Clover Kingdom",
+    "imageFit": "",
+    "aliases": [],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 60,
+        "str": 40,
+        "dex": 85,
+        "mag": 88,
+        "spd": 68,
+        "lck": 58,
+        "cha": 65,
+        "def": 50,
+        "res": 86,
+        "mov": 2
+       },
+       "meta": {
+        "grade": "B",
+        "affinity": "Water Magic",
+        "level": 26
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "B",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "A",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "D",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "E",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "water_minor",
+        "water_mid",
+        "recovery_magic",
+        "restoration",
+        "mana_regeneration"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Tempered Three-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "tempered_three",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "7720c10b-87c7-5771-90f9-0aa94cd68412",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Theresa",
+    "color": "#A94B42",
+    "category": "Clover Kingdom",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Theresa Rapual",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 55,
+        "str": 50,
+        "dex": 55,
+        "mag": 80,
+        "spd": 50,
+        "lck": 50,
+        "cha": 70,
+        "def": 55,
+        "res": 75,
+        "mov": 2
+       },
+       "meta": {
+        "grade": "B",
+        "affinity": "Fire Magic & Healing Magic",
+        "level": 24
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "A",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "B",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "C",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "B",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "fire_minor",
+        "fire_mid",
+        "recovery_magic",
+        "mana_sensing",
+        "mana_skin"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Tempered Three-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "tempered_three",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "1b5d0379-3c33-550f-9e21-adcb5367ef04",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Randall",
+    "color": "#77613C",
+    "category": "Crimson Lion Kings",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Randall Luftair",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 78,
+        "str": 62,
+        "dex": 78,
+        "mag": 82,
+        "spd": 76,
+        "lck": 50,
+        "cha": 68,
+        "def": 66,
+        "res": 78,
+        "mov": 4
+       },
+       "meta": {
+        "grade": "B",
+        "affinity": "Wind Magic",
+        "level": 26
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "B",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "B",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "B",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "B",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "B",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "wind_minor",
+        "wind_mid",
+        "mana_skin",
+        "elemental_barrier",
+        "mana_sensing"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Tempered Three-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "tempered_three",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "680aaa56-95f3-549c-9676-5d82ee227775",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Nozel",
+    "color": "#8E5870",
+    "category": "Silver Eagles",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Nozel Silva",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 84,
+        "str": 52,
+        "dex": 88,
+        "mag": 94,
+        "spd": 90,
+        "lck": 50,
+        "cha": 76,
+        "def": 78,
+        "res": 91,
+        "mov": 3
+       },
+       "meta": {
+        "grade": "S",
+        "affinity": "Water Magic",
+        "level": 40
+       },
+       "profs": {
+        "mana_control": {
+         "rank": "S",
+         "xp": 0
+        },
+        "mana_sensory": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "C",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "B",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "water_minor",
+        "water_mid",
+        "water_major",
+        "elemental_barrier",
+        "mana_skin"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Four-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "four_leaf",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "6bf2ebe2-0943-5cc2-9f23-8ebee9b3ae34",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Leopold",
+    "color": "#B47A32",
+    "category": "Crimson Lion Kings",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Leopold Vermillion",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 75,
+        "str": 68,
+        "dex": 72,
+        "mag": 86,
+        "spd": 80,
+        "lck": 58,
+        "cha": 82,
+        "def": 60,
+        "res": 82,
+        "mov": 3
+       },
+       "meta": {
+        "grade": "B",
+        "affinity": "Fire Magic",
+        "level": 24
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "C",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "B",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "B",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "B",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "fire_minor",
+        "fire_mid",
+        "reinforced_strike",
+        "mana_surge",
+        "surpassing_limits"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Tempered Three-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "tempered_three",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "19044773-8c9f-5465-a6e4-3b186d488fef",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Henry",
+    "color": "#795B66",
+    "category": "Black Bulls",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Henry Legolant",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 20,
+        "str": 10,
+        "dex": 65,
+        "mag": 95,
+        "spd": 40,
+        "lck": 50,
+        "cha": 75,
+        "def": 30,
+        "res": 98,
+        "mov": 2
+       },
+       "meta": {
+        "grade": "B",
+        "affinity": "Other (GM-ruled)",
+        "level": 24
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "B",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "A",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "E",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "E",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "guardian_construct",
+        "forged_arms",
+        "barrier_dome",
+        "elemental_barrier",
+        "squad_tactics"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Tempered Three-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "tempered_three",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "f1ddea7d-b0c9-5675-925e-2fd09dbc080b",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Klaus",
+    "color": "#706B58",
+    "category": "Golden Dawn",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Klaus Lunettes",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 80,
+        "str": 68,
+        "dex": 76,
+        "mag": 82,
+        "spd": 65,
+        "lck": 50,
+        "cha": 60,
+        "def": 92,
+        "res": 85,
+        "mov": 2
+       },
+       "meta": {
+        "grade": "B",
+        "affinity": "Earth Magic",
+        "level": 26
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "B",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "B",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "B",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "C",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "earth_minor",
+        "earth_mid",
+        "forged_arms",
+        "barrier_dome",
+        "squad_tactics"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Tempered Three-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "tempered_three",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "6eff22d7-98bf-599f-9ba4-e1f0ace8558f",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Mimosa",
+    "color": "#C68A3A",
+    "category": "Golden Dawn",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Mimosa Vermillion",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 65,
+        "str": 30,
+        "dex": 88,
+        "mag": 95,
+        "spd": 70,
+        "lck": 75,
+        "cha": 92,
+        "def": 45,
+        "res": 90,
+        "mov": 3
+       },
+       "meta": {
+        "grade": "B",
+        "affinity": "Plant Magic",
+        "level": 26
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "A",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "A",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "D",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "E",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "plant_minor",
+        "plant_mid",
+        "recovery_magic",
+        "restoration",
+        "squad_tactics"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Tempered Three-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "tempered_three",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "97381b54-4b28-514b-8649-bbdb7c8666c2",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Sol",
+    "color": "#7A633E",
+    "category": "Blue Rose",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Sol Marron",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 85,
+        "str": 78,
+        "dex": 65,
+        "mag": 74,
+        "spd": 60,
+        "lck": 55,
+        "cha": 68,
+        "def": 92,
+        "res": 72,
+        "mov": 2
+       },
+       "meta": {
+        "grade": "B",
+        "affinity": "Earth Magic",
+        "level": 26
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "C",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "B",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "A",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "B",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "B",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "earth_minor",
+        "earth_mid",
+        "earth_major",
+        "mana_skin",
+        "reinforced_guard"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Tempered Three-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "tempered_three",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "275210a7-aaf7-5471-bea2-db130eef6040",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Marx",
+    "color": "#697A54",
+    "category": "Clover Kingdom",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Marx Francois",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 55,
+        "str": 30,
+        "dex": 78,
+        "mag": 80,
+        "spd": 72,
+        "lck": 52,
+        "cha": 60,
+        "def": 45,
+        "res": 75,
+        "mov": 3
+       },
+       "meta": {
+        "grade": "C",
+        "affinity": "Other (GM-ruled)",
+        "level": 18
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "A",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "B",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "E",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "E",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "mana_skin",
+        "elemental_barrier",
+        "mana_sensing",
+        "squad_tactics"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Three-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "three_leaf",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "03c91394-5388-59ec-b141-2c817fa1c73c",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Xerx",
+    "color": "#526A5B",
+    "category": "Purple Orcas",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Xerx Lugner",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 68,
+        "str": 40,
+        "dex": 70,
+        "mag": 84,
+        "spd": 65,
+        "lck": 50,
+        "cha": 45,
+        "def": 82,
+        "res": 80,
+        "mov": 2
+       },
+       "meta": {
+        "grade": "B",
+        "affinity": "Ice Magic",
+        "level": 24
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "A",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "B",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "C",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "C",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "B",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "ice_minor",
+        "ice_mid",
+        "ice_major",
+        "elemental_barrier",
+        "mana_sensing"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Tempered Three-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "tempered_three",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "c6fbc02b-8392-5810-9b5d-073f5bc97536",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Alecdora",
+    "color": "#58734B",
+    "category": "Golden Dawn",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Alecdora Sandler",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bc": {
+       "stats": {
+        "hp": 62,
+        "str": 40,
+        "dex": 65,
+        "mag": 70,
+        "spd": 60,
+        "lck": 50,
+        "cha": 55,
+        "def": 60,
+        "res": 68,
+        "mov": 2
+       },
+       "meta": {
+        "grade": "C",
+        "affinity": "Earth Magic",
+        "level": 18
+       },
+       "profs": {
+        "mana_sensory": {
+         "rank": "C",
+         "xp": 0
+        },
+        "mana_control": {
+         "rank": "C",
+         "xp": 0
+        },
+        "reinforcement": {
+         "rank": "D",
+         "xp": 0
+        },
+        "creation": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "D",
+         "xp": 0
+        },
+        "teamwork": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "earth_minor",
+        "earth_mid",
+        "mana_skin",
+        "elemental_barrier"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Three-Leaf Grimoire",
+          "kind": "grimoire",
+          "tier": "three_leaf",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   }
+  ],
+  "personaData": {},
+  "master_items": {}
+ }
+}

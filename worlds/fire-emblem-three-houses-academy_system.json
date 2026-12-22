@@ -1,0 +1,4958 @@
+{
+ "version": "2.1.0",
+ "metadata": {
+  "name": "Fire Emblem: Three Houses, Academy phase",
+  "description": "49 characters with combat sheets and the Fire Emblem rules switched on. No portraits, no lorebook.",
+  "author": "WorldKit"
+ },
+ "config": {
+  "combat": {
+   "enabled": true,
+   "activeType": "fe",
+   "reviewGrowth": true,
+   "playDifficulty": "",
+   "playStakes": "",
+   "trackerMap": {
+    "health": "",
+    "condition": ""
+   },
+   "migrations": []
+  },
+  "categories": [
+   "Ashen Wolves",
+   "Black Eagles",
+   "Blue Lions",
+   "Church of Seiros",
+   "Golden Deer",
+   "Kingdom of Faerghus",
+   "Leicester Alliance",
+   "Merchants",
+   "Those Who Slither in the Dark"
+  ],
+  "statusTracker": {}
+ },
+ "world": {
+  "characters": [
+   {
+    "id": "68ca2565-0e83-57f6-8b61-1e251402496e",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Byleth",
+    "color": "#3d5a80",
+    "category": "Church of Seiros",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Professor",
+      "isRegex": false
+     },
+     {
+      "pattern": "Ashen Demon",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 27,
+        "str": 13,
+        "mag": 6,
+        "dex": 9,
+        "spd": 8,
+        "lck": 8,
+        "def": 6,
+        "res": 6,
+        "cha": 7,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Commoner",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "D+",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "D",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "&nbsp;",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "2e55cfe5-948d-5b63-a07f-81b97e7e4f0b",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Edelgard",
+    "color": "#b0202e",
+    "category": "Black Eagles",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Edelgard von Hresvelg",
+      "isRegex": false
+     },
+     {
+      "pattern": "El",
+      "isRegex": false
+     },
+     {
+      "pattern": "Flame Emperor",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 29,
+        "str": 13,
+        "mag": 6,
+        "dex": 5,
+        "spd": 8,
+        "lck": 5,
+        "def": 6,
+        "res": 4,
+        "cha": 10,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Noble",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "D",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "D",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "D",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "&nbsp;",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "78ef47bf-e0e4-59ce-9513-cfd8433e51c3",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Hubert",
+    "color": "#3b2a4a",
+    "category": "Black Eagles",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Hubert von Vestra",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 22,
+        "str": 6,
+        "mag": 12,
+        "dex": 6,
+        "spd": 7,
+        "lck": 6,
+        "def": 4,
+        "res": 7,
+        "cha": 6,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Noble",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "D",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "&nbsp;",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "1222898b-e0c7-5bb9-8208-e2e58f637074",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Ferdinand",
+    "color": "#d98a2b",
+    "category": "Black Eagles",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Ferdinand von Aegir",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 28,
+        "str": 8,
+        "mag": 5,
+        "dex": 6,
+        "spd": 8,
+        "lck": 6,
+        "def": 6,
+        "res": 2,
+        "cha": 7,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Noble",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "D",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "D",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "&nbsp;",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "15da7996-d808-5b26-a8a5-dc79ae27ebff",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Linhardt",
+    "color": "#2f6f62",
+    "category": "Black Eagles",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Linhardt von Hevring",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 24,
+        "str": 5,
+        "mag": 10,
+        "dex": 6,
+        "spd": 5,
+        "lck": 7,
+        "def": 5,
+        "res": 9,
+        "cha": 3,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Noble",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "D+",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "&nbsp;",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "50d8355d-e9dc-54b3-94e8-051d75ed5314",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Caspar",
+    "color": "#5b9bd5",
+    "category": "Black Eagles",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Caspar von Bergliez",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 26,
+        "str": 9,
+        "mag": 3,
+        "dex": 5,
+        "spd": 6,
+        "lck": 8,
+        "def": 6,
+        "res": 2,
+        "cha": 4,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Noble",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "D",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "&nbsp;",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "ee9d8262-836f-5755-97f3-5cb128681eb1",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Bernadetta",
+    "color": "#8e6bbf",
+    "category": "Black Eagles",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Bernadetta von Varley",
+      "isRegex": false
+     },
+     {
+      "pattern": "Bernie",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 25,
+        "str": 8,
+        "mag": 5,
+        "dex": 7,
+        "spd": 7,
+        "lck": 5,
+        "def": 4,
+        "res": 2,
+        "cha": 6,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Noble",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "D",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "&nbsp;",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "68353b7d-b611-5b5e-ae60-e03e4895721f",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Dorothea",
+    "color": "#a8324a",
+    "category": "Black Eagles",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Dorothea Arnault",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 24,
+        "str": 5,
+        "mag": 11,
+        "dex": 6,
+        "spd": 7,
+        "lck": 6,
+        "def": 4,
+        "res": 7,
+        "cha": 8,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Commoner",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "D",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "&nbsp;",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "24d8c36f-e374-5dc4-92b3-47d9f9e580f1",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Petra",
+    "color": "#5a3d6b",
+    "category": "Black Eagles",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Petra Macneary",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 25,
+        "str": 9,
+        "mag": 3,
+        "dex": 7,
+        "spd": 10,
+        "lck": 7,
+        "def": 5,
+        "res": 2,
+        "cha": 6,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Noble",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "D+",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "D",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "a967b1bd-7f53-5560-bb13-241dc9a90d76",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Dimitri",
+    "color": "#2a4b8d",
+    "category": "Blue Lions",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Dimitri Alexandre Blaiddyd",
+      "isRegex": false
+     },
+     {
+      "pattern": "His Highness",
+      "isRegex": false
+     },
+     {
+      "pattern": "the boar",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 28,
+        "str": 12,
+        "mag": 4,
+        "dex": 7,
+        "spd": 7,
+        "lck": 5,
+        "def": 7,
+        "res": 4,
+        "cha": 9,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Noble",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "D+",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "D",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "D+",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "&nbsp;",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "039d9bff-ce61-5803-ac78-59829d857e97",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Dedue",
+    "color": "#4a5a3a",
+    "category": "Blue Lions",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Dedue Molinaro",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 30,
+        "str": 12,
+        "mag": 2,
+        "dex": 5,
+        "spd": 7,
+        "lck": 5,
+        "def": 8,
+        "res": 1,
+        "cha": 4,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Commoner",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "D+",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "D",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "&nbsp;",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "d7980107-7b6f-5e2b-a20c-7d738803af53",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Felix",
+    "color": "#1f3b5c",
+    "category": "Blue Lions",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Felix Hugo Fraldarius",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 26,
+        "str": 10,
+        "mag": 5,
+        "dex": 6,
+        "spd": 9,
+        "lck": 5,
+        "def": 5,
+        "res": 3,
+        "cha": 5,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Noble",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "D",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "&nbsp;",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "a795cee7-e2e3-585e-aa39-7279f0641ebe",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Ashe",
+    "color": "#7a9a3a",
+    "category": "Blue Lions",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Ashe Ubert",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 23,
+        "str": 8,
+        "mag": 5,
+        "dex": 8,
+        "spd": 9,
+        "lck": 6,
+        "def": 5,
+        "res": 6,
+        "cha": 5,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Commoner",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "D",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "&nbsp;",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "2b0c10ce-4d7c-57a8-9d73-e6a8f9708d73",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Sylvain",
+    "color": "#b7452f",
+    "category": "Blue Lions",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Sylvain Jose Gautier",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 27,
+        "str": 9,
+        "mag": 5,
+        "dex": 5,
+        "spd": 8,
+        "lck": 6,
+        "def": 6,
+        "res": 2,
+        "cha": 7,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Noble",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "D",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "D",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "D",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "&nbsp;",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "42345858-3e54-5966-9a44-c37f8895b794",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Mercedes",
+    "color": "#a98bc9",
+    "category": "Blue Lions",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Mercedes von Martritz",
+      "isRegex": false
+     },
+     {
+      "pattern": "Mercie",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 25,
+        "str": 6,
+        "mag": 10,
+        "dex": 6,
+        "spd": 8,
+        "lck": 5,
+        "def": 5,
+        "res": 9,
+        "cha": 8,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Commoner",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "D",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "&nbsp;",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "ee24c48d-bcb1-501d-aed0-a77433e8a9f6",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Annette",
+    "color": "#e07b39",
+    "category": "Blue Lions",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Annette Fantine Dominic",
+      "isRegex": false
+     },
+     {
+      "pattern": "Annie",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 23,
+        "str": 6,
+        "mag": 11,
+        "dex": 7,
+        "spd": 7,
+        "lck": 6,
+        "def": 5,
+        "res": 4,
+        "cha": 6,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Noble",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "D+",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "&nbsp;",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "ecddde32-c926-514f-96f7-2df4059c578c",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Ingrid",
+    "color": "#c9a43a",
+    "category": "Blue Lions",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Ingrid Brandl Galatea",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 27,
+        "str": 8,
+        "mag": 6,
+        "dex": 6,
+        "spd": 8,
+        "lck": 6,
+        "def": 5,
+        "res": 8,
+        "cha": 8,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Noble",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "D",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "D",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "D",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "e533a8b1-8109-5675-8a2e-c49f460a670f",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Claude",
+    "color": "#c8a81f",
+    "category": "Golden Deer",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Claude von Riegan",
+      "isRegex": false
+     },
+     {
+      "pattern": "Khalid",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 26,
+        "str": 11,
+        "mag": 5,
+        "dex": 8,
+        "spd": 8,
+        "lck": 7,
+        "def": 6,
+        "res": 4,
+        "cha": 8,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Noble",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "D",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "D",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E+",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "812414de-1599-5117-a307-def7e302dba2",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Lorenz",
+    "color": "#7b4a9e",
+    "category": "Golden Deer",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Lorenz Hellman Gloucester",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 28,
+        "str": 8,
+        "mag": 7,
+        "dex": 6,
+        "spd": 7,
+        "lck": 5,
+        "def": 6,
+        "res": 6,
+        "cha": 3,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Noble",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "D",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "D",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "&nbsp;",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "ea89ab3f-92b3-54d1-9540-0c51d55c25f2",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Raphael",
+    "color": "#d9a066",
+    "category": "Golden Deer",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Raphael Kirsten",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 30,
+        "str": 11,
+        "mag": 3,
+        "dex": 5,
+        "spd": 6,
+        "lck": 6,
+        "def": 7,
+        "res": 1,
+        "cha": 4,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Commoner",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "D",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "D",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "&nbsp;",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "2e3d5beb-b65c-5a98-9fc2-f9aea3032579",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Ignatz",
+    "color": "#5a8a6a",
+    "category": "Golden Deer",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Ignatz Victor",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 25,
+        "str": 8,
+        "mag": 5,
+        "dex": 7,
+        "spd": 8,
+        "lck": 8,
+        "def": 4,
+        "res": 6,
+        "cha": 4,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Commoner",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "D",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "&nbsp;",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "fe566e4b-4424-57d5-9ebe-eaa85e79e91b",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Lysithea",
+    "color": "#d9d9e8",
+    "category": "Golden Deer",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Lysithea von Ordelia",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 22,
+        "str": 4,
+        "mag": 11,
+        "dex": 7,
+        "spd": 7,
+        "lck": 4,
+        "def": 3,
+        "res": 4,
+        "cha": 5,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Noble",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "D",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "&nbsp;",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "f7704b4a-3c2e-5fd3-8b30-f997ebbee2f8",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Marianne",
+    "color": "#6b8fb5",
+    "category": "Golden Deer",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Marianne von Edmund",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 23,
+        "str": 5,
+        "mag": 11,
+        "dex": 6,
+        "spd": 7,
+        "lck": 6,
+        "def": 4,
+        "res": 8,
+        "cha": 7,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Noble",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "D+",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "&nbsp;",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "784ddf7d-dfa1-5787-b0e1-132a8c7d1eab",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Hilda",
+    "color": "#e88fb0",
+    "category": "Golden Deer",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Hilda Valentine Goneril",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 29,
+        "str": 10,
+        "mag": 5,
+        "dex": 5,
+        "spd": 8,
+        "lck": 6,
+        "def": 6,
+        "res": 3,
+        "cha": 7,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Noble",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "D",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "&nbsp;",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "a603cb24-5d73-5bff-9865-3d8b153c31e9",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Leonie",
+    "color": "#d96b2b",
+    "category": "Golden Deer",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Leonie Pinelli",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 26,
+        "str": 9,
+        "mag": 5,
+        "dex": 8,
+        "spd": 9,
+        "lck": 6,
+        "def": 7,
+        "res": 2,
+        "cha": 7,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Commoner",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "D+",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "&nbsp;",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "eb2db82d-c28f-5215-acaf-2c73d9cb9963",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Yuri",
+    "color": "#7d5ba6",
+    "category": "Ashen Wolves",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Yuri Leclerc",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 24,
+        "str": 10,
+        "mag": 6,
+        "dex": 7,
+        "spd": 9,
+        "lck": 7,
+        "def": 5,
+        "res": 7,
+        "cha": 8,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Commoner",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "D",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "E",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "D",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "D",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "b2a84d8c-3648-55e5-bc62-633a142257e4",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Balthus",
+    "color": "#7a5c3a",
+    "category": "Ashen Wolves",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Balthus von Albrecht",
+      "isRegex": false
+     },
+     {
+      "pattern": "King of Grappling",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 28,
+        "str": 11,
+        "mag": 5,
+        "dex": 4,
+        "spd": 7,
+        "lck": 3,
+        "def": 7,
+        "res": 4,
+        "cha": 4,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Noble",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "D",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "D+",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "crest_chevalier"
+       ],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "d73635e9-8238-51a8-9a12-ec5c450f3bd7",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Constance",
+    "color": "#e0c05a",
+    "category": "Ashen Wolves",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Constance von Nuvelle",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 23,
+        "str": 5,
+        "mag": 11,
+        "dex": 6,
+        "spd": 6,
+        "lck": 4,
+        "def": 3,
+        "res": 4,
+        "cha": 6,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Noble",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "E",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "D",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "D",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "35ac1ec4-a2cc-51b3-8a3b-d2a3019cadc5",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Hapi",
+    "color": "#b04a4a",
+    "category": "Ashen Wolves",
+    "imageFit": "",
+    "aliases": [],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 26,
+        "str": 6,
+        "mag": 11,
+        "dex": 8,
+        "spd": 6,
+        "lck": 4,
+        "def": 4,
+        "res": 7,
+        "cha": 4,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Commoner",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "E",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "D",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "D",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "af6d2752-11ae-5b2f-b431-7d244aacf5b0",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Rhea",
+    "color": "#2f7d5a",
+    "category": "Church of Seiros",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Lady Rhea",
+      "isRegex": false
+     },
+     {
+      "pattern": "Archbishop",
+      "isRegex": false
+     },
+     {
+      "pattern": "Seiros",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 28,
+        "str": 9,
+        "mag": 9,
+        "dex": 6,
+        "spd": 6,
+        "lck": 6,
+        "def": 6,
+        "res": 10,
+        "cha": 10,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Noble",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "B",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "B",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "B",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "C",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "&nbsp;",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "24c15aa0-1ad0-5f60-8957-b1d76b278f73",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Seteth",
+    "color": "#3a6b4a",
+    "category": "Church of Seiros",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Cichol",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 27,
+        "str": 9,
+        "mag": 8,
+        "dex": 8,
+        "spd": 5,
+        "lck": 6,
+        "def": 6,
+        "res": 4,
+        "cha": 9,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Noble",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "D+",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "C",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "C",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "C",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "5ee4e6c8-a1da-5133-aa35-ccb826c9054d",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Flayn",
+    "color": "#7fc4a2",
+    "category": "Church of Seiros",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Cethleann",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 24,
+        "str": 6,
+        "mag": 9,
+        "dex": 6,
+        "spd": 5,
+        "lck": 4,
+        "def": 5,
+        "res": 10,
+        "cha": 9,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Noble",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "D+",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "D",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "941791b1-44f2-551e-8338-9acd83aa7c69",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Jeralt",
+    "color": "#7a6a4a",
+    "category": "Church of Seiros",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Blade Breaker",
+      "isRegex": false
+     },
+     {
+      "pattern": "Jeralt Reus Eisner",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 29,
+        "str": 8,
+        "mag": 4,
+        "dex": 6,
+        "spd": 4,
+        "lck": 5,
+        "def": 6,
+        "res": 5,
+        "cha": 6,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Commoner",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "C",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "B",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "C",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "B",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "&nbsp;",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "fa662ab7-24bf-5071-b94b-a8e84c04e761",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Sothis",
+    "color": "#5ac48a",
+    "category": "Church of Seiros",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "The Beginning",
+      "isRegex": false
+     },
+     {
+      "pattern": "the Goddess",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 26,
+        "str": 6,
+        "mag": 12,
+        "dex": 6,
+        "spd": 6,
+        "lck": 8,
+        "def": 6,
+        "res": 10,
+        "cha": 10,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Noble",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "E",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "E",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "f56970b6-4133-5209-b6e3-a38614a15f87",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Hanneman",
+    "color": "#8a7a5a",
+    "category": "Church of Seiros",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Hanneman von Essar",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 25,
+        "str": 6,
+        "mag": 10,
+        "dex": 6,
+        "spd": 6,
+        "lck": 4,
+        "def": 5,
+        "res": 7,
+        "cha": 5,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Noble",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "D",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "C",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "D",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "D",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "&nbsp;",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "7765267d-e2af-5fe7-9133-18a9caf3b6e9",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Manuela",
+    "color": "#b8326a",
+    "category": "Church of Seiros",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Manuela Casagranda",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 26,
+        "str": 10,
+        "mag": 8,
+        "dex": 6,
+        "spd": 8,
+        "lck": 6,
+        "def": 5,
+        "res": 4,
+        "cha": 7,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Commoner",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "D",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "C",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "D",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "fa580093-194e-54d0-bc8f-b1d1c4d2c04b",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Catherine",
+    "color": "#d9c04a",
+    "category": "Church of Seiros",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Thunderstrike",
+      "isRegex": false
+     },
+     {
+      "pattern": "Cassandra Charlon",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 27,
+        "str": 8,
+        "mag": 5,
+        "dex": 6,
+        "spd": 7,
+        "lck": 6,
+        "def": 5,
+        "res": 2,
+        "cha": 4,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Noble",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "B",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "D+",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "D",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "&nbsp;",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "0cb64fac-4fa8-52c5-a888-05dbe6b32321",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Shamir",
+    "color": "#3a4a5a",
+    "category": "Church of Seiros",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Shamir Nevrand",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 26,
+        "str": 8,
+        "mag": 4,
+        "dex": 7,
+        "spd": 6,
+        "lck": 8,
+        "def": 5,
+        "res": 2,
+        "cha": 6,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Commoner",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "D+",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "B",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "D",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "&nbsp;",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "7c37be80-01d7-59f8-89b7-271b95c164e1",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Cyril",
+    "color": "#9a6a3a",
+    "category": "Church of Seiros",
+    "imageFit": "",
+    "aliases": [],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 24,
+        "str": 7,
+        "mag": 4,
+        "dex": 6,
+        "spd": 6,
+        "lck": 6,
+        "def": 5,
+        "res": 2,
+        "cha": 4,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Commoner",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "D+",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "D",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "&nbsp;",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "09822372-083c-54af-98c5-95a8ed51c861",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Alois",
+    "color": "#9a8a6a",
+    "category": "Church of Seiros",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Alois Rangeld",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 28,
+        "str": 9,
+        "mag": 4,
+        "dex": 5,
+        "spd": 6,
+        "lck": 5,
+        "def": 5,
+        "res": 2,
+        "cha": 7,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Commoner",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "C",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "D+",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "C",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "C",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "&nbsp;",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "19d386b8-8ea4-500b-8839-2921aa0a6b25",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Gilbert",
+    "color": "#6a7a8a",
+    "category": "Church of Seiros",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Gustave Eddie Dominic",
+      "isRegex": false
+     },
+     {
+      "pattern": "Gustave",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 30,
+        "str": 9,
+        "mag": 4,
+        "dex": 6,
+        "spd": 5,
+        "lck": 4,
+        "def": 5,
+        "res": 2,
+        "cha": 6,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Noble",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "C",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "C",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "&nbsp;",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "D+",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "D",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "C",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "&nbsp;",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "c2f4ccc3-e682-59d6-aff7-78fc61b2f055",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Jeritza",
+    "color": "#2a2a3a",
+    "category": "Church of Seiros",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Jeritza von Hrym",
+      "isRegex": false
+     },
+     {
+      "pattern": "Death Knight",
+      "isRegex": false
+     },
+     {
+      "pattern": "Emile",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 30,
+        "str": 8,
+        "mag": 6,
+        "dex": 6,
+        "spd": 8,
+        "lck": 4,
+        "def": 7,
+        "res": 5,
+        "cha": 3,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Noble",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "B",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "A",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "D+",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "B",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "B",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "017f1845-5efc-5502-885b-c43b8885dc41",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Rodrigue",
+    "color": "#4a5a8a",
+    "category": "Kingdom of Faerghus",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Rodrigue Achille Fraldarius",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 28,
+        "str": 9,
+        "mag": 5,
+        "dex": 7,
+        "spd": 7,
+        "lck": 6,
+        "def": 7,
+        "res": 5,
+        "cha": 8,
+        "mov": 3
+       },
+       "meta": {
+        "class": "Paladin",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "C+",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "B",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "E",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "B",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "B",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "61a6b583-4331-5384-a15b-ba740bce4626",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Thales",
+    "color": "#4a1a3a",
+    "category": "Those Who Slither in the Dark",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Lord Arundel",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 34,
+        "str": 8,
+        "mag": 16,
+        "dex": 10,
+        "spd": 9,
+        "lck": 6,
+        "def": 8,
+        "res": 11,
+        "cha": 9,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Dark Bishop",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "E",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "E",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "A",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "B",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "B",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "d875c42c-6268-569c-9ac5-c93b053760e2",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Solon",
+    "color": "#3a2a4a",
+    "category": "Those Who Slither in the Dark",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Tomas",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 29,
+        "str": 6,
+        "mag": 13,
+        "dex": 8,
+        "spd": 7,
+        "lck": 5,
+        "def": 6,
+        "res": 9,
+        "cha": 4,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Dark Bishop",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "E",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "E",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "B+",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "C",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "de15cbef-6c59-5c6f-9a4c-2e6818b9d3f3",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Kronya",
+    "color": "#6a1a2a",
+    "category": "Those Who Slither in the Dark",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Monica",
+      "isRegex": false
+     },
+     {
+      "pattern": "Monica von Ochs",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 27,
+        "str": 11,
+        "mag": 4,
+        "dex": 9,
+        "spd": 12,
+        "lck": 6,
+        "def": 5,
+        "res": 4,
+        "cha": 4,
+        "mov": 3
+       },
+       "meta": {
+        "class": "Assassin",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "C+",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "D",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "E",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "eb7d1103-fd1f-530e-98c3-7d7dbb73cf62",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Cornelia",
+    "color": "#5a2a5a",
+    "category": "Kingdom of Faerghus",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Cornelia Arnim",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 27,
+        "str": 5,
+        "mag": 13,
+        "dex": 8,
+        "spd": 8,
+        "lck": 5,
+        "def": 5,
+        "res": 9,
+        "cha": 8,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Gremory",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "E",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "E",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "B+",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "B",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "4f0a74aa-c2bc-5436-bd11-ad641fa2b156",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Judith",
+    "color": "#5a6a3a",
+    "category": "Leicester Alliance",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Daphnel Judith",
+      "isRegex": false
+     },
+     {
+      "pattern": "The Hero of Daphnel",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 27,
+        "str": 9,
+        "mag": 4,
+        "dex": 8,
+        "spd": 9,
+        "lck": 6,
+        "def": 6,
+        "res": 4,
+        "cha": 8,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Hero",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "B",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "C",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "E",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "B",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "20fdcae9-e35a-5986-99b5-ff26dca07664",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Anna",
+    "color": "#c0302a",
+    "category": "Merchants",
+    "imageFit": "",
+    "aliases": [],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "fe": {
+       "stats": {
+        "hp": 26,
+        "str": 7,
+        "mag": 7,
+        "dex": 7,
+        "spd": 7,
+        "lck": 7,
+        "def": 5,
+        "res": 7,
+        "cha": 7,
+        "mov": 2
+       },
+       "meta": {
+        "class": "Commoner",
+        "level": 1
+       },
+       "profs": {
+        "sword": {
+         "rank": "D",
+         "xp": 0
+        },
+        "lance": {
+         "rank": "E",
+         "xp": 0
+        },
+        "axe": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "bow": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "brawling": {
+         "rank": "E",
+         "xp": 0
+        },
+        "reason": {
+         "rank": "E",
+         "xp": 0
+        },
+        "faith": {
+         "rank": "E+",
+         "xp": 0
+        },
+        "authority": {
+         "rank": "E",
+         "xp": 0
+        },
+        "heavyArmor": {
+         "rank": "E",
+         "xp": 0
+        },
+        "riding": {
+         "rank": "E",
+         "xp": 0
+        },
+        "flying": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   }
+  ],
+  "personaData": {},
+  "master_items": {}
+ }
+}

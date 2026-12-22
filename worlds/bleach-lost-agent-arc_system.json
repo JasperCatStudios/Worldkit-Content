@@ -1,0 +1,9390 @@
+{
+ "version": "2.1.0",
+ "metadata": {
+  "name": "Bleach, Lost Agent arc",
+  "description": "83 characters with combat sheets and the Bleach rules switched on. No portraits, no lorebook.",
+  "author": "WorldKit"
+ },
+ "config": {
+  "combat": {
+   "enabled": true,
+   "activeType": "bleach",
+   "reviewGrowth": true,
+   "playDifficulty": "",
+   "playStakes": "",
+   "trackerMap": {
+    "health": "",
+    "condition": ""
+   },
+   "migrations": []
+  },
+  "categories": [
+   "Arrancar",
+   "Espada",
+   "Fracción",
+   "Hollow",
+   "Karakura Town",
+   "Mod Souls",
+   "Privaron Espada",
+   "Soul Society",
+   "Vizard",
+   "Xcution"
+  ],
+  "statusTracker": {}
+ },
+ "world": {
+  "characters": [
+   {
+    "id": "3b318b9c-e37e-57f2-b3e0-454868ab3fdb",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Ichigo",
+    "color": "#FF8000",
+    "category": "Karakura Town",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Ichigo Kurosaki",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 80,
+        "defense": 80,
+        "offense": 85,
+        "mobility": 80,
+        "initiative": 80,
+        "intellect": 69,
+        "kido": 64,
+        "reiatsu": 85,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Vizard",
+        "tier": "S",
+        "level": 55
+       },
+       "profs": {
+        "zanjutsu": {
+         "rank": "S",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "B",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "C",
+         "xp": 0
+        },
+        "bakudo": {
+         "rank": "D",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Zangetsu",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "bankai",
+        "getsuga",
+        "hollow_mask",
+        "vizard_cero",
+        "shunpo"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Zangetsu",
+          "kind": "zanpakuto",
+          "tier": "bankai",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "515bf079-8d07-5a2d-9fef-baf6652ee5a4",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Uryu",
+    "color": "#1A73E8",
+    "category": "Karakura Town",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Uryu Ishida",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 67,
+        "defense": 67,
+        "offense": 56,
+        "mobility": 83,
+        "initiative": 83,
+        "intellect": 88,
+        "kido": 93,
+        "reiatsu": 72,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Quincy",
+        "tier": "A",
+        "level": 50
+       },
+       "profs": {
+        "reishi_manipulation": {
+         "rank": "S",
+         "xp": 0
+        },
+        "archery": {
+         "rank": "S",
+         "xp": 0
+        },
+        "hirenkyaku": {
+         "rank": "A",
+         "xp": 0
+        },
+        "strategic_analysis": {
+         "rank": "A",
+         "xp": 0
+        },
+        "aim_precision": {
+         "rank": "S",
+         "xp": 0
+        },
+        "gintou": {
+         "rank": "B",
+         "xp": 0
+        },
+        "durability": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Ginrei Kojaku",
+        "prof": "archery",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "heilig_pfeil",
+        "licht_regen",
+        "sprenger",
+        "hirenkyaku",
+        "blut_vene"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Ginrei Kojaku",
+          "kind": "spirit_bow",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "e1f5a875-da34-5e1b-996c-a66ae74e1e43",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Kisuke",
+    "color": "#2E7D32",
+    "category": "Karakura Town",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Urahara",
+      "isRegex": false
+     },
+     {
+      "pattern": "Kisuke Urahara",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 88,
+        "defense": 88,
+        "offense": 77,
+        "mobility": 93,
+        "initiative": 93,
+        "intellect": 100,
+        "kido": 100,
+        "reiatsu": 98,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "S",
+        "level": 57
+       },
+       "profs": {
+        "zanjutsu": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "A",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "S",
+         "xp": 0
+        },
+        "bakudo": {
+         "rank": "SS",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Benihime",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "bankai",
+        "shikai_special",
+        "bakudo_rikujo",
+        "shunpo",
+        "riposte_step"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Benihime",
+          "kind": "zanpakuto",
+          "tier": "bankai",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         },
+         {
+          "id": "g2",
+          "name": "Kidō",
+          "kind": "kido_art",
+          "tier": "high",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": "g2"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "86af96fb-f3ca-5a11-b283-40762ceaa8ba",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Yoruichi",
+    "color": "#8E24AA",
+    "category": "Karakura Town",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Yoruichi Shihouin",
+      "isRegex": false
+     },
+     {
+      "pattern": "Yoruichi Shihōin",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 92,
+        "defense": 92,
+        "offense": 92,
+        "mobility": 96,
+        "initiative": 96,
+        "intellect": 96,
+        "kido": 96,
+        "reiatsu": 96,
+        "mov": 4
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "S",
+        "level": 57
+       },
+       "profs": {
+        "zanjutsu": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "S",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "SS",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "A",
+         "xp": 0
+        },
+        "bakudo": {
+         "rank": "A",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "shunko",
+        "shunpo",
+        "flash_counter",
+        "utsusemi",
+        "iron_fist"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Kidō",
+          "kind": "kido_art",
+          "tier": "mid",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "447c8a1a-684a-5358-bbfc-a10ea23c907a",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Orihime",
+    "color": "#E65100",
+    "category": "Karakura Town",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Orihime Inoue",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 68,
+        "defense": 68,
+        "offense": 52,
+        "mobility": 73,
+        "initiative": 73,
+        "intellect": 89,
+        "kido": 84,
+        "reiatsu": 92,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Spiritual Human",
+        "tier": "B",
+        "level": 44
+       },
+       "profs": {
+        "reiryoku_sensitivity": {
+         "rank": "S",
+         "xp": 0
+        },
+        "barrier_generation": {
+         "rank": "A",
+         "xp": 0
+        },
+        "spiritual_projection": {
+         "rank": "B",
+         "xp": 0
+        },
+        "combat_instinct": {
+         "rank": "C",
+         "xp": 0
+        },
+        "durability": {
+         "rank": "B",
+         "xp": 0
+        },
+        "healing_restoration": {
+         "rank": "S",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "kaido_soten",
+        "kaido",
+        "danku",
+        "bakudo_hyapporankan",
+        "combat_instinct"
+       ],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "7c58e596-21c0-5436-9699-889b3c8be566",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Chad",
+    "color": "#8D6E63",
+    "category": "Karakura Town",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Yasutora",
+      "isRegex": false
+     },
+     {
+      "pattern": "Sado",
+      "isRegex": false
+     },
+     {
+      "pattern": "Yasutora Sado",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 80,
+        "defense": 80,
+        "offense": 86,
+        "mobility": 59,
+        "initiative": 59,
+        "intellect": 64,
+        "kido": 53,
+        "reiatsu": 59,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Fullbringer",
+        "tier": "A",
+        "level": 47
+       },
+       "profs": {
+        "fullbring_control": {
+         "rank": "A",
+         "xp": 0
+        },
+        "combat_adaptation": {
+         "rank": "A",
+         "xp": 0
+        },
+        "reiatsu_manipulation": {
+         "rank": "B",
+         "xp": 0
+        },
+        "spiritual_awareness": {
+         "rank": "C",
+         "xp": 0
+        },
+        "durability": {
+         "rank": "S",
+         "xp": 0
+        },
+        "object_resonance": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "S",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Brazo Derecho del Gigante",
+        "prof": "fullbring_control",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "fullbring_strike",
+        "invade_object",
+        "iron_fist",
+        "last_stand",
+        "reiatsu_burst"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Brazo Derecho del Gigante",
+          "kind": "fullbring",
+          "tier": "fullbring",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "9ace9d78-e58f-5bbd-8aa5-5683d04ca074",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Isshin",
+    "color": "#37474F",
+    "category": "Karakura Town",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Isshin Kurosaki",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 89,
+        "defense": 89,
+        "offense": 89,
+        "mobility": 84,
+        "initiative": 84,
+        "intellect": 84,
+        "kido": 78,
+        "reiatsu": 89,
+        "mov": 4
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "S",
+        "level": 55
+       },
+       "profs": {
+        "bakudo": {
+         "rank": "B",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "S",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "A",
+         "xp": 0
+        },
+        "zanjutsu": {
+         "rank": "S",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Engetsu",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "bankai",
+        "shikai_special",
+        "shunpo",
+        "reiatsu_crush",
+        "flash_counter"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Engetsu",
+          "kind": "zanpakuto",
+          "tier": "bankai",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         },
+         {
+          "id": "g2",
+          "name": "Kidō",
+          "kind": "kido_art",
+          "tier": "mid",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": "g2"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "42209ea7-cd68-5753-b97d-ae01bccf5b5f",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Ryuken",
+    "color": "#455A64",
+    "category": "Karakura Town",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Ryūken Ishida",
+      "isRegex": false
+     },
+     {
+      "pattern": "Ryuken Ishida",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 74,
+        "defense": 74,
+        "offense": 69,
+        "mobility": 79,
+        "initiative": 79,
+        "intellect": 91,
+        "kido": 91,
+        "reiatsu": 79,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Quincy",
+        "tier": "S",
+        "level": 54
+       },
+       "profs": {
+        "reishi_manipulation": {
+         "rank": "S",
+         "xp": 0
+        },
+        "archery": {
+         "rank": "S",
+         "xp": 0
+        },
+        "hirenkyaku": {
+         "rank": "A",
+         "xp": 0
+        },
+        "strategic_analysis": {
+         "rank": "SS",
+         "xp": 0
+        },
+        "aim_precision": {
+         "rank": "S",
+         "xp": 0
+        },
+        "gintou": {
+         "rank": "B",
+         "xp": 0
+        },
+        "durability": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "B",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Spirit Bow",
+        "prof": "archery",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "heilig_pfeil",
+        "licht_regen",
+        "hirenkyaku",
+        "blut_vene",
+        "sprenger"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Spirit Bow",
+          "kind": "spirit_bow",
+          "tier": "relic",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "f3a93313-3d3a-5eca-8a9b-65c5c72193f7",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Karin",
+    "color": "#D32F2F",
+    "category": "Karakura Town",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Karin Kurosaki",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 36,
+        "defense": 36,
+        "offense": 30,
+        "mobility": 52,
+        "initiative": 52,
+        "intellect": 47,
+        "kido": 36,
+        "reiatsu": 41,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Spiritual Human",
+        "tier": "D",
+        "level": 23
+       },
+       "profs": {
+        "reiryoku_sensitivity": {
+         "rank": "C",
+         "xp": 0
+        },
+        "barrier_generation": {
+         "rank": "E",
+         "xp": 0
+        },
+        "healing_restoration": {
+         "rank": "E",
+         "xp": 0
+        },
+        "spiritual_projection": {
+         "rank": "D",
+         "xp": 0
+        },
+        "combat_instinct": {
+         "rank": "C",
+         "xp": 0
+        },
+        "defensive_resilience": {
+         "rank": "D",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "combat_instinct"
+       ],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "5df7cf99-58d1-56fd-b910-588ae89b7dae",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Yuzu",
+    "color": "#F57C00",
+    "category": "Karakura Town",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Yuzu Kurosaki",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 25,
+        "defense": 25,
+        "offense": 19,
+        "mobility": 31,
+        "initiative": 31,
+        "intellect": 41,
+        "kido": 31,
+        "reiatsu": 31,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Spiritual Human",
+        "tier": "D",
+        "level": 17
+       },
+       "profs": {
+        "reiryoku_sensitivity": {
+         "rank": "C",
+         "xp": 0
+        },
+        "barrier_generation": {
+         "rank": "D",
+         "xp": 0
+        },
+        "healing_restoration": {
+         "rank": "C",
+         "xp": 0
+        },
+        "spiritual_projection": {
+         "rank": "E",
+         "xp": 0
+        },
+        "combat_instinct": {
+         "rank": "E",
+         "xp": 0
+        },
+        "defensive_resilience": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "dda20088-9c01-51c3-906e-65bcfea5c801",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Keigo",
+    "color": "#D81B60",
+    "category": "Karakura Town",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Keigo Asano",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 27,
+        "defense": 27,
+        "offense": 27,
+        "mobility": 32,
+        "initiative": 32,
+        "intellect": 21,
+        "kido": 16,
+        "reiatsu": 27,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Spiritual Human",
+        "tier": "D",
+        "level": 18
+       },
+       "profs": {
+        "reiryoku_sensitivity": {
+         "rank": "D",
+         "xp": 0
+        },
+        "barrier_generation": {
+         "rank": "E",
+         "xp": 0
+        },
+        "healing_restoration": {
+         "rank": "E",
+         "xp": 0
+        },
+        "spiritual_projection": {
+         "rank": "E",
+         "xp": 0
+        },
+        "combat_instinct": {
+         "rank": "E",
+         "xp": 0
+        },
+        "defensive_resilience": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "1c9a07db-d0a6-5740-9845-18dd554da903",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Tatsuki",
+    "color": "#388E3C",
+    "category": "Karakura Town",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Tatsuki Arisawa",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 58,
+        "defense": 58,
+        "offense": 69,
+        "mobility": 69,
+        "initiative": 69,
+        "intellect": 63,
+        "kido": 36,
+        "reiatsu": 58,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Spiritual Human",
+        "tier": "C",
+        "level": 34
+       },
+       "profs": {
+        "reiryoku_sensitivity": {
+         "rank": "C",
+         "xp": 0
+        },
+        "barrier_generation": {
+         "rank": "E",
+         "xp": 0
+        },
+        "healing_restoration": {
+         "rank": "E",
+         "xp": 0
+        },
+        "spiritual_projection": {
+         "rank": "E",
+         "xp": 0
+        },
+        "combat_instinct": {
+         "rank": "B",
+         "xp": 0
+        },
+        "defensive_resilience": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "combat_instinct",
+        "iron_fist"
+       ],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "d4c007dd-0f0d-5db7-9e9e-25a67c308472",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Chizuru",
+    "color": "#C2185B",
+    "category": "Karakura Town",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Chizuru Honsho",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 37,
+        "defense": 37,
+        "offense": 42,
+        "mobility": 47,
+        "initiative": 47,
+        "intellect": 42,
+        "kido": 31,
+        "reiatsu": 37,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Spiritual Human",
+        "tier": "D",
+        "level": 22
+       },
+       "profs": {
+        "reiryoku_sensitivity": {
+         "rank": "D",
+         "xp": 0
+        },
+        "barrier_generation": {
+         "rank": "E",
+         "xp": 0
+        },
+        "healing_restoration": {
+         "rank": "E",
+         "xp": 0
+        },
+        "spiritual_projection": {
+         "rank": "E",
+         "xp": 0
+        },
+        "combat_instinct": {
+         "rank": "D",
+         "xp": 0
+        },
+        "defensive_resilience": {
+         "rank": "D",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "cfcb16fb-d906-5deb-97de-ffcff0210688",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Mizuiro",
+    "color": "#5f86a8",
+    "category": "Karakura Town",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Mizuiro Kojima",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 38,
+        "defense": 38,
+        "offense": 32,
+        "mobility": 43,
+        "initiative": 43,
+        "intellect": 53,
+        "kido": 43,
+        "reiatsu": 38,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Spiritual Human",
+        "tier": "D",
+        "level": 22
+       },
+       "profs": {
+        "reiryoku_sensitivity": {
+         "rank": "D",
+         "xp": 0
+        },
+        "barrier_generation": {
+         "rank": "E",
+         "xp": 0
+        },
+        "healing_restoration": {
+         "rank": "E",
+         "xp": 0
+        },
+        "spiritual_projection": {
+         "rank": "E",
+         "xp": 0
+        },
+        "combat_instinct": {
+         "rank": "D",
+         "xp": 0
+        },
+        "defensive_resilience": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "075f54e3-3248-5d7d-b648-b360e5feef7f",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Jinta",
+    "color": "#E64A19",
+    "category": "Karakura Town",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Jinta Hanakari",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 42,
+        "defense": 42,
+        "offense": 48,
+        "mobility": 48,
+        "initiative": 48,
+        "intellect": 32,
+        "kido": 21,
+        "reiatsu": 37,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Spiritual Human",
+        "tier": "D",
+        "level": 26
+       },
+       "profs": {
+        "reiryoku_sensitivity": {
+         "rank": "C",
+         "xp": 0
+        },
+        "barrier_generation": {
+         "rank": "E",
+         "xp": 0
+        },
+        "healing_restoration": {
+         "rank": "E",
+         "xp": 0
+        },
+        "spiritual_projection": {
+         "rank": "D",
+         "xp": 0
+        },
+        "combat_instinct": {
+         "rank": "C",
+         "xp": 0
+        },
+        "defensive_resilience": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "combat_instinct"
+       ],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "8cd55b88-6791-5954-b0d0-96a6ebe19d84",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Ururu",
+    "color": "#00796B",
+    "category": "Karakura Town",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Ururu Tsumugiya",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 59,
+        "defense": 59,
+        "offense": 70,
+        "mobility": 65,
+        "initiative": 65,
+        "intellect": 49,
+        "kido": 38,
+        "reiatsu": 44,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Spiritual Human",
+        "tier": "C",
+        "level": 34
+       },
+       "profs": {
+        "reiryoku_sensitivity": {
+         "rank": "C",
+         "xp": 0
+        },
+        "barrier_generation": {
+         "rank": "D",
+         "xp": 0
+        },
+        "healing_restoration": {
+         "rank": "E",
+         "xp": 0
+        },
+        "spiritual_projection": {
+         "rank": "C",
+         "xp": 0
+        },
+        "combat_instinct": {
+         "rank": "B",
+         "xp": 0
+        },
+        "defensive_resilience": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "combat_instinct",
+        "iron_fist"
+       ],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "4b596950-27e9-52a1-924a-a3379a3e6a83",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Tessai",
+    "color": "#5D4037",
+    "category": "Karakura Town",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Tessai Tsukabishi",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 96,
+        "defense": 96,
+        "offense": 91,
+        "mobility": 74,
+        "initiative": 74,
+        "intellect": 96,
+        "kido": 96,
+        "reiatsu": 85,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "S",
+        "level": 54
+       },
+       "profs": {
+        "zanjutsu": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "B",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "S",
+         "xp": 0
+        },
+        "bakudo": {
+         "rank": "S",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "B",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "bakudo_hyapporankan",
+        "hado_hiryu",
+        "kaido_soten",
+        "danku",
+        "iron_fist"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Kidō",
+          "kind": "kido_art",
+          "tier": "high",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "0060372a-1504-5ddb-aaef-51678191078d",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Kon",
+    "color": "#F57F17",
+    "category": "Mod Souls",
+    "imageFit": "",
+    "aliases": [],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 31,
+        "defense": 31,
+        "offense": 42,
+        "mobility": 47,
+        "initiative": 47,
+        "intellect": 26,
+        "kido": 15,
+        "reiatsu": 31,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Mod Soul",
+        "tier": "D",
+        "level": 26
+       },
+       "profs": {
+        "mod_speed": {
+         "rank": "B",
+         "xp": 0
+        },
+        "mod_strength": {
+         "rank": "B",
+         "xp": 0
+        },
+        "reiatsu_manipulation": {
+         "rank": "E",
+         "xp": 0
+        },
+        "sensory": {
+         "rank": "D",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "mod_kick",
+        "mod_reflex"
+       ],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "df21fecc-162d-59b5-8a2d-3e4364d95238",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Ririn",
+    "color": "#0097A7",
+    "category": "Mod Souls",
+    "imageFit": "",
+    "aliases": [],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 48,
+        "defense": 48,
+        "offense": 43,
+        "mobility": 64,
+        "initiative": 64,
+        "intellect": 43,
+        "kido": 32,
+        "reiatsu": 38,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Mod Soul",
+        "tier": "C",
+        "level": 27
+       },
+       "profs": {
+        "mod_speed": {
+         "rank": "B",
+         "xp": 0
+        },
+        "mod_strength": {
+         "rank": "C",
+         "xp": 0
+        },
+        "reiatsu_manipulation": {
+         "rank": "E",
+         "xp": 0
+        },
+        "sensory": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "mod_kick",
+        "mod_reflex"
+       ],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "393aef41-6ab2-5541-b20c-457cc14e74ac",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Kurodo",
+    "color": "#AFB42B",
+    "category": "Mod Souls",
+    "imageFit": "",
+    "aliases": [],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 33,
+        "defense": 33,
+        "offense": 38,
+        "mobility": 27,
+        "initiative": 27,
+        "intellect": 22,
+        "kido": 16,
+        "reiatsu": 22,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Mod Soul",
+        "tier": "D",
+        "level": 23
+       },
+       "profs": {
+        "mod_speed": {
+         "rank": "C",
+         "xp": 0
+        },
+        "mod_strength": {
+         "rank": "B",
+         "xp": 0
+        },
+        "reiatsu_manipulation": {
+         "rank": "E",
+         "xp": 0
+        },
+        "sensory": {
+         "rank": "D",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "mod_kick"
+       ],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "e662d3a8-b377-58cc-8243-409a6b53085a",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Nova",
+    "color": "#512DA8",
+    "category": "Mod Souls",
+    "imageFit": "",
+    "aliases": [],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 50,
+        "defense": 50,
+        "offense": 39,
+        "mobility": 45,
+        "initiative": 45,
+        "intellect": 39,
+        "kido": 34,
+        "reiatsu": 45,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Mod Soul",
+        "tier": "D",
+        "level": 27
+       },
+       "profs": {
+        "mod_speed": {
+         "rank": "C",
+         "xp": 0
+        },
+        "mod_strength": {
+         "rank": "C",
+         "xp": 0
+        },
+        "reiatsu_manipulation": {
+         "rank": "D",
+         "xp": 0
+        },
+        "sensory": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "mod_kick",
+        "mod_reflex"
+       ],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "31ee984d-672f-5621-aadc-54973404b4d1",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Yamamoto",
+    "color": "#B71C1C",
+    "category": "Soul Society",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Shigekuni Yamamoto",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 92,
+        "defense": 92,
+        "offense": 92,
+        "mobility": 66,
+        "initiative": 66,
+        "intellect": 92,
+        "kido": 92,
+        "reiatsu": 92,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "S",
+        "level": 60
+       },
+       "profs": {
+        "zanjutsu": {
+         "rank": "SS",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "S",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "A",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "SS",
+         "xp": 0
+        },
+        "bakudo": {
+         "rank": "SS",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "B",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Ryūjin Jakka",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "bankai",
+        "shikai_full",
+        "hado_hiryu",
+        "reiatsu_crush",
+        "danku"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Ryūjin Jakka",
+          "kind": "zanpakuto",
+          "tier": "bankai",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         },
+         {
+          "id": "g2",
+          "name": "Kidō",
+          "kind": "kido_art",
+          "tier": "forbidden",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": "g2"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "5ef31e0f-e158-551f-8e07-51327fab70d7",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Chojiro",
+    "color": "#AFA100",
+    "category": "Soul Society",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Chojiro Sasakibe",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 73,
+        "defense": 73,
+        "offense": 68,
+        "mobility": 68,
+        "initiative": 68,
+        "intellect": 73,
+        "kido": 73,
+        "reiatsu": 68,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "A",
+        "level": 49
+       },
+       "profs": {
+        "zanjutsu": {
+         "rank": "S",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "A",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "S",
+         "xp": 0
+        },
+        "bakudo": {
+         "rank": "S",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "B",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Gonryōmaru",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "bankai",
+        "shikai_special",
+        "bakudo_rikujo",
+        "hado_shakkaho",
+        "riposte_step"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Gonryōmaru",
+          "kind": "zanpakuto",
+          "tier": "bankai",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         },
+         {
+          "id": "g2",
+          "name": "Kidō",
+          "kind": "kido_art",
+          "tier": "mid",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": "g2"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "57ecd7e8-8363-5578-9fbf-f68168e19f68",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Soi Fon",
+    "color": "#FBC02D",
+    "category": "Soul Society",
+    "imageFit": "",
+    "aliases": [],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 81,
+        "defense": 81,
+        "offense": 81,
+        "mobility": 100,
+        "initiative": 100,
+        "intellect": 92,
+        "kido": 86,
+        "reiatsu": 81,
+        "mov": 4
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "A",
+        "level": 52
+       },
+       "profs": {
+        "zanjutsu": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "S",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "SS",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "B",
+         "xp": 0
+        },
+        "bakudo": {
+         "rank": "B",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "D",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Suzumebachi",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "bankai",
+        "shikai_special",
+        "shunpo",
+        "flash_counter",
+        "iron_fist"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Suzumebachi",
+          "kind": "zanpakuto",
+          "tier": "bankai",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "a19fa73b-8a29-5030-8608-16c35262e9a8",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Omaeda",
+    "color": "#E6C200",
+    "category": "Soul Society",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Marechiyo Omaeda",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 76,
+        "defense": 76,
+        "offense": 70,
+        "mobility": 54,
+        "initiative": 54,
+        "intellect": 54,
+        "kido": 49,
+        "reiatsu": 59,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "B",
+        "level": 42
+       },
+       "profs": {
+        "zanjutsu": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "C",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "D",
+         "xp": 0
+        },
+        "bakudo": {
+         "rank": "D",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Gegetsuburi",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "shikai_release",
+        "shikai_special",
+        "iron_fist",
+        "last_stand",
+        "shunpo"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Gegetsuburi",
+          "kind": "zanpakuto",
+          "tier": "shikai",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "0593c138-99b1-5f20-9b52-6e118f5e3e96",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Izuru",
+    "color": "#9E9D24",
+    "category": "Soul Society",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Izuru Kira",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 74,
+        "defense": 74,
+        "offense": 69,
+        "mobility": 69,
+        "initiative": 69,
+        "intellect": 74,
+        "kido": 74,
+        "reiatsu": 69,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "A",
+        "level": 45
+       },
+       "profs": {
+        "zanjutsu": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "B",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "B",
+         "xp": 0
+        },
+        "bakudo": {
+         "rank": "B",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Wabisuke",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "shikai_release",
+        "shikai_special",
+        "hado_shakkaho",
+        "bakudo_enkosen",
+        "riposte_step"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Wabisuke",
+          "kind": "zanpakuto",
+          "tier": "shikai",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "3cd21c10-5e94-5ee2-a1d4-e2221e597aae",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Unohana",
+    "color": "#C2185B",
+    "category": "Soul Society",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Retsu Unohana",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 83,
+        "defense": 83,
+        "offense": 78,
+        "mobility": 67,
+        "initiative": 67,
+        "intellect": 83,
+        "kido": 78,
+        "reiatsu": 78,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "S",
+        "level": 56
+       },
+       "profs": {
+        "zanjutsu": {
+         "rank": "SS",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "S",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "A",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "S",
+         "xp": 0
+        },
+        "bakudo": {
+         "rank": "S",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "SS",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Minazuki",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "bankai",
+        "kaido_soten",
+        "shikai_special",
+        "riposte_step",
+        "reiatsu_crush"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Minazuki",
+          "kind": "zanpakuto",
+          "tier": "bankai",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         },
+         {
+          "id": "g2",
+          "name": "Kidō",
+          "kind": "kido_art",
+          "tier": "high",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": "g2"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "434a1af7-e3d2-57e1-a918-f04474c0685f",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Isane",
+    "color": "#00838F",
+    "category": "Soul Society",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Isane Kotetsu",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 61,
+        "defense": 61,
+        "offense": 56,
+        "mobility": 61,
+        "initiative": 61,
+        "intellect": 71,
+        "kido": 77,
+        "reiatsu": 61,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "B",
+        "level": 43
+       },
+       "profs": {
+        "bakudo": {
+         "rank": "A",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "B",
+         "xp": 0
+        },
+        "zanjutsu": {
+         "rank": "A",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "SS",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Itegumo",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "shikai_release",
+        "kaido_soten",
+        "kaido",
+        "bakudo_enkosen",
+        "shunpo"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Itegumo",
+          "kind": "zanpakuto",
+          "tier": "shikai",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "4f097f61-d6bf-5397-9cc6-82b41a49d0aa",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Momo",
+    "color": "#E91E63",
+    "category": "Soul Society",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Momo Hinamori",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 64,
+        "defense": 64,
+        "offense": 54,
+        "mobility": 64,
+        "initiative": 64,
+        "intellect": 81,
+        "kido": 86,
+        "reiatsu": 70,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "A",
+        "level": 45
+       },
+       "profs": {
+        "zanjutsu": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "B",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "SS",
+         "xp": 0
+        },
+        "bakudo": {
+         "rank": "S",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "B",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Tobiume",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "shikai_release",
+        "shikai_special",
+        "hado_sokatsui",
+        "bakudo_rikujo",
+        "danku"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Tobiume",
+          "kind": "zanpakuto",
+          "tier": "shikai",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         },
+         {
+          "id": "g2",
+          "name": "Kidō",
+          "kind": "kido_art",
+          "tier": "high",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": "g2"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "c46b8820-6e05-5667-a6eb-1236b98d74cf",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Byakuya",
+    "color": "#00ACC1",
+    "category": "Soul Society",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Byakuya Kuchiki",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 85,
+        "defense": 85,
+        "offense": 79,
+        "mobility": 96,
+        "initiative": 96,
+        "intellect": 91,
+        "kido": 85,
+        "reiatsu": 96,
+        "mov": 4
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "S",
+        "level": 56
+       },
+       "profs": {
+        "zanjutsu": {
+         "rank": "S",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "S",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "A",
+         "xp": 0
+        },
+        "bakudo": {
+         "rank": "A",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Senbonzakura",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "bankai",
+        "shikai_full",
+        "shunpo",
+        "hado_sokatsui",
+        "flash_counter"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Senbonzakura",
+          "kind": "zanpakuto",
+          "tier": "bankai",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         },
+         {
+          "id": "g2",
+          "name": "Kidō",
+          "kind": "kido_art",
+          "tier": "mid",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": "g2"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "dc27e4c4-474c-5c50-9fb8-faeb4d84f46d",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Renji",
+    "color": "#D84315",
+    "category": "Soul Society",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Renji Abarai",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 75,
+        "defense": 75,
+        "offense": 81,
+        "mobility": 69,
+        "initiative": 69,
+        "intellect": 64,
+        "kido": 59,
+        "reiatsu": 69,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "A",
+        "level": 51
+       },
+       "profs": {
+        "zanjutsu": {
+         "rank": "S",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "S",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "A",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "B",
+         "xp": 0
+        },
+        "bakudo": {
+         "rank": "B",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Zabimaru",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "bankai",
+        "shikai_special",
+        "shikai_full",
+        "reiatsu_burst",
+        "last_stand"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Zabimaru",
+          "kind": "zanpakuto",
+          "tier": "bankai",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "ca03c90f-317c-5b0a-a616-118569129de4",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Sajin",
+    "color": "#8D6E63",
+    "category": "Soul Society",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Sajin Komamura",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 85,
+        "defense": 85,
+        "offense": 85,
+        "mobility": 58,
+        "initiative": 58,
+        "intellect": 69,
+        "kido": 64,
+        "reiatsu": 80,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "S",
+        "level": 53
+       },
+       "profs": {
+        "zanjutsu": {
+         "rank": "S",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "S",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "B",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "B",
+         "xp": 0
+        },
+        "bakudo": {
+         "rank": "B",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "D",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Kokujō Tengen Myōō",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "bankai",
+        "shikai_special",
+        "reiatsu_burst",
+        "last_stand",
+        "riposte_step"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Kokujō Tengen Myōō",
+          "kind": "zanpakuto",
+          "tier": "bankai",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "904a1cd2-04ef-5666-8a27-33f496cb2ed8",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Iba",
+    "color": "#616161",
+    "category": "Soul Society",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Tetsuzaemon Iba",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 82,
+        "defense": 82,
+        "offense": 82,
+        "mobility": 66,
+        "initiative": 66,
+        "intellect": 71,
+        "kido": 66,
+        "reiatsu": 76,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "A",
+        "level": 46
+       },
+       "profs": {
+        "zanjutsu": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "C",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "D",
+         "xp": 0
+        },
+        "bakudo": {
+         "rank": "D",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "D",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Zanpakutō",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "iron_fist",
+        "last_stand",
+        "shunpo",
+        "reiatsu_burst",
+        "berserk_reiatsu"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Zanpakutō",
+          "kind": "zanpakuto",
+          "tier": "sealed",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "96e9c158-0cc4-56f7-99b6-bd92afc60d70",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Kyoraku",
+    "color": "#D81B60",
+    "category": "Soul Society",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Shunsui Kyōraku",
+      "isRegex": false
+     },
+     {
+      "pattern": "Shunsui",
+      "isRegex": false
+     },
+     {
+      "pattern": "Kyōraku",
+      "isRegex": false
+     },
+     {
+      "pattern": "Shunsui Kyoraku",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 97,
+        "defense": 97,
+        "offense": 87,
+        "mobility": 97,
+        "initiative": 97,
+        "intellect": 97,
+        "kido": 97,
+        "reiatsu": 97,
+        "mov": 4
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "S",
+        "level": 58
+       },
+       "profs": {
+        "zanjutsu": {
+         "rank": "S",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "S",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "A",
+         "xp": 0
+        },
+        "bakudo": {
+         "rank": "A",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "B",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Katen Kyōkotsu",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "bankai",
+        "shikai_special",
+        "shunpo",
+        "hado_sokatsui",
+        "riposte_step"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Katen Kyōkotsu",
+          "kind": "zanpakuto",
+          "tier": "bankai",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         },
+         {
+          "id": "g2",
+          "name": "Kidō",
+          "kind": "kido_art",
+          "tier": "mid",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": "g2"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "0bbc2252-d996-5a94-be7f-1ff14c94139a",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Nanao",
+    "color": "#5C6BC0",
+    "category": "Soul Society",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Nanao Ise",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 70,
+        "defense": 70,
+        "offense": 54,
+        "mobility": 70,
+        "initiative": 70,
+        "intellect": 97,
+        "kido": 97,
+        "reiatsu": 75,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "B",
+        "level": 44
+       },
+       "profs": {
+        "zanjutsu": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "D",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "C",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "S",
+         "xp": 0
+        },
+        "bakudo": {
+         "rank": "S",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "B",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Zanpakutō",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "hado_byakurai",
+        "hado_sokatsui",
+        "bakudo_enkosen",
+        "danku",
+        "kaido"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Zanpakutō",
+          "kind": "zanpakuto",
+          "tier": "sealed",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         },
+         {
+          "id": "g2",
+          "name": "Kidō",
+          "kind": "kido_art",
+          "tier": "high",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": "g2"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "4385f95f-3974-5fb5-b9e4-d8a08cebee6a",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Shuhei",
+    "color": "#212121",
+    "category": "Soul Society",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Shūhei Hisagi",
+      "isRegex": false
+     },
+     {
+      "pattern": "Shūhei",
+      "isRegex": false
+     },
+     {
+      "pattern": "Hisagi",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 75,
+        "defense": 75,
+        "offense": 75,
+        "mobility": 69,
+        "initiative": 69,
+        "intellect": 69,
+        "kido": 64,
+        "reiatsu": 69,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "A",
+        "level": 47
+       },
+       "profs": {
+        "zanjutsu": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "B",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "C",
+         "xp": 0
+        },
+        "bakudo": {
+         "rank": "C",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "D",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Kazeshini",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "shikai_release",
+        "shikai_special",
+        "shunpo",
+        "flash_counter",
+        "riposte_step"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Kazeshini",
+          "kind": "zanpakuto",
+          "tier": "shikai",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "9e97bd83-573b-5fe9-9ddd-2ac2b0c81b28",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Toshiro",
+    "color": "#0097A7",
+    "category": "Soul Society",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Tōshirō Hitsugaya",
+      "isRegex": false
+     },
+     {
+      "pattern": "Hitsugaya",
+      "isRegex": false
+     },
+     {
+      "pattern": "Toshiro Hitsugaya",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 71,
+        "defense": 71,
+        "offense": 61,
+        "mobility": 77,
+        "initiative": 77,
+        "intellect": 77,
+        "kido": 88,
+        "reiatsu": 71,
+        "mov": 4
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "S",
+        "level": 53
+       },
+       "profs": {
+        "zanjutsu": {
+         "rank": "S",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "S",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "SS",
+         "xp": 0
+        },
+        "bakudo": {
+         "rank": "S",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "B",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Hyōrinmaru",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "bankai",
+        "shikai_special",
+        "shikai_full",
+        "shunpo",
+        "hado_sokatsui"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Hyōrinmaru",
+          "kind": "zanpakuto",
+          "tier": "bankai",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         },
+         {
+          "id": "g2",
+          "name": "Kidō",
+          "kind": "kido_art",
+          "tier": "high",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": "g2"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "59f9c7e1-2fc7-5216-8f23-3416404d8bb9",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Rangiku",
+    "color": "#FFB300",
+    "category": "Soul Society",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Rangiku Matsumoto",
+      "isRegex": false
+     },
+     {
+      "pattern": "Matsumoto",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 75,
+        "defense": 75,
+        "offense": 64,
+        "mobility": 75,
+        "initiative": 75,
+        "intellect": 69,
+        "kido": 69,
+        "reiatsu": 86,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "A",
+        "level": 45
+       },
+       "profs": {
+        "zanjutsu": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "B",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "B",
+         "xp": 0
+        },
+        "bakudo": {
+         "rank": "B",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Haineko",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "shikai_special",
+        "shikai_full",
+        "shunpo",
+        "hado_shakkaho",
+        "riposte_step"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Haineko",
+          "kind": "zanpakuto",
+          "tier": "shikai",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "f7ed138e-60c2-56ef-8ad7-edafd6f856dc",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Kenpachi",
+    "color": "#111111",
+    "category": "Soul Society",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Kenpachi Zaraki",
+      "isRegex": false
+     },
+     {
+      "pattern": "Zaraki",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 98,
+        "defense": 98,
+        "offense": 98,
+        "mobility": 82,
+        "initiative": 82,
+        "intellect": 87,
+        "kido": 66,
+        "reiatsu": 98,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "S",
+        "level": 57
+       },
+       "profs": {
+        "zanjutsu": {
+         "rank": "SS",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "SS",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "A",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "D",
+         "xp": 0
+        },
+        "bakudo": {
+         "rank": "D",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "D",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Nozarashi",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "reiatsu_crush",
+        "berserk_reiatsu",
+        "last_stand",
+        "iron_fist",
+        "bloodlust"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Nozarashi",
+          "kind": "zanpakuto",
+          "tier": "sealed",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "90edb022-2e52-50f3-9e13-cb31372df37d",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Ikkaku",
+    "color": "#C62828",
+    "category": "Soul Society",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Ikkaku Madarame",
+      "isRegex": false
+     },
+     {
+      "pattern": "Madarame",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 73,
+        "defense": 73,
+        "offense": 78,
+        "mobility": 68,
+        "initiative": 68,
+        "intellect": 62,
+        "kido": 56,
+        "reiatsu": 68,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "A",
+        "level": 48
+       },
+       "profs": {
+        "zanjutsu": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "B",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "C",
+         "xp": 0
+        },
+        "bakudo": {
+         "rank": "C",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Hōzukimaru",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "bankai",
+        "shikai_special",
+        "iron_fist",
+        "last_stand",
+        "berserk_reiatsu"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Hōzukimaru",
+          "kind": "zanpakuto",
+          "tier": "bankai",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "ed4a05c0-7868-5d13-9fad-36369b26c451",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Yumichika",
+    "color": "#6A1B9A",
+    "category": "Soul Society",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Yumichika Ayasegawa",
+      "isRegex": false
+     },
+     {
+      "pattern": "Ayasegawa",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 77,
+        "defense": 77,
+        "offense": 77,
+        "mobility": 82,
+        "initiative": 82,
+        "intellect": 66,
+        "kido": 71,
+        "reiatsu": 88,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "A",
+        "level": 47
+       },
+       "profs": {
+        "zanjutsu": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "B",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "D",
+         "xp": 0
+        },
+        "bakudo": {
+         "rank": "D",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Ruri'iro Kujaku",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "shikai_release",
+        "shikai_special",
+        "shunpo",
+        "riposte_step",
+        "hado_shakkaho"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Ruri'iro Kujaku",
+          "kind": "zanpakuto",
+          "tier": "shikai",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "71c392e9-cfea-575a-9ca2-b293d2e11349",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Mayuri",
+    "color": "#9C27B0",
+    "category": "Soul Society",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Mayuri Kurotsuchi",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 74,
+        "defense": 74,
+        "offense": 58,
+        "mobility": 69,
+        "initiative": 69,
+        "intellect": 88,
+        "kido": 88,
+        "reiatsu": 79,
+        "mov": 4
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "S",
+        "level": 53
+       },
+       "profs": {
+        "zanjutsu": {
+         "rank": "S",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "S",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "SS",
+         "xp": 0
+        },
+        "bakudo": {
+         "rank": "SS",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Ashisogi Jizō",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "bankai",
+        "shikai_special",
+        "hado_raikoho",
+        "danku",
+        "kaido"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Ashisogi Jizō",
+          "kind": "zanpakuto",
+          "tier": "bankai",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         },
+         {
+          "id": "g2",
+          "name": "Kidō",
+          "kind": "kido_art",
+          "tier": "forbidden",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": "g2"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "6ca0d2d4-6ba5-57f6-945b-4a5e2c2e2b70",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Nemu",
+    "color": "#4A148C",
+    "category": "Soul Society",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Nemu Kurotsuchi",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 78,
+        "defense": 78,
+        "offense": 67,
+        "mobility": 73,
+        "initiative": 73,
+        "intellect": 73,
+        "kido": 78,
+        "reiatsu": 40,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "B",
+        "level": 44
+       },
+       "profs": {
+        "bakudo": {
+         "rank": "B",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "S",
+         "xp": 0
+        },
+        "zanjutsu": {
+         "rank": "A",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "iron_fist",
+        "bakudo_enkosen",
+        "hado_sokatsui"
+       ],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "7e76e60d-cfc8-5582-bf35-a70220f6cbd7",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Jushiro",
+    "color": "#78909C",
+    "category": "Soul Society",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Jūshirō Ukitake",
+      "isRegex": false
+     },
+     {
+      "pattern": "Ukitake",
+      "isRegex": false
+     },
+     {
+      "pattern": "Jūshirō",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 68,
+        "defense": 68,
+        "offense": 68,
+        "mobility": 78,
+        "initiative": 78,
+        "intellect": 92,
+        "kido": 92,
+        "reiatsu": 92,
+        "mov": 4
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "S",
+        "level": 54
+       },
+       "profs": {
+        "zanjutsu": {
+         "rank": "SS",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "S",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "SS",
+         "xp": 0
+        },
+        "bakudo": {
+         "rank": "SS",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "S",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Sōgyo no Kotowari",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "shikai_special",
+        "shikai_full",
+        "danku",
+        "bakudo_hyapporankan",
+        "kaido"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Sōgyo no Kotowari",
+          "kind": "zanpakuto",
+          "tier": "shikai",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         },
+         {
+          "id": "g2",
+          "name": "Kidō",
+          "kind": "kido_art",
+          "tier": "forbidden",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": "g2"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "282f3792-6e59-55f3-843b-8a1978bf711e",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Rukia",
+    "color": "#1565C0",
+    "category": "Soul Society",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Rukia Kuchiki",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 80,
+        "defense": 80,
+        "offense": 63,
+        "mobility": 86,
+        "initiative": 86,
+        "intellect": 90,
+        "kido": 96,
+        "reiatsu": 86,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "A",
+        "level": 49
+       },
+       "profs": {
+        "zanjutsu": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "A",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "A",
+         "xp": 0
+        },
+        "bakudo": {
+         "rank": "A",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "B",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Sode no Shirayuki",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "shikai_special",
+        "shikai_full",
+        "hado_sokatsui",
+        "bakudo_rikujo",
+        "shunpo"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Sode no Shirayuki",
+          "kind": "zanpakuto",
+          "tier": "shikai",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         },
+         {
+          "id": "g2",
+          "name": "Kidō",
+          "kind": "kido_art",
+          "tier": "mid",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": "g2"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "49077346-2ee5-55b3-872e-df7c802d03b7",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Akon",
+    "color": "#00695C",
+    "category": "Soul Society",
+    "imageFit": "",
+    "aliases": [],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 57,
+        "defense": 57,
+        "offense": 46,
+        "mobility": 51,
+        "initiative": 51,
+        "intellect": 78,
+        "kido": 83,
+        "reiatsu": 41,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "C",
+        "level": 34
+       },
+       "profs": {
+        "bakudo": {
+         "rank": "B",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "D",
+         "xp": 0
+        },
+        "zanjutsu": {
+         "rank": "D",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "hado_shakkaho",
+        "bakudo_enkosen",
+        "hado_byakurai"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Kidō",
+          "kind": "kido_art",
+          "tier": "mid",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "80bd0b4d-607f-5f44-8602-a2b0943bc1f3",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Rin",
+    "color": "#00897B",
+    "category": "Soul Society",
+    "imageFit": "",
+    "aliases": [],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 52,
+        "defense": 52,
+        "offense": 52,
+        "mobility": 52,
+        "initiative": 52,
+        "intellect": 58,
+        "kido": 58,
+        "reiatsu": 42,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "C",
+        "level": 33
+       },
+       "profs": {
+        "bakudo": {
+         "rank": "C",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "C",
+         "xp": 0
+        },
+        "zanjutsu": {
+         "rank": "C",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "hado_byakurai",
+        "bakudo_sai"
+       ],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "ee654a28-ec9e-59c4-898f-8f8f0f1daa6e",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Hiyosu",
+    "color": "#BF360C",
+    "category": "Soul Society",
+    "imageFit": "",
+    "aliases": [],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 48,
+        "defense": 48,
+        "offense": 48,
+        "mobility": 43,
+        "initiative": 43,
+        "intellect": 59,
+        "kido": 64,
+        "reiatsu": 38,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "C",
+        "level": 29
+       },
+       "profs": {
+        "bakudo": {
+         "rank": "C",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "D",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "D",
+         "xp": 0
+        },
+        "zanjutsu": {
+         "rank": "D",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "hado_byakurai",
+        "bakudo_sai"
+       ],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "40a35cbc-cc6f-52d7-82f4-0b3385693675",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Aizen",
+    "color": "#4A148C",
+    "category": "Espada",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Sōsuke Aizen",
+      "isRegex": false
+     },
+     {
+      "pattern": "Sōsuke",
+      "isRegex": false
+     },
+     {
+      "pattern": "Sosuke",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 92,
+        "defense": 92,
+        "offense": 86,
+        "mobility": 86,
+        "initiative": 86,
+        "intellect": 97,
+        "kido": 97,
+        "reiatsu": 97,
+        "mov": 4
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "S",
+        "level": 61
+       },
+       "profs": {
+        "zanjutsu": {
+         "rank": "SS",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "S",
+         "xp": 0
+        },
+        "sonido": {
+         "rank": "S",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "SS",
+         "xp": 0
+        },
+        "bakudo": {
+         "rank": "SS",
+         "xp": 0
+        },
+        "cero": {
+         "rank": "A",
+         "xp": 0
+        },
+        "pesquisa": {
+         "rank": "SS",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Kyōka Suigetsu",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "shikai_special",
+        "shikai_full",
+        "hado_hiryu",
+        "bakudo_hyapporankan",
+        "reiatsu_crush"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Kyōka Suigetsu",
+          "kind": "zanpakuto",
+          "tier": "shikai",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         },
+         {
+          "id": "g2",
+          "name": "Kidō",
+          "kind": "kido_art",
+          "tier": "forbidden",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": "g2"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "66f178eb-a247-5146-a231-923e8b4bb870",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Harribel",
+    "color": "#F57C00",
+    "category": "Espada",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Tier Harribel",
+      "isRegex": false
+     },
+     {
+      "pattern": "Tier",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 94,
+        "defense": 94,
+        "offense": 88,
+        "mobility": 83,
+        "initiative": 83,
+        "intellect": 83,
+        "kido": 77,
+        "reiatsu": 88,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Arrancar",
+        "tier": "S",
+        "level": 56
+       },
+       "profs": {
+        "zanjutsu": {
+         "rank": "S",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "A",
+         "xp": 0
+        },
+        "sonido": {
+         "rank": "A",
+         "xp": 0
+        },
+        "cero": {
+         "rank": "S",
+         "xp": 0
+        },
+        "bala": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hierro": {
+         "rank": "A",
+         "xp": 0
+        },
+        "pesquisa": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Tiburón",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "resurreccion",
+        "cero_sincronizado",
+        "hierro",
+        "flash_counter",
+        "hollow_regeneration"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Tiburón",
+          "kind": "zanpakuto",
+          "tier": "resurreccion",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "7494f7a9-3610-57fd-ae3d-e237ed52dac9",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Grimmjow",
+    "color": "#03A9F4",
+    "category": "Espada",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Grimmjow Jaegerjaquez",
+      "isRegex": false
+     },
+     {
+      "pattern": "Jaegerjaquez",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 80,
+        "defense": 80,
+        "offense": 85,
+        "mobility": 85,
+        "initiative": 85,
+        "intellect": 63,
+        "kido": 63,
+        "reiatsu": 80,
+        "mov": 4
+       },
+       "meta": {
+        "faction": "Arrancar",
+        "tier": "S",
+        "level": 54
+       },
+       "profs": {
+        "zanjutsu": {
+         "rank": "S",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "S",
+         "xp": 0
+        },
+        "sonido": {
+         "rank": "S",
+         "xp": 0
+        },
+        "cero": {
+         "rank": "S",
+         "xp": 0
+        },
+        "bala": {
+         "rank": "S",
+         "xp": 0
+        },
+        "hierro": {
+         "rank": "A",
+         "xp": 0
+        },
+        "pesquisa": {
+         "rank": "B",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Pantera",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "resurreccion",
+        "cero_sincronizado",
+        "hierro",
+        "flash_counter",
+        "berserk_reiatsu"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Pantera",
+          "kind": "zanpakuto",
+          "tier": "resurreccion",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "280fdc96-3a99-5d76-97b4-f8509bffd5e5",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Gantenbainne",
+    "color": "#E65100",
+    "category": "Privaron Espada",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Gantenbainne Mosqueda",
+      "isRegex": false
+     },
+     {
+      "pattern": "Mosqueda",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 75,
+        "defense": 75,
+        "offense": 69,
+        "mobility": 59,
+        "initiative": 59,
+        "intellect": 69,
+        "kido": 69,
+        "reiatsu": 75,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Arrancar",
+        "tier": "A",
+        "level": 46
+       },
+       "profs": {
+        "cero": {
+         "rank": "A",
+         "xp": 0
+        },
+        "bala": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hierro": {
+         "rank": "A",
+         "xp": 0
+        },
+        "pesquisa": {
+         "rank": "B",
+         "xp": 0
+        },
+        "sonido": {
+         "rank": "B",
+         "xp": 0
+        },
+        "zanjutsu": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Zanpakutō",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "resurreccion",
+        "cero_sincronizado",
+        "hierro",
+        "hollow_regeneration"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Zanpakutō",
+          "kind": "zanpakuto",
+          "tier": "resurreccion",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "66d032fd-627a-5821-a577-879fa84d3aef",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Ginjo",
+    "color": "#BF360C",
+    "category": "Xcution",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Kūgo Ginjō",
+      "isRegex": false
+     },
+     {
+      "pattern": "Kugo",
+      "isRegex": false
+     },
+     {
+      "pattern": "Kūgo",
+      "isRegex": false
+     },
+     {
+      "pattern": "Ginjō",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 76,
+        "defense": 76,
+        "offense": 76,
+        "mobility": 76,
+        "initiative": 76,
+        "intellect": 70,
+        "kido": 65,
+        "reiatsu": 76,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Fullbringer",
+        "tier": "S",
+        "level": 53
+       },
+       "profs": {
+        "fullbring_control": {
+         "rank": "SS",
+         "xp": 0
+        },
+        "object_resonance": {
+         "rank": "S",
+         "xp": 0
+        },
+        "combat_adaptation": {
+         "rank": "SS",
+         "xp": 0
+        },
+        "reiatsu_manipulation": {
+         "rank": "S",
+         "xp": 0
+        },
+        "spiritual_awareness": {
+         "rank": "S",
+         "xp": 0
+        },
+        "durability": {
+         "rank": "S",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "S",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Cross of Scaffold",
+        "prof": "fullbring_control",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "cross_of_scaffold",
+        "fullbring_strike",
+        "bringer_light",
+        "invade_object",
+        "last_stand"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Cross of Scaffold",
+          "kind": "fullbring",
+          "tier": "fullbring",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "88323709-e382-5629-b9e7-e3060b421d88",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Tsukishima",
+    "color": "#1B5E20",
+    "category": "Xcution",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Shūkurō Tsukishima",
+      "isRegex": false
+     },
+     {
+      "pattern": "Shukuro",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 77,
+        "defense": 77,
+        "offense": 72,
+        "mobility": 83,
+        "initiative": 83,
+        "intellect": 88,
+        "kido": 88,
+        "reiatsu": 77,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Fullbringer",
+        "tier": "A",
+        "level": 52
+       },
+       "profs": {
+        "fullbring_control": {
+         "rank": "A",
+         "xp": 0
+        },
+        "object_resonance": {
+         "rank": "A",
+         "xp": 0
+        },
+        "combat_adaptation": {
+         "rank": "S",
+         "xp": 0
+        },
+        "reiatsu_manipulation": {
+         "rank": "A",
+         "xp": 0
+        },
+        "spiritual_awareness": {
+         "rank": "A",
+         "xp": 0
+        },
+        "durability": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "B",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Book of the End",
+        "prof": "fullbring_control",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "fullbring_strike",
+        "bringer_light",
+        "invade_object",
+        "reiatsu_burst"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Book of the End",
+          "kind": "fullbring",
+          "tier": "complete",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "932d06ea-38d7-53d5-883c-ff6ac85b8ece",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Riruka",
+    "color": "#E91E63",
+    "category": "Xcution",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Riruka Dokugamine",
+      "isRegex": false
+     },
+     {
+      "pattern": "Dokugamine",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 62,
+        "defense": 62,
+        "offense": 51,
+        "mobility": 67,
+        "initiative": 67,
+        "intellect": 72,
+        "kido": 67,
+        "reiatsu": 67,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Fullbringer",
+        "tier": "B",
+        "level": 42
+       },
+       "profs": {
+        "fullbring_control": {
+         "rank": "B",
+         "xp": 0
+        },
+        "object_resonance": {
+         "rank": "A",
+         "xp": 0
+        },
+        "combat_adaptation": {
+         "rank": "B",
+         "xp": 0
+        },
+        "reiatsu_manipulation": {
+         "rank": "B",
+         "xp": 0
+        },
+        "spiritual_awareness": {
+         "rank": "B",
+         "xp": 0
+        },
+        "durability": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "D",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Dollhouse",
+        "prof": "fullbring_control",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "fullbring_strike",
+        "invade_object"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Dollhouse",
+          "kind": "fullbring",
+          "tier": "fullbring",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "610a3efd-fb0a-5773-9595-d8e8eefbe7f2",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Jackie",
+    "color": "#4E342E",
+    "category": "Xcution",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Jackie Tristan",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 60,
+        "defense": 60,
+        "offense": 60,
+        "mobility": 71,
+        "initiative": 71,
+        "intellect": 55,
+        "kido": 55,
+        "reiatsu": 60,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Fullbringer",
+        "tier": "B",
+        "level": 43
+       },
+       "profs": {
+        "fullbring_control": {
+         "rank": "A",
+         "xp": 0
+        },
+        "object_resonance": {
+         "rank": "A",
+         "xp": 0
+        },
+        "combat_adaptation": {
+         "rank": "A",
+         "xp": 0
+        },
+        "reiatsu_manipulation": {
+         "rank": "B",
+         "xp": 0
+        },
+        "spiritual_awareness": {
+         "rank": "B",
+         "xp": 0
+        },
+        "durability": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Fullbring object",
+        "prof": "fullbring_control",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "fullbring_strike",
+        "invade_object",
+        "iron_fist"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Fullbring object",
+          "kind": "fullbring",
+          "tier": "fullbring",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "ea891a42-9b1b-5c30-9c01-b9b3721f3c1f",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Giriko",
+    "color": "#5D4037",
+    "category": "Xcution",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Giriko Kutsuzawa",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 66,
+        "defense": 66,
+        "offense": 66,
+        "mobility": 66,
+        "initiative": 66,
+        "intellect": 61,
+        "kido": 56,
+        "reiatsu": 61,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Fullbringer",
+        "tier": "A",
+        "level": 45
+       },
+       "profs": {
+        "fullbring_control": {
+         "rank": "A",
+         "xp": 0
+        },
+        "object_resonance": {
+         "rank": "A",
+         "xp": 0
+        },
+        "combat_adaptation": {
+         "rank": "B",
+         "xp": 0
+        },
+        "reiatsu_manipulation": {
+         "rank": "B",
+         "xp": 0
+        },
+        "spiritual_awareness": {
+         "rank": "B",
+         "xp": 0
+        },
+        "durability": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "B",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Fullbring object",
+        "prof": "fullbring_control",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "fullbring_strike",
+        "bringer_light",
+        "invade_object"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Fullbring object",
+          "kind": "fullbring",
+          "tier": "fullbring",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "16d42e0c-d7d2-54ad-af68-f987286e4bc1",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Hiyori",
+    "color": "#FF5252",
+    "category": "Vizard",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Hiyori Sarugaki",
+      "isRegex": false
+     },
+     {
+      "pattern": "Sarugaki",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 82,
+        "defense": 82,
+        "offense": 76,
+        "mobility": 93,
+        "initiative": 93,
+        "intellect": 76,
+        "kido": 71,
+        "reiatsu": 87,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Vizard",
+        "tier": "A",
+        "level": 49
+       },
+       "profs": {
+        "bakudo": {
+         "rank": "D",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "D",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "A",
+         "xp": 0
+        },
+        "zanjutsu": {
+         "rank": "A",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "E",
+         "xp": 0
+        },
+        "cero": {
+         "rank": "B",
+         "xp": 0
+        },
+        "bala": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hierro": {
+         "rank": "B",
+         "xp": 0
+        },
+        "pesquisa": {
+         "rank": "B",
+         "xp": 0
+        },
+        "sonido": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Kubikiri Orochi",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "hollow_mask",
+        "shikai_special",
+        "vizard_cero",
+        "shunpo",
+        "last_stand"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Kubikiri Orochi",
+          "kind": "zanpakuto",
+          "tier": "shikai",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "7ace1e2f-37ad-5bba-a722-befecfb1968a",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Aikawa",
+    "color": "#FF8F00",
+    "category": "Vizard",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Love Aikawa",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 85,
+        "defense": 85,
+        "offense": 80,
+        "mobility": 85,
+        "initiative": 85,
+        "intellect": 74,
+        "kido": 69,
+        "reiatsu": 80,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Vizard",
+        "tier": "A",
+        "level": 51
+       },
+       "profs": {
+        "bakudo": {
+         "rank": "C",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "A",
+         "xp": 0
+        },
+        "zanjutsu": {
+         "rank": "A",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "D",
+         "xp": 0
+        },
+        "cero": {
+         "rank": "C",
+         "xp": 0
+        },
+        "bala": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hierro": {
+         "rank": "B",
+         "xp": 0
+        },
+        "pesquisa": {
+         "rank": "B",
+         "xp": 0
+        },
+        "sonido": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Tengumaru",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "hollow_mask",
+        "shikai_special",
+        "vizard_cero",
+        "iron_fist",
+        "mask_fortitude"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Tengumaru",
+          "kind": "zanpakuto",
+          "tier": "shikai",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "f74b2e62-5969-513c-a015-1f9293e6bda2",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Rose",
+    "color": "#FFF59D",
+    "category": "Vizard",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Rōjūrō Ōtoribashi",
+      "isRegex": false
+     },
+     {
+      "pattern": "Rojuro",
+      "isRegex": false
+     },
+     {
+      "pattern": "Otoribashi",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 80,
+        "defense": 80,
+        "offense": 75,
+        "mobility": 97,
+        "initiative": 97,
+        "intellect": 86,
+        "kido": 92,
+        "reiatsu": 97,
+        "mov": 4
+       },
+       "meta": {
+        "faction": "Vizard",
+        "tier": "S",
+        "level": 53
+       },
+       "profs": {
+        "bakudo": {
+         "rank": "C",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "S",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "B",
+         "xp": 0
+        },
+        "zanjutsu": {
+         "rank": "A",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "D",
+         "xp": 0
+        },
+        "cero": {
+         "rank": "C",
+         "xp": 0
+        },
+        "bala": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hierro": {
+         "rank": "B",
+         "xp": 0
+        },
+        "pesquisa": {
+         "rank": "B",
+         "xp": 0
+        },
+        "sonido": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Kinshara",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "bankai",
+        "hollow_mask",
+        "shikai_special",
+        "vizard_cero",
+        "shunpo"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Kinshara",
+          "kind": "zanpakuto",
+          "tier": "bankai",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "21b4ac13-6801-51d9-ba1f-5d1d5c8b5760",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Kensei",
+    "color": "#607D8B",
+    "category": "Vizard",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Kensei Muguruma",
+      "isRegex": false
+     },
+     {
+      "pattern": "Muguruma",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 87,
+        "defense": 87,
+        "offense": 87,
+        "mobility": 81,
+        "initiative": 81,
+        "intellect": 70,
+        "kido": 65,
+        "reiatsu": 76,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Vizard",
+        "tier": "S",
+        "level": 53
+       },
+       "profs": {
+        "bakudo": {
+         "rank": "C",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "S",
+         "xp": 0
+        },
+        "zanjutsu": {
+         "rank": "A",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "D",
+         "xp": 0
+        },
+        "cero": {
+         "rank": "C",
+         "xp": 0
+        },
+        "bala": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hierro": {
+         "rank": "B",
+         "xp": 0
+        },
+        "pesquisa": {
+         "rank": "B",
+         "xp": 0
+        },
+        "sonido": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Tachikaze",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "bankai",
+        "hollow_mask",
+        "shikai_special",
+        "iron_fist",
+        "vizard_cero"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Tachikaze",
+          "kind": "zanpakuto",
+          "tier": "bankai",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "d8735348-0581-515c-bc47-5f9a663a233a",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Mashiro",
+    "color": "#76FF03",
+    "category": "Vizard",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Kuna",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 80,
+        "defense": 80,
+        "offense": 75,
+        "mobility": 92,
+        "initiative": 92,
+        "intellect": 86,
+        "kido": 80,
+        "reiatsu": 86,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Vizard",
+        "tier": "A",
+        "level": 50
+       },
+       "profs": {
+        "bakudo": {
+         "rank": "D",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "D",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "B",
+         "xp": 0
+        },
+        "zanjutsu": {
+         "rank": "A",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "E",
+         "xp": 0
+        },
+        "cero": {
+         "rank": "C",
+         "xp": 0
+        },
+        "bala": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hierro": {
+         "rank": "B",
+         "xp": 0
+        },
+        "pesquisa": {
+         "rank": "C",
+         "xp": 0
+        },
+        "sonido": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Kannonbiraki Benihime Aratame",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "hollow_mask",
+        "shikai_special",
+        "shunpo",
+        "vizard_cero",
+        "mask_fortitude"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Kannonbiraki Benihime Aratame",
+          "kind": "zanpakuto",
+          "tier": "shikai",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "7ec10df0-b397-5c57-9ce1-e0c4456eefe9",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Hachi",
+    "color": "#E1BEE7",
+    "category": "Vizard",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Hachigen Ushōda",
+      "isRegex": false
+     },
+     {
+      "pattern": "Hachigen",
+      "isRegex": false
+     },
+     {
+      "pattern": "Ushōda",
+      "isRegex": false
+     },
+     {
+      "pattern": "Ushoda",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 93,
+        "defense": 93,
+        "offense": 87,
+        "mobility": 71,
+        "initiative": 71,
+        "intellect": 87,
+        "kido": 82,
+        "reiatsu": 76,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Vizard",
+        "tier": "A",
+        "level": 51
+       },
+       "profs": {
+        "bakudo": {
+         "rank": "S",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "S",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "B",
+         "xp": 0
+        },
+        "zanjutsu": {
+         "rank": "B",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "C",
+         "xp": 0
+        },
+        "cero": {
+         "rank": "D",
+         "xp": 0
+        },
+        "bala": {
+         "rank": "D",
+         "xp": 0
+        },
+        "hierro": {
+         "rank": "C",
+         "xp": 0
+        },
+        "pesquisa": {
+         "rank": "S",
+         "xp": 0
+        },
+        "sonido": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "bakudo_hyapporankan",
+        "danku",
+        "hado_hiryu",
+        "kaido",
+        "mask_fortitude"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Kidō",
+          "kind": "kido_art",
+          "tier": "high",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "22978556-a505-5421-9b62-538f6dd9f567",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Lisa",
+    "color": "#3F51B5",
+    "category": "Vizard",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Lisa Yadōmaru",
+      "isRegex": false
+     },
+     {
+      "pattern": "Yadōmaru",
+      "isRegex": false
+     },
+     {
+      "pattern": "Yadomaru",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 79,
+        "defense": 79,
+        "offense": 74,
+        "mobility": 96,
+        "initiative": 96,
+        "intellect": 85,
+        "kido": 85,
+        "reiatsu": 85,
+        "mov": 4
+       },
+       "meta": {
+        "faction": "Vizard",
+        "tier": "A",
+        "level": 50
+       },
+       "profs": {
+        "bakudo": {
+         "rank": "C",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "S",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "B",
+         "xp": 0
+        },
+        "zanjutsu": {
+         "rank": "A",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "D",
+         "xp": 0
+        },
+        "cero": {
+         "rank": "C",
+         "xp": 0
+        },
+        "bala": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hierro": {
+         "rank": "B",
+         "xp": 0
+        },
+        "pesquisa": {
+         "rank": "B",
+         "xp": 0
+        },
+        "sonido": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Haguro Tonbo",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "hollow_mask",
+        "shikai_special",
+        "shunpo",
+        "flash_counter",
+        "vizard_cero"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Haguro Tonbo",
+          "kind": "zanpakuto",
+          "tier": "shikai",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "498750bd-3f2f-5c28-aba0-be169f18102d",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Neliel",
+    "color": "#26A69A",
+    "category": "Espada",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Nel",
+      "isRegex": false
+     },
+     {
+      "pattern": "Neliel Tu Oderschvank",
+      "isRegex": false
+     },
+     {
+      "pattern": "Nel Tu",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 94,
+        "defense": 94,
+        "offense": 94,
+        "mobility": 88,
+        "initiative": 88,
+        "intellect": 83,
+        "kido": 72,
+        "reiatsu": 83,
+        "mov": 4
+       },
+       "meta": {
+        "faction": "Arrancar",
+        "tier": "S",
+        "level": 55
+       },
+       "profs": {
+        "cero": {
+         "rank": "S",
+         "xp": 0
+        },
+        "bala": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hierro": {
+         "rank": "S",
+         "xp": 0
+        },
+        "pesquisa": {
+         "rank": "B",
+         "xp": 0
+        },
+        "sonido": {
+         "rank": "S",
+         "xp": 0
+        },
+        "zanjutsu": {
+         "rank": "S",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Gamuza",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "resurreccion",
+        "cero_sincronizado",
+        "hierro",
+        "flash_counter",
+        "last_stand"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Gamuza",
+          "kind": "zanpakuto",
+          "tier": "resurreccion",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "b5a40ac5-cc00-56b8-a112-e3f5780846eb",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Pesche",
+    "color": "#78909C",
+    "category": "Arrancar",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Pesche Guatiche",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 36,
+        "defense": 36,
+        "offense": 36,
+        "mobility": 36,
+        "initiative": 36,
+        "intellect": 41,
+        "kido": 36,
+        "reiatsu": 41,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Arrancar",
+        "tier": "D",
+        "level": 25
+       },
+       "profs": {
+        "cero": {
+         "rank": "D",
+         "xp": 0
+        },
+        "bala": {
+         "rank": "D",
+         "xp": 0
+        },
+        "hierro": {
+         "rank": "C",
+         "xp": 0
+        },
+        "pesquisa": {
+         "rank": "B",
+         "xp": 0
+        },
+        "sonido": {
+         "rank": "C",
+         "xp": 0
+        },
+        "zanjutsu": {
+         "rank": "D",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "D",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "cero_debil"
+       ],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "269839dc-286b-537c-bfd3-30744ffc4c82",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Dondochakka",
+    "color": "#81C784",
+    "category": "Arrancar",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Dondochakka Birstanne",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 38,
+        "defense": 38,
+        "offense": 43,
+        "mobility": 22,
+        "initiative": 22,
+        "intellect": 22,
+        "kido": 16,
+        "reiatsu": 32,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Arrancar",
+        "tier": "D",
+        "level": 25
+       },
+       "profs": {
+        "cero": {
+         "rank": "D",
+         "xp": 0
+        },
+        "bala": {
+         "rank": "D",
+         "xp": 0
+        },
+        "hierro": {
+         "rank": "B",
+         "xp": 0
+        },
+        "pesquisa": {
+         "rank": "D",
+         "xp": 0
+        },
+        "sonido": {
+         "rank": "D",
+         "xp": 0
+        },
+        "zanjutsu": {
+         "rank": "D",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "hierro_hardening"
+       ],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "f6d17338-9a7c-5fab-b173-79bbf727b661",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Hanataro",
+    "color": "#43A047",
+    "category": "Soul Society",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Hanatarō Yamada",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 50,
+        "defense": 50,
+        "offense": 34,
+        "mobility": 50,
+        "initiative": 50,
+        "intellect": 61,
+        "kido": 71,
+        "reiatsu": 45,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "C",
+        "level": 29
+       },
+       "profs": {
+        "bakudo": {
+         "rank": "C",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "E",
+         "xp": 0
+        },
+        "zanjutsu": {
+         "rank": "D",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "kaido",
+        "kaido_minor",
+        "bakudo_sai"
+       ],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "d8778036-aa22-58a3-8324-6512659b2990",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Shusuke",
+    "color": "#388E3C",
+    "category": "Soul Society",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Shūsuke Amagai",
+      "isRegex": false
+     },
+     {
+      "pattern": "Amagai",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 64,
+        "defense": 64,
+        "offense": 64,
+        "mobility": 69,
+        "initiative": 69,
+        "intellect": 64,
+        "kido": 69,
+        "reiatsu": 75,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "A",
+        "level": 45
+       },
+       "profs": {
+        "bakudo": {
+         "rank": "B",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "B",
+         "xp": 0
+        },
+        "zanjutsu": {
+         "rank": "S",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Zanpakutō",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "shikai_release",
+        "shikai_special",
+        "shunpo",
+        "hado_sokatsui",
+        "riposte_step"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Zanpakutō",
+          "kind": "zanpakuto",
+          "tier": "shikai",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         },
+         {
+          "id": "g2",
+          "name": "Kidō",
+          "kind": "kido_art",
+          "tier": "mid",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": "g2"
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "3f880d3f-5356-5a0c-8790-6598a35f9b0e",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Kiyone",
+    "color": "#0288D1",
+    "category": "Soul Society",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Kiyone Kotetsu",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 57,
+        "defense": 57,
+        "offense": 57,
+        "mobility": 57,
+        "initiative": 57,
+        "intellect": 52,
+        "kido": 47,
+        "reiatsu": 52,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "C",
+        "level": 35
+       },
+       "profs": {
+        "bakudo": {
+         "rank": "C",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "C",
+         "xp": 0
+        },
+        "zanjutsu": {
+         "rank": "B",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "D",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Zanpakutō",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "shunpo",
+        "iron_fist"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Zanpakutō",
+          "kind": "zanpakuto",
+          "tier": "sealed",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "f24ff43b-562f-583b-b68e-79a01d45debb",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Sentaro",
+    "color": "#E65100",
+    "category": "Soul Society",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Sentaro Kotsubaki",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 57,
+        "defense": 57,
+        "offense": 57,
+        "mobility": 46,
+        "initiative": 46,
+        "intellect": 36,
+        "kido": 31,
+        "reiatsu": 41,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "C",
+        "level": 33
+       },
+       "profs": {
+        "bakudo": {
+         "rank": "D",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "D",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "B",
+         "xp": 0
+        },
+        "zanjutsu": {
+         "rank": "B",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Zanpakutō",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "iron_fist",
+        "last_stand"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Zanpakutō",
+          "kind": "zanpakuto",
+          "tier": "sealed",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "03ead369-4ed2-511b-bfda-89a42d369316",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Don Kanonji",
+    "color": "#7B1FA2",
+    "category": "Karakura Town",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Don",
+      "isRegex": false
+     },
+     {
+      "pattern": "Kanonji",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 31,
+        "defense": 31,
+        "offense": 25,
+        "mobility": 31,
+        "initiative": 31,
+        "intellect": 37,
+        "kido": 25,
+        "reiatsu": 52,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Spiritual Human",
+        "tier": "D",
+        "level": 20
+       },
+       "profs": {
+        "reiryoku_sensitivity": {
+         "rank": "C",
+         "xp": 0
+        },
+        "barrier_generation": {
+         "rank": "D",
+         "xp": 0
+        },
+        "healing_restoration": {
+         "rank": "D",
+         "xp": 0
+        },
+        "spiritual_projection": {
+         "rank": "D",
+         "xp": 0
+        },
+        "combat_instinct": {
+         "rank": "D",
+         "xp": 0
+        },
+        "defensive_resilience": {
+         "rank": "D",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "87825649-3126-5ab1-aa5f-95aa8ba0490b",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Yachiru",
+    "color": "#FF4081",
+    "category": "Soul Society",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Yachiru Kusajishi",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 67,
+        "defense": 67,
+        "offense": 78,
+        "mobility": 89,
+        "initiative": 89,
+        "intellect": 72,
+        "kido": 46,
+        "reiatsu": 78,
+        "mov": 4
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "A",
+        "level": 45
+       },
+       "profs": {
+        "zanjutsu": {
+         "rank": "A",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "S",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "S",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "E",
+         "xp": 0
+        },
+        "bakudo": {
+         "rank": "E",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "E",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Zanpakutō",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "shunpo",
+        "flash_counter",
+        "riposte_step",
+        "reiatsu_burst",
+        "iron_fist"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Zanpakutō",
+          "kind": "zanpakuto",
+          "tier": "sealed",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "9759dc82-fc07-52c0-8a91-9e7fb17ece28",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Yukio",
+    "color": "#0288D1",
+    "category": "Xcution",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Yukio Hans Vorarlberna",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 54,
+        "defense": 54,
+        "offense": 44,
+        "mobility": 81,
+        "initiative": 81,
+        "intellect": 81,
+        "kido": 81,
+        "reiatsu": 49,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Fullbringer",
+        "tier": "B",
+        "level": 44
+       },
+       "profs": {
+        "fullbring_control": {
+         "rank": "A",
+         "xp": 0
+        },
+        "object_resonance": {
+         "rank": "A",
+         "xp": 0
+        },
+        "combat_adaptation": {
+         "rank": "S",
+         "xp": 0
+        },
+        "reiatsu_manipulation": {
+         "rank": "A",
+         "xp": 0
+        },
+        "spiritual_awareness": {
+         "rank": "S",
+         "xp": 0
+        },
+        "durability": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Fullbring object",
+        "prof": "fullbring_control",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "fullbring_strike",
+        "invade_object"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Fullbring object",
+          "kind": "fullbring",
+          "tier": "fullbring",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "81eb9704-87be-5a30-a884-dabba8eba606",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Moe",
+    "color": "#F57F17",
+    "category": "Xcution",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Moe Shishigawara",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 43,
+        "defense": 43,
+        "offense": 37,
+        "mobility": 32,
+        "initiative": 32,
+        "intellect": 32,
+        "kido": 27,
+        "reiatsu": 27,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Fullbringer",
+        "tier": "C",
+        "level": 28
+       },
+       "profs": {
+        "fullbring_control": {
+         "rank": "C",
+         "xp": 0
+        },
+        "object_resonance": {
+         "rank": "C",
+         "xp": 0
+        },
+        "combat_adaptation": {
+         "rank": "D",
+         "xp": 0
+        },
+        "reiatsu_manipulation": {
+         "rank": "D",
+         "xp": 0
+        },
+        "spiritual_awareness": {
+         "rank": "D",
+         "xp": 0
+        },
+        "durability": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hand_to_hand": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Fullbring object",
+        "prof": "fullbring_control",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "fullbring_strike"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Fullbring object",
+          "kind": "fullbring",
+          "tier": "fullbring",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "fb7456bd-a5d1-57c5-8371-0e55727eb0c2",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Shinji",
+    "color": "#FBC02D",
+    "category": "Vizard",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Shinji Hirako",
+      "isRegex": false
+     },
+     {
+      "pattern": "Hirako",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 87,
+        "defense": 87,
+        "offense": 81,
+        "mobility": 97,
+        "initiative": 97,
+        "intellect": 93,
+        "kido": 93,
+        "reiatsu": 87,
+        "mov": 4
+       },
+       "meta": {
+        "faction": "Vizard",
+        "tier": "S",
+        "level": 54
+       },
+       "profs": {
+        "bakudo": {
+         "rank": "B",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "S",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "A",
+         "xp": 0
+        },
+        "zanjutsu": {
+         "rank": "A",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "C",
+         "xp": 0
+        },
+        "cero": {
+         "rank": "B",
+         "xp": 0
+        },
+        "bala": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hierro": {
+         "rank": "B",
+         "xp": 0
+        },
+        "pesquisa": {
+         "rank": "A",
+         "xp": 0
+        },
+        "sonido": {
+         "rank": "S",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Sakanade",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "bankai",
+        "hollow_mask",
+        "shikai_special",
+        "vizard_cero",
+        "shunpo"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Sakanade",
+          "kind": "zanpakuto",
+          "tier": "bankai",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "6e2705a0-5d29-5e26-b367-0e9333ed4872",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Bawabawa",
+    "color": "#9E9D24",
+    "category": "Hollow",
+    "imageFit": "",
+    "aliases": [],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 34,
+        "defense": 34,
+        "offense": 39,
+        "mobility": 28,
+        "initiative": 28,
+        "intellect": 12,
+        "kido": 10,
+        "reiatsu": 23,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Arrancar",
+        "tier": "D",
+        "level": 21
+       },
+       "profs": {
+        "cero": {
+         "rank": "D",
+         "xp": 0
+        },
+        "bala": {
+         "rank": "D",
+         "xp": 0
+        },
+        "hierro": {
+         "rank": "C",
+         "xp": 0
+        },
+        "pesquisa": {
+         "rank": "E",
+         "xp": 0
+        },
+        "sonido": {
+         "rank": "E",
+         "xp": 0
+        },
+        "zanjutsu": {
+         "rank": "E",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "D",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "hierro"
+       ],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "acd356b8-3030-584f-b781-830da3211438",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Kurumadani",
+    "color": "#795548",
+    "category": "Karakura Town",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Zennosuke Kurumadani",
+      "isRegex": false
+     },
+     {
+      "pattern": "Zennosuke",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 60,
+        "defense": 60,
+        "offense": 54,
+        "mobility": 54,
+        "initiative": 54,
+        "intellect": 65,
+        "kido": 60,
+        "reiatsu": 60,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Shinigami",
+        "tier": "B",
+        "level": 37
+       },
+       "profs": {
+        "bakudo": {
+         "rank": "B",
+         "xp": 0
+        },
+        "kido": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hoho": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "C",
+         "xp": 0
+        },
+        "zanjutsu": {
+         "rank": "B",
+         "xp": 0
+        },
+        "healing_kido": {
+         "rank": "C",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Zanpakutō",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "hado_byakurai",
+        "bakudo_enkosen",
+        "shunpo",
+        "riposte_step"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Zanpakutō",
+          "kind": "zanpakuto",
+          "tier": "sealed",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "2ab784a3-9ff4-5f84-9776-786d4509c84d",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Loly",
+    "color": "#5e93c4",
+    "category": "Fracción",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Loly Aivirrne",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 40,
+        "defense": 40,
+        "offense": 35,
+        "mobility": 45,
+        "initiative": 45,
+        "intellect": 40,
+        "kido": 35,
+        "reiatsu": 45,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Arrancar",
+        "tier": "C",
+        "level": 32
+       },
+       "profs": {
+        "cero": {
+         "rank": "D",
+         "xp": 0
+        },
+        "bala": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hierro": {
+         "rank": "C",
+         "xp": 0
+        },
+        "pesquisa": {
+         "rank": "C",
+         "xp": 0
+        },
+        "sonido": {
+         "rank": "C",
+         "xp": 0
+        },
+        "zanjutsu": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "D",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Escolopendra",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "cero_debil"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Escolopendra",
+          "kind": "zanpakuto",
+          "tier": "resurreccion",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "5e631877-0d5f-57cf-93e1-f874a027fe53",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Menoly",
+    "color": "#7fa05a",
+    "category": "Fracción",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Menoly Mallia",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 49,
+        "defense": 49,
+        "offense": 43,
+        "mobility": 54,
+        "initiative": 54,
+        "intellect": 49,
+        "kido": 43,
+        "reiatsu": 54,
+        "mov": 2
+       },
+       "meta": {
+        "faction": "Arrancar",
+        "tier": "C",
+        "level": 30
+       },
+       "profs": {
+        "cero": {
+         "rank": "D",
+         "xp": 0
+        },
+        "bala": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hierro": {
+         "rank": "C",
+         "xp": 0
+        },
+        "pesquisa": {
+         "rank": "C",
+         "xp": 0
+        },
+        "sonido": {
+         "rank": "C",
+         "xp": 0
+        },
+        "zanjutsu": {
+         "rank": "C",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "D",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": null,
+       "status": null,
+       "abilities": [
+        "cero_debil"
+       ],
+       "xp": 0,
+       "level": null
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "8babb421-49e2-5af8-9580-7ab04d1728fb",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Sung-Sun",
+    "color": "#b58a4a",
+    "category": "Fracción",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Cyan Sung-Sun",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 68,
+        "defense": 68,
+        "offense": 63,
+        "mobility": 73,
+        "initiative": 73,
+        "intellect": 79,
+        "kido": 79,
+        "reiatsu": 68,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Arrancar",
+        "tier": "B",
+        "level": 43
+       },
+       "profs": {
+        "cero": {
+         "rank": "B",
+         "xp": 0
+        },
+        "bala": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hierro": {
+         "rank": "B",
+         "xp": 0
+        },
+        "pesquisa": {
+         "rank": "A",
+         "xp": 0
+        },
+        "sonido": {
+         "rank": "B",
+         "xp": 0
+        },
+        "zanjutsu": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "B",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Cierva",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "resurreccion",
+        "cero_debil",
+        "hierro",
+        "flash_counter"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Cierva",
+          "kind": "zanpakuto",
+          "tier": "resurreccion",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "27a8b097-20ea-5c50-b7fa-883d72343670",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Mila Rose",
+    "color": "#9a6fb0",
+    "category": "Fracción",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Franceska Mila Rose",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 66,
+        "defense": 66,
+        "offense": 66,
+        "mobility": 66,
+        "initiative": 66,
+        "intellect": 55,
+        "kido": 50,
+        "reiatsu": 60,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Arrancar",
+        "tier": "B",
+        "level": 43
+       },
+       "profs": {
+        "cero": {
+         "rank": "B",
+         "xp": 0
+        },
+        "bala": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hierro": {
+         "rank": "A",
+         "xp": 0
+        },
+        "pesquisa": {
+         "rank": "B",
+         "xp": 0
+        },
+        "sonido": {
+         "rank": "A",
+         "xp": 0
+        },
+        "zanjutsu": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Leona",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "resurreccion",
+        "hierro",
+        "flash_counter",
+        "iron_fist"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Leona",
+          "kind": "zanpakuto",
+          "tier": "resurreccion",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   },
+   {
+    "id": "e43660fa-4e0c-5aeb-b12c-d2e1722e047b",
+    "imageUrl": "",
+    "images": [],
+    "lorebook": null,
+    "name": "Emilou",
+    "color": "#4fa3a0",
+    "category": "Fracción",
+    "imageFit": "",
+    "aliases": [
+     {
+      "pattern": "Emilou Apacci",
+      "isRegex": false
+     }
+    ],
+    "imagePrompt": "",
+    "imageNegative": "",
+    "statusOverrides": {},
+    "combat": {
+     "version": 2,
+     "types": {
+      "bleach": {
+       "stats": {
+        "endurance": 67,
+        "defense": 67,
+        "offense": 67,
+        "mobility": 73,
+        "initiative": 73,
+        "intellect": 57,
+        "kido": 51,
+        "reiatsu": 62,
+        "mov": 3
+       },
+       "meta": {
+        "faction": "Arrancar",
+        "tier": "B",
+        "level": 43
+       },
+       "profs": {
+        "cero": {
+         "rank": "B",
+         "xp": 0
+        },
+        "bala": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hierro": {
+         "rank": "B",
+         "xp": 0
+        },
+        "pesquisa": {
+         "rank": "B",
+         "xp": 0
+        },
+        "sonido": {
+         "rank": "A",
+         "xp": 0
+        },
+        "zanjutsu": {
+         "rank": "B",
+         "xp": 0
+        },
+        "hakuda": {
+         "rank": "A",
+         "xp": 0
+        }
+       },
+       "pools": {},
+       "growth": {},
+       "unknown": {},
+       "history": [],
+       "weapon": {
+        "name": "Zanpakutō",
+        "prof": "zanjutsu",
+        "power": 0
+       },
+       "status": null,
+       "abilities": [
+        "resurreccion",
+        "cero_debil",
+        "hierro",
+        "flash_counter"
+       ],
+       "xp": 0,
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Zanpakutō",
+          "kind": "zanpakuto",
+          "tier": "resurreccion",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
+      }
+     },
+     "conditions": [],
+     "dead": false
+    }
+   }
+  ],
+  "personaData": {},
+  "master_items": {}
+ }
+}
