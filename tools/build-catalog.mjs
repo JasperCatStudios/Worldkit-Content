@@ -116,9 +116,23 @@ for (const f of list('workflows', n => n.endsWith('.json'))) {
     items.push({ type: 'workflow', name: titleCase(f.replace('.workflow.json', '')), file: `workflows/${f}`, description: 'A ComfyUI workflow for the Phone. Copy it, then paste it into the Phone\'s ComfyUI workflow box.' });
 }
 
-// Art (information only: it is copied by hand)
+// LoRAs are too big for a git repository. loras/<name>.lora.json says what one is and where it can be downloaded:
+// { "name": "...", "description": "...", "link": "https://..." }
+for (const f of list('loras', n => n.endsWith('.lora.json'))) {
+    const d = json(`loras/${f}`);
+    if (!/^https:\/\//.test(String(d.link || ''))) throw new Error(`loras/${f} needs a "link" that starts with https://`);
+    items.push({ type: 'lora', name: String(d.name || titleCase(f.replace('.lora.json', ''))), file: `loras/${f}`, link: d.link, description: String(d.description || '') });
+}
+
+// Animation data: files for making figures outside SillyTavern
+for (const f of list('animation', n => /\.(json|zip)$/i.test(n))) {
+    items.push({ type: 'animation', name: titleCase(f.replace(/\.(json|zip)$/i, '')), file: `animation/${f}`, description: 'Movement data for making battle figures.' });
+}
+
+// Folders under art/, sprites/ and maps/ are not listed here: the Content Kit finds them by itself. The one entry below is
+// for versions of Worldkit that do not.
 if (fs.existsSync(path.join(root, 'art', 'fire-emblem'))) {
-    items.push({ type: 'art', name: 'Fire Emblem artwork', file: 'art/fire-emblem/banners/neutral.png', description: 'House banners, weapon icons and crest icons. Copy the art folder into data/<your user>/user/images/worldkit-art/ (see the README).' });
+    items.push({ type: 'art', name: 'Fire Emblem artwork', file: 'art/fire-emblem/banners/neutral.png', description: 'House banners, weapon icons and crest icons. Used straight from the download.' });
 }
 
 // Sizes, in bytes, so the extension can show what a download weighs before anyone presses it. An item is its file;

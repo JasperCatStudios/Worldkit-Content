@@ -2,11 +2,11 @@
 
 Optional sample content for the [Worldkit extension](https://github.com/JasperCatStudios/WorldKit): a sample world, a lorebook, character packs and artwork, so you can try combat without making anything first. The extension works without any of this and does not download it. Nothing here is built in: you import it yourself, the same way you would import something a friend sent you. The franchise packs carry no portraits, no personal characters and no lorebook entries.
 
-**Getting it, the easy way:** in SillyTavern open the Worldkit menu, then **Content Kit** in the side list. The address of this repository is already filled in. Press **Download**, and SillyTavern fetches it with git the same way Extensions, Install extension does. The tab then lists everything in `catalog.json` with an **Import** button on each (worlds, character packs, the lorebook, regex scripts) or a **Copy** button (workflows and Internal States templates). Press **Update** later to get new content. Nothing is imported until you press its button, and nothing is deleted. This repository carries a `manifest.json` that loads no code, because SillyTavern's installer needs one; it shows in the extension list and does nothing there.
+**Getting it, the easy way:** in SillyTavern open the Worldkit menu, then **Content Kit** in the side list. The address of this repository is already filled in. The tab lists what is here, and you press **Import**, **Download** or **Copy** on the pieces you want; only those are fetched. (Older versions of Worldkit have one **Download** button that fetches everything first.) Nothing is imported until you press its button. This repository carries a `manifest.json` that loads no code, because SillyTavern's installer needs one; it shows in the extension list and does nothing there.
 
 **Getting it by hand:** press the green **Code** button on this page and choose **Download ZIP**, then unzip it anywhere (not inside SillyTavern's extensions folder). Import the files you want from there, as described below.
 
-**For the repository's owner:** after adding or renaming a file, run `node tools/build-catalog.mjs` and commit `catalog.json` with the change.
+**For the repository's owner:** after adding or renaming a file, run `node tools/build-catalog.mjs` and commit `catalog.json` with the change. A new folder under `art/`, `sounds/`, `sprites/` or `maps/` becomes a pack people can choose by itself. WorldKit itself carries no game art: it belongs here, and nothing here is ever required.
 
 ```
 Worldkit-Content/
@@ -15,6 +15,11 @@ Worldkit-Content/
   characters/    character packs, each with combat sheets filled in
   items/         item databases for the Inventory tab (items and presets); import from the Content Kit under Item databases
   regex/         SillyTavern regex scripts that dress the bond, vitals and inventory blocks under replies, plus three looks (parchment, persona, tactical)
+  sprites/       (planned) battle figures: one folder is one pack to choose
+  maps/          (planned) battle map pictures: one folder is one pack; an optional ground.json says which tiles are what
+  loras/         (planned) picture styles: small .lora.json files with a link, because the files are too big for git
+  animation/     (planned) movement data for making battle figures
+  sounds/        sound packs: one folder with a map.json is one pack
   art/           optional Fire Emblem artwork: house banners, weapon icons and crest icons
   narrator-cards/ an example narrator card (one card that voices a whole cast) with original names; import it in SillyTavern like any character card
   presets/       SillyTavern Chat Completion presets (a simple "Assistant" preset for use with the modules); import it from the Content Kit under Presets

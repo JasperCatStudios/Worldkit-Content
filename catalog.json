@@ -981,7 +981,7 @@
       "type": "art",
       "name": "Fire Emblem artwork",
       "file": "art/fire-emblem/banners/neutral.png",
-      "description": "House banners, weapon icons and crest icons. Copy the art folder into data/<your user>/user/images/worldkit-art/ (see the README).",
+      "description": "House banners, weapon icons and crest icons. Used straight from the download.",
       "size": 16213024
     }
   ]
