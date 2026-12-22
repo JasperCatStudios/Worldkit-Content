@@ -51,7 +51,7 @@ Combat sheets for a cast from each of the built-in worlds. The rules themselves 
 | Characters | World file | World type | Who |
 | --- | --- | --- | --- |
 | `characters/fire-emblem-three-houses-academy.characters.json` | `worlds/fire-emblem-three-houses-academy_system.json` | Fire Emblem | 49 people on their official starting stats. Byleth is the protagonist |
-| `characters/fire-emblem-three-houses-war.characters.json` | `worlds/fire-emblem-three-houses-war_system.json` | Fire Emblem | the same 49 on their official maximum stats, for after the timeskip |
+| `characters/fire-emblem-three-houses-war.characters.json` | (one for each route is on its way) | Fire Emblem | the same 49 on their official maximum stats, for after the timeskip |
 | `characters/bleach-arrancar-arc.characters.json` | `worlds/bleach-arrancar-arc_system.json` | Bleach | 109 people as they stand in the Arrancar arc |
 | `characters/bleach-lost-agent-arc.characters.json` | `worlds/bleach-lost-agent-arc_system.json` | Bleach | 83 people, with Xcution |
 | `characters/bleach-blood-war-arc.characters.json` | `worlds/bleach-blood-war-arc_system.json` | Bleach | 111 people, with the Sternritter |

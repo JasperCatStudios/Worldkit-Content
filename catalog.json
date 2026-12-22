@@ -52,13 +52,6 @@
       "size": 153784
     },
     {
-      "type": "system",
-      "name": "Fire Emblem: Three Houses, War phase",
-      "file": "worlds/fire-emblem-three-houses-war_system.json",
-      "description": "49 characters with combat sheets, their family trees and circles, and the Fire Emblem rules switched on. No portraits, no lorebook.",
-      "size": 156202
-    },
-    {
       "type": "characters",
       "name": "Black Clover",
       "file": "characters/black-clover.characters.json",
@@ -148,13 +141,6 @@
       "file": "families/fire-emblem-three-houses-academy.families.json",
       "description": "63 family links and 19 circles. Import the characters first. Holds spoilers.",
       "size": 31777
-    },
-    {
-      "type": "families",
-      "name": "Fire Emblem: Three Houses, War phase",
-      "file": "families/fire-emblem-three-houses-war.families.json",
-      "description": "63 family links and 20 circles. Import the characters first. Holds spoilers.",
-      "size": 33458
     },
     {
       "type": "lorebook",
