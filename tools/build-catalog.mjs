@@ -150,6 +150,10 @@ if (fs.existsSync(path.join(root, 'art', 'fire-emblem'))) {
     items.push({ type: 'art', name: 'Fire Emblem artwork', file: 'art/fire-emblem/banners/neutral.png', description: 'House banners. Used straight from the download.' });
 }
 
+// Which pictures each sprite pack holds, for a kit that was downloaded whole: a browser cannot list a folder.
+const packs = Object.fromEntries(list('sprites', n => fs.statSync(path.join(root, 'sprites', n)).isDirectory()).map(dir => [dir, list(`sprites/${dir}`, n => /\.(webp|png)$/i.test(n))]));
+fs.writeFileSync(path.join(root, 'sprites', 'index.json'), `${JSON.stringify(packs, null, 1)}\n`);
+
 // Sizes, in bytes, so the extension can show what a download weighs before anyone presses it. An item is its file;
 // artwork is its whole folder; a sound pack (when there is one) is the sum of its map and every audio file.
 const dirSize = (dir) => {

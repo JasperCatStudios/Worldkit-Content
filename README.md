@@ -16,6 +16,7 @@ Worldkit-Content/
   items/         item databases for the Inventory tab (items and presets); import from the Content Kit under Item databases
   regex/         SillyTavern regex scripts that dress the bond, vitals and inventory blocks under replies, plus three looks (parchment, persona, tactical)
   sprites/       battle figures and effects: one folder is one pack to choose
+    battle-effects/  every element, weapon hits, healing and guarding for the battle map (any world)
     spirit-effects/  beams, spells, barriers, sword cuts, petals and playing cards for the battle map (Bleach rules)
   maps/          (planned) battle map pictures: one folder is one pack; an optional ground.json says which tiles are what
   loras/         (planned) picture styles: small .lora.json files with a link, because the files are too big for git
@@ -118,6 +119,14 @@ The audio was generated with ElevenLabs Sound Effects v3 under the author's own 
 
 - **A world:** Combat, Settings, World types, **Export** on a custom world gives a `.json` file anyone can import with **Import a world type file**.
 - **Characters:** the character export now includes combat sheets. Importing a file from somebody else adds the people next to yours; names already in use are renamed unless you choose otherwise.
+
+## Battle effects
+
+`sprites/battle-effects/` has a hit, a critical hit and something that flies for fire, thunder, ice, water, wind, earth, plant, light, dark and anti-magic, simpler ones for blood, poison, space and illusion, and plain weapon hits, healing, wards and releases. It is original pixel art from the same script as below. The files are named `Battle Fire` and so on, so they never replace your own `fire.effect.webp`. The battle map's sounds come from `sounds/effects/` and `sounds/common/`.
+
+## Your own maps, shared by every profile
+
+Put battle map pictures in `local/maps/`, and optionally their ground in `local/ground.json`, then run `node tools/build-local.mjs`. Git ignores `local/`, so nothing in it is published. Updating keeps it; removing the kit deletes it, so keep a copy.
 
 ## Spirit energy effects
 

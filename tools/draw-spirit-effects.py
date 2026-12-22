@@ -1,7 +1,7 @@
-"""Draws the "Spirit energy" battle effects: beams, shots and bursts, as pixel art, from formulas alone.
+"""Draws the "Spirit energy" and "Battle" (elements, weapons, healing) effects: beams, shots and bursts, as pixel art, from formulas alone.
 
 No picture is read or traced: every shape below is worked out here, so the result is original and free to share with the kit.
-    python tools/draw-spirit-effects.py            writes sprites/spirit-effects/*.webp
+    python tools/draw-spirit-effects.py            writes sprites/spirit-effects/*.webp and sprites/battle-effects/*.webp
 Needs numpy and Pillow. Each file is a strip of square frames, pointing right (see WorldKit, src/combat-map-art.js).
 """
 import os, sys
@@ -11,6 +11,7 @@ from PIL import Image
 
 N, UP = 96, 2                      # frames are drawn at N x N and doubled, so the pixels stay crisp
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(__file__), '..', 'sprites', 'spirit-effects')
+BATTLE = os.path.join(OUT, '..', 'battle-effects')
 Y, X = np.mgrid[0:N, 0:N].astype(float)
 X = (X + .5) / N * 2 - 1           # -1 left .. 1 right
 Y = (Y + .5) / N * 2 - 1
@@ -27,7 +28,10 @@ PAL = {
     'petaldark': hexes('5c1a44 8c2f5c b8487f d9729f f0a3be'),
     'reishi': hexes('0a4f8f 1f9fe0 62d8ff b8f5ff ffffff'), 'gold': hexes('7d4a07 d08a12 ffc53d ffe88f ffffff'),
     'steel': hexes('2f3a4a 6d7f94 b4c2d1 e4ecf3 ffffff'), 'ash': hexes('3a3340 6c6172 9c90a0 cfc5cf f2ecf0'),
-    'green': hexes('0c5a35 1ea35c 55d98a b4f7c8 ffffff'), 'bone': hexes('5a0f18 b3262f e9d9c4 fff5e4 ffffff'),
+    'water': hexes('0a2f6e 1766b8 2fa3e6 8fe0ff f2fdff'), 'wind': hexes('1c6b58 4fbf9c 97ecc9 d3fbe9 ffffff'), 'earth': hexes('3b2413 7a4e28 b07c45 dcb27a fbe6c0'),
+    'leaf': hexes('123d12 2f7d22 6abf35 b6e86a f4ffd0'), 'shadow': hexes('0b0612 2a1246 5a2a91 9a5fd6 e3c8ff'), 'holy': hexes('a87412 f0bf3c ffe88a fff8d2 ffffff'),
+    'anti': hexes('05030a 160a12 3a0a14 a3122a ff5a6a'), 'space': hexes('12104a 3a2fa0 6f6af0 7fe3ff ffffff'), 'dream': hexes('4a1a5c 9a3fb0 e07ad6 ffc4ef ffffff'),
+    'blood': hexes('2e0208 7a0614 c4122a f0485a ffc0c0'), 'venom': hexes('2a0f3a 5b2a7d 7fb52a b9ea4a f3ffc0'), 'green': hexes('0c5a35 1ea35c 55d98a b4f7c8 ffffff'), 'bone': hexes('5a0f18 b3262f e9d9c4 fff5e4 ffffff'),
 }
 
 def noise(seed, fx, fy, shift=0., bands=5):
@@ -58,7 +62,8 @@ def run(j): DRAW[j[0]](*j[1], **j[2])
 def save(name, frames):
     strip = np.concatenate(frames, 1)
     im = Image.fromarray(strip, 'RGBA').resize((strip.shape[1] * UP, N * UP), Image.NEAREST)
-    im.save(os.path.join(OUT, name + '.webp'), lossless=True, quality=100, method=6)
+    # The elements and the plain blows are a pack of their own, for every world.
+    im.save(os.path.join(BATTLE if name.startswith('Battle ') else OUT, name + '.webp'), lossless=True, quality=100, method=6)
 
 # ---------------------------------------------------------------- beams: fills the frame from left to right
 GROW = [(.45, .55), (1.1, 1.), (1.3, 1.1), (1.3, .96), (1.3, 1.08), (1.3, .8), (1.3, .42), (1.3, .15)]   # how far, how wide
@@ -527,8 +532,205 @@ def thrust(name, pal):
         out.append(img)
     save(name + '.effect', out)
 
+# ---------------------------------------------------------------- the elements
+@job
+def blaze(name, seed=61, size=1., pal='fire'):
+    """Fire that leaps up around somebody and burns out from below."""
+    out = []; q = np.random.default_rng(seed); tongues = [(q.uniform(-.62, .62), q.uniform(.7, 1.5), q.uniform(.2, .34), q.uniform(0, 6.28)) for _ in range(9)]
+    for i in range(13):
+        t = i / 12; g = min(1, t * 2.6) * size; gone = max(0, t - .55) / .45; v = np.zeros_like(X)
+        for x, h, w, ph in tongues:
+            up = (.88 - Y) / (h * g + 1e-3); sway = .13 * np.sin(up * 5 - i * 1.1 + ph) * np.clip(up, 0, 1)
+            body = 1 - np.abs(X - x * size - sway) / (w * size * np.clip(1 - up, 0, 1) ** .75 * (1 + .5 * np.clip(up * 3, 0, 1) * (up < .35)) + 1e-3)
+            v = np.maximum(v, np.clip(body, 0, 1) ** .7 * (up > -.02) * (up < 1) * (1.05 - .55 * np.clip(up, 0, 1)))
+        v = v * (noise(seed + 2, 11, 13, 0) + 1.15 > gone * 2.1 + .25 * gone * (Y + 1)); img = paint(np.clip(v, 0, 1), pal)
+        for _ in range(16):
+            x, sp, ph = q.uniform(-.8, .8), .7 + (_ % 5) * .2, (_ * .37) % 1; y = .8 - ((t * sp + ph) % 1) * 1.8
+            if .15 < t < .95: img = over(img, paint(np.clip(1 - np.hypot(X - x, Y - y) / .035, 0, 1), pal, (.02, .1, .3, .5, .8)))
+        out.append(img)
+    save(name + '.effect', out)
+
+@job
+def strike(name, pal='bolt', bolts=1, seed=63):
+    """Lightning from above: the bolt, the flash where it hits, and sparks that crawl away."""
+    out = []
+    for i in range(11):
+        t = i / 10; img = blank(); r = np.random.default_rng(seed + i // 2)
+        for b in range(bolts):
+            on = t - b * .12
+            if 0 <= on < .55:
+                x0 = (b - (bolts - 1) / 2) * .55; ys = np.linspace(-1.1, .8, 9); xs = x0 + np.cumsum(r.uniform(-.2, .2, 9)); xs = x0 + (xs - np.linspace(xs[0], xs[-1], 9)); w = .12 * (1 - on)
+                for k in range(8):
+                    img = line(img, (xs[k], ys[k]), (xs[k + 1], ys[k + 1]), w, pal)
+                    if k in (2, 4, 6): img = line(img, (xs[k], ys[k]), (xs[k] + r.uniform(-.55, .55), ys[k] + r.uniform(.15, .4)), w * .55, pal)
+        if .05 < t < .6: img = over(img, paint(np.clip(1.1 - np.hypot(X, (Y - .72) * 1.7) / (.6 * (1 - t)), 0, 1), pal))
+        if t > .2:
+            for k in range(7):
+                a = r.uniform(0, 6.28); d = r.uniform(.25, .85); x, y = np.cos(a) * d, .15 + np.sin(a) * d * .8; z = .055 * (1.1 - t); img = line(line(img, (x, y), (x + .09, y - .11), z, pal), (x + .09, y - .11), (x + .2, y - .02), z, pal)
+        out.append(img)
+    save(name + '.effect', out)
+
+@job
+def splash(name, pal='water', seed=65, size=1.):
+    """A wave that breaks over somebody: a crown of water, then drops falling back."""
+    out = []; q = np.random.default_rng(seed); arms = [(q.uniform(-1, 1), q.uniform(.75, 1.25), q.uniform(.1, .17)) for _ in range(13)]
+    for i in range(12):
+        t = i / 11; img = blank(); high = np.sin(np.pi * min(1, .1 + t * 1.0)) * size
+        v = np.clip(1 - np.abs(np.hypot(X, (Y - .74) * 3.2) - .3 - .65 * t) / (.2 * (1.1 - t)), 0, 1); img = over(img, paint(v * (Y < .99), pal))
+        for dx, h, w in arms:
+            s = np.linspace(0, 1, 14); px = dx * (.25 + .6 * s * (.5 + t)); py = .78 - h * high * 1.35 * np.sin(s * np.pi * .62); v = np.zeros_like(X)
+            for u, x, y in zip(s, px, py): v = np.maximum(v, 1 - np.hypot(X - x, Y - y) / (w * (1.15 - .5 * u) * (1.1 - .7 * t) + 1e-3))
+            img = over(img, paint(np.clip(v, 0, 1), pal, (.05, .3, .52, .74, .9)))
+        for k in range(20):
+            a, sp, x0 = (k * 2.4) % 3.14, .8 + (k % 4) * .22, 0; x = np.cos(a) * sp * t * 1.05; y = .5 - np.sin(a) * sp * 1.9 * t + 2.1 * t * t
+            if .15 < t: img = over(img, paint(np.clip(1 - np.hypot(X - x, Y - y) / .05, 0, 1), pal, (.02, .15, .4, .6, .8)))
+        out.append(img)
+    save(name + '.effect', out)
+
+@job
+def whirl(name, pal='wind', seed=67, blades=3):
+    """A whirlwind around somebody, with cuts of air flying off it."""
+    out = []
+    for i in range(12):
+        t = i / 11; g = min(1, t * 3); fade = 1 if t < .7 else (1 - t) / .3; h = (Y + .95) / 1.85; img = blank()
+        w = (.78 - .5 * h) * g; inside = (np.abs(X) < w) & (h > 0) & (h < 1); turn = np.arcsin(np.clip(X / (w + 1e-3), -1, 1)); band = np.sin(h * 17 + turn * 1.5 - i * 1.9 + .8 * noise(seed, 5, 5))
+        v = np.where(inside & (band > .25 + .5 * (1 - fade)), .25 + .55 * band * (.55 + .45 * np.cos(turn)), 0); img = over(img, paint(v, pal, (.1, .32, .5, .64, .74)))
+        for k in range(blades):
+            q = (t * 1.7 - k * .22)
+            if 0 < q < .7:
+                a = k * 2.3 + .5; cx, cy = np.cos(a) * q * 1.1, np.sin(a) * q * .7 - .05; r1 = np.hypot(X - cx, Y - cy); r2 = np.hypot(X - cx + np.cos(a) * .16, Y - cy + np.sin(a) * .16); img = over(img, paint(np.clip(np.minimum((.34 - r1) * 9, (r2 - .33) * 9), 0, 1), pal, (.05, .2, .4, .6, .8)))
+        out.append(img)
+    save(name + '.effect', out)
+
+@job
+def rocks(name, pal='earth', seed=69, count=7, size=1.):
+    """Slabs of stone break out of the ground and fall apart."""
+    out = []; q = np.random.default_rng(seed); slabs = sorted([(q.uniform(-.68, .68), q.uniform(.55, 1.3) * size, q.uniform(.13, .22), q.uniform(-.25, .25)) for _ in range(count)], key=lambda s: -s[1])
+    for i in range(12):
+        t = i / 11; g = min(1, t * 3) ** .6; fall = max(0, t - .62) / .38; img = blank()
+        for n, (x, h, w, lean) in enumerate(slabs):
+            top = .88 - h * g * (1 - fall * .9); ang = x + lean * (.88 - Y); side = (X - ang) / w; edge = top + .13 * np.abs(side + .3) + .05 * np.sin(side * 5 + n)
+            on = (np.abs(side) < 1 - .28 * np.clip((.88 - Y) / (h + 1e-3), 0, 1)) & (Y > edge) & (Y < .9); v = np.where(on, np.where(side < -.3, .8, np.where(side < .35, .55, .32)), 0); v = np.where(on & (np.abs(np.sin(Y * 11 + side * 2 + n)) < .12), .12, v); v = np.where(on & (Y < edge + .07), .92, v); img = over(img, paint(v, pal, (.1, .3, .5, .72, .9)))
+        for k in range(16):
+            a = .35 + (k * .61) % 2.4; sp = .7 + (k % 4) * .25; x, y = np.cos(a) * sp * t * 1.15, .7 - np.sin(a) * sp * 1.8 * t + 1.9 * t * t; z = .035 + .02 * (k % 3)
+            if t > .1 and y < .92: box(img, x - z, y - z, x + z, y + z, (PAL[pal][0], PAL[pal][2]))
+        dust = np.clip(1 - np.hypot((X) / (.5 + .55 * t), (Y - .86) * 4) , 0, 1) * (noise(seed, 14, 9, t * 2) > t * 1.3 - .75); img = over(img, paint(dust * .62, pal, (.08, .3, .45, .58, 2)))
+        out.append(img)
+    save(name + '.effect', out)
+
+@job
+def thorns(name, pal='leaf', seed=71, count=6):
+    """Vines whip up from the ground, with thorns, and leaves are torn loose."""
+    out = []; q = np.random.default_rng(seed); vines = [(q.uniform(-.75, .75), q.uniform(-.7, .7), q.uniform(1.1, 1.65), q.uniform(0, 6.28)) for _ in range(count)]
+    for i in range(12):
+        t = i / 11; g = min(1, t * 2.4); fade = 1 if t < .72 else (1 - t) / .28; img = blank()
+        for x, bend, h, ph in vines:
+            s = np.linspace(0, 1, 34); s = s[s <= g]; v = np.zeros_like(X)
+            for u in s:
+                px, py = x + bend * u * u * .9 + .12 * np.sin(u * 8 + ph), .92 - h * u; v = np.maximum(v, 1 - np.hypot(X - px, Y - py) / ((.085 - .05 * u) * fade + 1e-3))
+            img = over(img, paint(np.clip(v, 0, 1), pal, (.05, .3, .55, .8, .95)))
+            for u in s[3::5]:
+                px, py = x + bend * u * u * .9 + .12 * np.sin(u * 8 + ph), .92 - h * u; d = .13 * fade
+                if d > .03: img = line(img, (px, py), (px + d * (1 if int(u * 34) % 2 else -1), py - d * .6), .03, pal)
+        for k in range(14):
+            a = k * 2.4; d = .25 + t * (.5 + .1 * (k % 5)); lay(img, petal(np.cos(a) * d, .1 + np.sin(a) * d * .8, .09 * min(1, t * 3) * (1.2 - t * .7) + 1e-3, a + t * 6), pal)
+        out.append(img)
+    save(name + '.effect', out)
+
+@job
+def rays(name, pal='holy', seed=73, size=1.):
+    """Light falls on somebody from above and opens into a star."""
+    out = []
+    for i in range(12):
+        t = i / 11; fall = min(1, t * 3); fade = 1 if t < .65 else (1 - t) / .35; img = blank(); w = .32 * size * fade * (1 - .45 * t)
+        col = np.clip(1 - np.abs(X) / (w * (1 + .12 * np.sin(Y * 9 + i)) + 1e-3), 0, 1) * (Y < -1 + 1.75 * fall); img = over(img, paint(col ** .8 * .9, pal, (.06, .25, .45, .65, .85)))
+        if t > .22:
+            k = min(1, (t - .22) * 4) * fade * size
+            for n in range(4):
+                a = n * np.pi / 4 + .02 * i; L = (.98 if n % 2 == 0 else .62) * k; c, s = np.cos(a), np.sin(a); u, v2 = X * c + (Y - .1) * s, -X * s + (Y - .1) * c; img = over(img, paint(np.clip((1 - np.abs(u) / (L + 1e-3)) * 1.1 - np.abs(v2) / (.11 * k + 1e-3), 0, 1), pal))
+        for n in range(12):
+            a = n * 2.4; d = .3 + .6 * ((t + n * .13) % 1); x, y = np.cos(a) * d, .1 + np.sin(a) * d
+            if .25 < t < .95: img = over(img, paint(np.clip(1 - np.abs(X - x) / .045 - np.abs(Y - y) / .045, 0, 1), pal, (.02, .1, .2, .4, .6)))
+        out.append(img)
+    save(name + '.effect', out)
+
+@job
+def maw(name, pal='shadow', seed=75, size=1.):
+    """A dark sphere swallows somebody: it draws everything in, holds, and tears open."""
+    out = []
+    for i in range(13):
+        t = i / 12; img = blank(); r0 = size * (.68 * min(1, t * 2.2) if t < .75 else .68 * (1 + (t - .75) * 1.8)); swirl = A * 2 + R * 7 - i * .9
+        halo = np.where((R > r0 * .96) & (R < r0 * 1.5), (.35 + .55 * np.sin(swirl * 1.5 + noise(seed, 6, 6) * 3)) * (1.5 - R / (r0 + 1e-3)) * 2, 0); img = over(img, paint(np.clip(halo, 0, 1), pal, (.22, .36, .5, .68, .86)))
+        ball = np.where(R < r0, np.clip(.12 + .75 * np.clip((R / (r0 + 1e-3) - .62) / .38, 0, 1) + .16 * np.sin(swirl), .1, 1), 0)
+        if t > .72: ball = np.where((np.abs(np.sin(A * 4.5 + R * 5 + seed)) < (t - .72) * 3.6), 0, ball)
+        img = over(img, paint(ball, pal, (.08, .34, .55, .74, .9)))
+        for n in range(12):
+            a = n * 2.4 + t * 2; d = 1.05 - ((t * 1.6 + n * .17) % 1) * .8
+            if t < .7: img = line(img, (np.cos(a) * d, np.sin(a) * d), (np.cos(a) * (d + .16), np.sin(a) * (d + .16)), .03, pal)
+        out.append(img)
+    save(name + '.effect', out)
+
+@job
+def rift(name, pal='space', seed=77):
+    """Space is cut open where somebody stands, shows what is behind it, and snaps shut."""
+    out = []; q = np.random.default_rng(seed); stars = [(q.uniform(-.45, .45), q.uniform(-.8, .8)) for _ in range(22)]
+    for i in range(12):
+        t = i / 11; o = np.sin(np.pi * min(1, .06 + t * .97)) ** .6; tilt = .35; u, w = X * np.cos(tilt) + Y * np.sin(tilt), -X * np.sin(tilt) + Y * np.cos(tilt)
+        half = .46 * o * np.clip(1 - (w / .98) ** 2, 0, 1) ** .8 + .05 * np.sin(w * 15 + i) * o; d = np.abs(u) / (half + 1e-3); v = np.where(np.abs(w) < .98, np.where(d < 1, np.where(d > .78, .95, np.where(d > .6, .6, .16)), np.clip(1.45 - d, 0, 1) * .8), 0); img = paint(v, pal, (.1, .3, .52, .7, .9))
+        for x, y in stars:
+            hu, hw = x * np.cos(tilt) + y * np.sin(tilt), -x * np.sin(tilt) + y * np.cos(tilt)
+            if abs(hu) < .5 * .46 * o: img[np.hypot(X - x, Y - y) < .022] = (255, 255, 255, 255)
+        out.append(img)
+    save(name + '.effect', out)
+
+@job
+def mirage(name, pal='dream', seed=79):
+    """Rings that will not hold still, and eyes that open in them."""
+    out = []
+    for i in range(12):
+        t = i / 11; fade = 1 if t < .75 else (1 - t) / .25; wob = R * (1 + .09 * np.sin(A * 5 + i * .8)) ; v = np.where((np.sin(wob * 16 - i * 1.1) > .35) & (wob < .95 * min(1, t * 2.4)), .3 + .6 * (1 - wob), 0) * fade; img = paint(v, pal, (.12, .28, .45, .65, .84))
+        for k in range(3):
+            a = k * 2.1 + .5; go = np.clip((t - .15 - k * .1) * 5, 0, 1) * fade; x, y = np.cos(a) * .48, np.sin(a) * .45
+            if go > .05:
+                eye = 1 - np.abs(X - x) / .27 - np.abs(Y - y) / (.17 * go); img = over(img, paint(np.where(eye > 0, .95, 0), pal)); img = over(img, paint(np.where((np.abs(X - x) < .055) & (eye > 0), .12, 0), pal))
+        out.append(img)
+    save(name + '.effect', out)
+
+@job
+def mend(name, pal='green', seed=81):
+    """Healing: soft rings rise, with little crosses in them."""
+    out = []; q = np.random.default_rng(seed); plus = [(q.uniform(-.65, .65), q.uniform(0, 1), q.uniform(.07, .12)) for _ in range(9)]
+    for i in range(13):
+        t = i / 12; img = blank(); fade = 1 if t < .7 else (1 - t) / .3
+        for k in range(3):
+            y = .85 - ((t * 1.25 - k * .22)) * 1.5
+            if t * 1.25 > k * .22 and y > -.85: img = over(img, paint(np.clip(1 - np.abs(np.hypot(X, (Y - y) * 3.4) - .64) / (.1 * fade + 1e-3), 0, 1), pal, (.1, .3, .5, .7, .9)))
+        for x, ph, z in plus:
+            y = .85 - ((t * 1.1 + ph) % 1) * 1.7; z *= fade
+            if .06 < t and z > .02: img[((np.abs(X - x) < z) & (np.abs(Y - y) < z * .36)) | ((np.abs(Y - y) < z) & (np.abs(X - x) < z * .36))] = (*PAL[pal][3], 255)
+        out.append(img)
+    save(name + '.effect', out)
+
+def battle():
+    """One landing, one hard landing and one shot for each element, and the plain blows. WorldKit finds them by these names."""
+    blaze('Battle Fire'); blaze('Battle Fire Crit', 62, 1.25); orb('Battle Fire', 'fire', .3, 1.05, 90)
+    strike('Battle Thunder'); strike('Battle Thunder Crit', bolts=3, seed=64); orb('Battle Thunder', 'bolt', .24, .9, 91); lightning('Battle Thunder', 'bolt', .06, 3, 92)
+    frost('Battle Ice', seed=93); frost('Battle Ice Crit', seed=94); scatter('Battle Ice', 'ice', 'shard', 20, 95)
+    splash('Battle Water'); splash('Battle Water Crit', seed=66, size=1.3); orb('Battle Water', 'water', .33, 1.1, 96)
+    whirl('Battle Wind'); whirl('Battle Wind Crit', seed=68, blades=6); crescent('Battle Wind', 'wind', .7, .32, 97)
+    rocks('Battle Earth'); rocks('Battle Earth Crit', seed=70, count=11, size=1.25); scatter('Battle Earth', 'earth', 'shard', 16, 98)
+    thorns('Battle Plant'); thorns('Battle Plant Crit', seed=72, count=11); scatter('Battle Plant', 'leaf', 'petal', 26, 99)
+    rays('Battle Light'); rays('Battle Light Crit', seed=74, size=1.3); arrow('Battle Light', 'holy', ((0, -.3, .7), (.1, 0, .8), (0, .3, .7)))
+    maw('Battle Dark'); maw('Battle Dark Crit', seed=76, size=1.25); crescent('Battle Dark', 'shadow', .8, .44, 100)
+    slash('Battle Anti', 'anti', -.8, thick=.5); burst('Battle Anti Crit', 'anti', 12, 101, size=1.); crescent('Battle Anti', 'anti', .9, .52, 102)
+    rift('Battle Space'); orb('Battle Space', 'space', .26, .8, 103); mirage('Battle Illusion'); orb('Battle Illusion', 'dream', .22, 1., 104, ((0, -.3), (.1, .05), (-.1, .38)))
+    splash('Battle Blood', 'blood', 105, .8); scatter('Battle Blood', 'blood', 'shard', 18, 106); splash('Battle Poison', 'venom', 107, .75); orb('Battle Poison', 'venom', .26, .7, 108)
+    burst('Battle Magic', 'violet', 8, 109, size=.75); orb('Battle Magic', 'violet', .24, .9, 110)
+    slash('Battle Slash', 'steel', -.6, thick=.24); cuts('Battle Slash Crit', 'steel', [(-.8, 0, .12, 0), (.8, .3, .12, 0)], .26); thrust('Battle Pierce', 'steel'); burst('Battle Blow', 'gold', 6, 111, size=.6); burst('Battle Blow Crit', 'gold', 10, 112, size=.95)
+    mend('Battle Heal'); ward('Battle Ward', 'gold'); ward('Battle Defend', 'steel', 'wall'); burst('Battle Block', 'steel', 5, 113, size=.5); pillar('Battle Release', 'violet', 114)
+
 def main():
-    os.makedirs(OUT, exist_ok=True)
+    os.makedirs(OUT, exist_ok=True); os.makedirs(BATTLE, exist_ok=True); battle()
     beam('Cero', 'cero', .4); beam('Cero Debil', 'cero', .2, 2); beam('Cero Sincronizado', 'cero', .27, 3, twin=.3)
     beam('Cero Oscuras', 'dark', .52, 4, cuts=(.05, .16, .34, .5, .8)); beam('Gran Rey Cero', 'violet', .6, 5, twist=1); beam('Vizard Cero', 'mask', .46, 6, cuts=(.05, .2, .42, .62, .82))
     lightning('Hado 4 Byakurai', 'ice', .035, 1, 3); lightning('Hado 63 Raikoho', 'bolt', .07, 3, 5); lightning('Hado 88 Hiryu Gekizoku Shinten Raiho', 'blue', .1, 5, 8)
