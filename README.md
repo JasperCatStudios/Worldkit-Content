@@ -136,6 +136,8 @@ WorldKit finds these by itself once somebody has the kit. There is nothing to sw
 | `combat-art/<pack>/` | `Name.What.webp`, as WorldKit names combat art |
 | `sounds/<pack>/` | audio files and a `map.json`; names such as `battle_fire` or `battle_victory` are used by the battle map |
 
+To give an ability an effect that is here under another name, write it in `sprites/names.json` (`{ "My spell": "Battle Fire" }`) instead of copying the picture. `local/sprites/names.json` does the same for yourself.
+
 Then run `node tools/build-catalog.mjs` and commit everything, `packs.json` included. Only add work you made or may share.
 
 ## Your own maps, shared by every profile
@@ -146,4 +148,4 @@ Put battle map pictures in `local/maps/`, and optionally their ground in `local/
 
 `sprites/spirit-effects/` is original pixel art, drawn from formulas by `tools/draw-spirit-effects.py`. Nothing in it is taken or traced from a game. Run the script to draw it again (needs Python with numpy and Pillow).
 
-A file is named after the ability it belongs to, then what it is: `NAME.shot.webp` flies to the target, `NAME.beam.webp` reaches from one to the other, `NAME.effect.webp` lands on somebody. To use one for your own ability, copy it under that ability's name.
+A file is named after the ability it belongs to, then what it is: `NAME.shot.webp` flies to the target, `NAME.beam.webp` reaches from one to the other, `NAME.effect.webp` lands on somebody. To use one for your own ability, name it in `sprites/names.json` (see above).

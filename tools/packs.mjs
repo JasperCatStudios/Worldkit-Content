@@ -23,6 +23,9 @@ export function readPacks(root, before = '') {
             out[kind].push({ path: `${before}${kind}${f}`, files, ...(kind === 'maps' && fs.existsSync(ground) ? { ground: JSON.parse(fs.readFileSync(ground, 'utf8')) } : {}) });
         }
     }
+    // sprites/names.json: { "My spell": "Battle Fire" } gives an ability the effect of another name, without a second file.
+    const same = path.join(root, 'sprites', 'names.json');
+    if (fs.existsSync(same)) out.names = JSON.parse(fs.readFileSync(same, 'utf8'));
     out.sounds = names(path.join(root, 'sounds')).filter(e => e.isDirectory() && fs.existsSync(path.join(root, 'sounds', e.name, 'map.json'))).map(e => `${before}sounds/${e.name}`);
     return out;
 }
