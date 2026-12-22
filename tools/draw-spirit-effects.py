@@ -31,6 +31,7 @@ PAL = {
     'water': hexes('0a2f6e 1766b8 2fa3e6 8fe0ff f2fdff'), 'wind': hexes('1c6b58 4fbf9c 97ecc9 d3fbe9 ffffff'), 'earth': hexes('3b2413 7a4e28 b07c45 dcb27a fbe6c0'),
     'leaf': hexes('123d12 2f7d22 6abf35 b6e86a f4ffd0'), 'shadow': hexes('0b0612 2a1246 5a2a91 9a5fd6 e3c8ff'), 'holy': hexes('a87412 f0bf3c ffe88a fff8d2 ffffff'),
     'anti': hexes('05030a 160a12 3a0a14 a3122a ff5a6a'), 'space': hexes('12104a 3a2fa0 6f6af0 7fe3ff ffffff'), 'dream': hexes('4a1a5c 9a3fb0 e07ad6 ffc4ef ffffff'),
+    'steam': hexes('8f9aa3 b9c3ca d9e0e4 eef2f4 ffffff'), 'skin': hexes('5a2a22 a8604a d08a6c e8b092 f8d4ba'),
     'blood': hexes('2e0208 7a0614 c4122a f0485a ffc0c0'), 'venom': hexes('2a0f3a 5b2a7d 7fb52a b9ea4a f3ffc0'), 'green': hexes('0c5a35 1ea35c 55d98a b4f7c8 ffffff'), 'bone': hexes('5a0f18 b3262f e9d9c4 fff5e4 ffffff'),
 }
 
@@ -711,6 +712,124 @@ def mend(name, pal='green', seed=81):
         out.append(img)
     save(name + '.effect', out)
 
+# ---------------------------------------------------------------- giants: bodies with a weak spot (WorldKit, src/combat-body.js)
+def puffs(img, t, seed, count=12, wide=.8, base=.75, rise=1.3, size=.26, pal='steam'):
+    """Steam: round clouds that climb, swell and wear through."""
+    q = np.random.default_rng(seed); wear = noise(seed + 1, 12, 12)
+    for n in range(count):
+        x, late, sp, z = q.uniform(-wide, wide), q.uniform(0, .35), q.uniform(.7, 1.2), q.uniform(.6, 1.15) * size; u = (t - late) / (1 - late)
+        if not 0 < u < 1: continue
+        y = base - rise * sp * u; r = z * (.45 + .9 * u) + 1e-3; d = np.hypot(X - x - .08 * np.sin(u * 5 + n), Y - y) / r
+        v = np.clip(1 - d, 0, 1) ** .6 * (.75 + .25 * np.clip(-(X - x + Y - y) / r, -1, 1)); img = over(img, paint(np.where(wear + 1 > u * 2.1, v, 0), pal, (.12, .34, .52, .68, .82)))
+    return img
+
+def drops(img, t, seed, pal, count=18, x0=0., y0=0., speed=1.):
+    q = np.random.default_rng(seed)
+    for _ in range(count):
+        a, sp, z = q.uniform(-2.9, -.25), q.uniform(.5, 1.25) * speed, q.uniform(.035, .075); x, y = x0 + np.cos(a) * sp * t * 1.1, y0 + np.sin(a) * sp * t * 1.2 + 1.5 * t * t
+        img = over(img, paint(np.clip(1 - np.hypot(X - x, Y - y) / (z * (1.15 - .6 * t)), 0, 1), pal, (.02, .2, .4, .6, .8)))
+    return img
+
+@job
+def titan_change(name, seed=121):
+    """Somebody turns into a giant: bolts from the sky, a column of light, then steam."""
+    out = []
+    for i in range(16):
+        t = i / 15; img = puffs(blank(), max(0, (t - .2) / .8), seed, 18, .95, .85, 1.5, .34); r = np.random.default_rng(seed + i // 2)
+        if t < .6:
+            wide = .5 * np.sin(np.pi * min(1, t / .6)) ** .6 + 1e-3; img = over(img, paint(np.clip(1.05 - np.abs(X + .05 * noise(seed, 3, 14, i)) / wide, 0, 1) * (Y < .9), 'bolt', (.12, .34, .52, .7, .84)))
+            for b in range(4):
+                x0 = (b - 1.5) * .5; ys = np.linspace(-1.1, .85, 8); xs = x0 * np.linspace(1.3, .5, 8) + r.uniform(-.14, .14, 8)
+                for k in range(7): img = line(img, (xs[k], ys[k]), (xs[k + 1], ys[k + 1]), .085 * (1 - t), 'bolt')
+        out.append(img)
+    save(name + '.effect', out)
+
+@job
+def quake(name, seed=123, size=1.):
+    """A giant's blow: the ground jumps, a ring runs out, stones fly."""
+    out = []
+    for i in range(11):
+        t = i / 10; img = puffs(blank(), t, seed, int(9 * size), .85, .85, .55 * size, .24, 'earth')
+        ring_ = np.clip(1 - np.abs(np.hypot(X, (Y - .72) * 2.8) - .2 - .85 * t) / (.17 * (1.12 - t)), 0, 1); img = over(img, paint(ring_, 'earth'))
+        if t < .5: img = over(img, paint(np.clip(1.1 - (np.abs(np.cos(A * 4 + seed)) * .45 + .7) * np.hypot(X, Y - .2) / (min(.72 * size, .8) * min(1, .45 + t * 4) * (1 - t)), 0, 1), 'gold', (.1, .3, .5, .66, .8)))
+        for k in range(int(14 * size)):
+            a = .3 + (k * .67) % 2.5; sp = (.75 + (k % 4) * .22) * size; x, y = np.cos(a) * sp * t * 1.2, .7 - np.sin(a) * sp * 2 * t + 2 * t * t; z = .035 + .022 * (k % 3)
+            if t > .05 and y < .95: box(img, x - z, y - z, x + z, y + z, (PAL['earth'][0], PAL['earth'][3]))
+        out.append(img)
+    save(name + '.effect', out)
+
+@job
+def grasp(name, seed=125):
+    """A giant hand shuts around somebody: the palm behind, four fingers across them, the thumb below."""
+    def limb(img, x0, y0, x1, y1, w):
+        dx, dy = x1 - x0, y1 - y0; u = np.clip(((X - x0) * dx + (Y - y0) * dy) / (dx * dx + dy * dy + 1e-6), 0, 1); d = np.hypot(X - x0 - u * dx, Y - y0 - u * dy) / w
+        side = np.clip((Y - y0 - u * dy) / w, -1, 1); return over(img, paint(np.where(d < 1, np.where(d > .84, .1, .62 - .3 * side), 0), 'skin', (.05, .25, .42, .6, .78)))
+    out = []
+    for i in range(13):
+        t = i / 12; shut = min(1, t / .35) ** 2; gone = max(0, t - .8) / .2; shake = .025 * np.sin(i * 2.6) * (t > .35); img = blank(); off = 1.5 * (1 - shut)
+        img = limb(img, .62 + off, -.16 + shake, .62 + off, .38 + shake, .32); img = limb(img, .6 + off, .55 + shake, -.12 + off, .74 + shake, .17)
+        for n in range(4):
+            y = -.3 + n * .27 + shake; tip = -.42 + .07 * abs(n - 1.3) + off; img = limb(img, .72 + off, y - .02, tip, y, .145)
+            img = over(img, paint(np.where((np.abs(X - tip - .0) < .07) & (np.abs(Y - y) < .075), .95, 0), 'skin'))
+            for joint in (.38, .82): img[(np.abs(X - tip - joint) < .018) & (np.abs(Y - y) < .1)] = (*PAL['skin'][1], 255)
+        if .3 < t < .62: img = over(img, paint(np.clip(1 - np.abs(np.hypot(X, Y) - .55 - (t - .3) * 1.6) / .07, 0, 1), 'steam'))
+        if gone: img[noise(seed, 14, 14) + 1 < gone * 2.2] = 0
+        out.append(img)
+    save(name + '.effect', out)
+
+@job
+def bite(name, seed=127, n=6):
+    """Two rows of teeth come together, and blood flies."""
+    out = []
+    for i in range(12):
+        t = i / 11; gap = .95 * (1 - min(1, t / .36) ** 2.2) if t < .5 else (t - .5) * 1.7; img = blank()
+        if t > .34: img = drops(img, (t - .34) / .66, seed, 'blood', 26, 0, 0, 1.2)
+        for up in (-1, 1):
+            edge = up * gap; d = (Y - edge) * up; arch = .1 * X * X
+            img = over(img, paint(np.where((d > .3 + arch) & (d < .52 + arch) & (np.abs(X) < .92), .4, 0), 'blood', (.05, .2, .38, .8, 1)))
+            cell = (X + .9) / 1.8 * n; k = np.floor(cell); f = np.abs(cell % 1 - .5) * 2; inside = (k >= 0) & (k < n)
+            on = inside & (f < .9) & (d > .02 + arch + .09 * f ** 3) & (d < .38 + arch)
+            img = over(img, paint(np.where(on, np.where(f > .72, .3, np.where(d > .3 + arch, .55, .8)), 0), 'bone', (.99, .2, .5, .75, 1)))
+        if .34 < t < .5: img = over(img, paint(np.clip(1 - np.abs(Y) / .07, 0, 1) * (np.abs(X) < 1 - (t - .34) * 2), 'steam'))
+        if t > .8: img[noise(seed, 13, 13) + 1 < (t - .8) * 10] = 0
+        out.append(img)
+    save(name + '.effect', out)
+
+@job
+def hew(name, strokes, seed=129, blood=10, steam=5, flash=0):
+    """Blades through a giant's hide: the strokes, then blood that turns to steam."""
+    out = []
+    for i in range(13):
+        t = i / 12; img = puffs(blank(), max(0, (t - .3) / .7), seed, steam, .5, .35, 1.1, .22) if steam else blank()
+        if blood and t > .15: img = drops(img, (t - .15) / .85, seed + 1, 'blood', blood, 0, 0, 1.1)
+        if flash and t < .55: img = over(img, paint(np.clip(1.1 - (np.abs(np.cos(A * 3 + .5)) * .6 + .5) * R / (flash * min(1, .4 + t * 4) * (1 - t * 1.6) + 1e-3), 0, 1), 'holy'))
+        for tilt, at, thick in strokes:
+            q = (t - at) / .5
+            if not 0 <= q <= 1: continue
+            c, s_ = np.cos(tilt), np.sin(tilt); u, w = X * c + Y * s_, -X * s_ + Y * c; head, back = -1.1 + 2.6 * min(1, q * 2.4), -1.15 + 2.4 * max(0, q - .4) / .6
+            body = np.clip(1 - (u / 1.05) ** 2, 0, 1) ** .7 * thick * (1 - .4 * q) + 1e-3; d = (w - .1 * (u * u - .5)) / body; img = over(img, paint(np.where((d > 0) & (d < 1) & (u < head) & (u > back), 1 - d * .9, 0), 'steel', (.04, .28, .5, .7, .86)))
+        out.append(img)
+    save(name + '.effect', out)
+
+@job
+def bared(name, seed=131):
+    """The weak spot lies open: marks close in on it from four sides, and it flares."""
+    out = []
+    for i in range(12):
+        t = i / 11; img = blank(); far = .95 - .55 * min(1, t / .5) ** .6; turn = .785 + (1 - min(1, t / .5)) * 1.2
+        if t > .35: img = over(img, paint(np.clip(1.1 - (np.abs(np.sin(A * 2)) * 1.6 + .35) * R / (.5 * np.sin(np.pi * min(1, (t - .35) / .65)) + 1e-3), 0, 1), 'bolt'))
+        if t < .92:
+            for k in range(4):
+                a = turn + k * 1.5708; u, w = X * np.cos(a) + Y * np.sin(a), -X * np.sin(a) + Y * np.cos(a); v = (u > far - .02) & (np.abs(w) < (u - far) * .75 + .02) & (u < far + .24) & ~((u > far + .13) & (np.abs(w) < (u - far - .13) * .75))
+                img = over(img, paint(np.where(v, .3 + (u - far) * 2.4, 0), 'cero', (.05, .36, .5, .7, .95)))
+        out.append(img)
+    save(name + '.effect', out)
+
+@job
+def steam(name, seed=133):
+    out = [puffs(blank(), (i + .5) / 13, seed, 16, .6, .7, 1.35, .25) for i in range(13)]
+    save(name + '.effect', out)
+
 def battle():
     """One landing, one hard landing and one shot for each element, and the plain blows. WorldKit finds them by these names."""
     blaze('Battle Fire'); blaze('Battle Fire Crit', 62, 1.25); orb('Battle Fire', 'fire', .3, 1.05, 90)
@@ -728,6 +847,9 @@ def battle():
     burst('Battle Magic', 'violet', 8, 109, size=.75); orb('Battle Magic', 'violet', .24, .9, 110)
     slash('Battle Slash', 'steel', -.6, thick=.24); cuts('Battle Slash Crit', 'steel', [(-.8, 0, .12, 0), (.8, .3, .12, 0)], .26); thrust('Battle Pierce', 'steel'); burst('Battle Blow', 'gold', 6, 111, size=.6); burst('Battle Blow Crit', 'gold', 10, 112, size=.95)
     mend('Battle Heal'); ward('Battle Ward', 'gold'); ward('Battle Defend', 'steel', 'wall'); burst('Battle Block', 'steel', 5, 113, size=.5); pillar('Battle Release', 'violet', 114)
+    # Giants, and anything else that only dies by its weak spot
+    titan_change('Battle Titan Release'); quake('Battle Titan'); quake('Battle Titan Crit', 124, 1.35); grasp('Battle Seized'); bite('Battle Titan Bite')
+    hew('Battle Body Cut', [(-.6, 0, .2)]); bared('Battle Weak Open'); hew('Battle Weak Struck', [(-.5, 0, .24), (.55, .16, .24)], 130, 26, 9, .8); steam('Battle Steam')
 
 def main():
     os.makedirs(OUT, exist_ok=True); os.makedirs(BATTLE, exist_ok=True); battle()

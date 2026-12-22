@@ -123,7 +123,7 @@ The audio was generated with ElevenLabs Sound Effects v3 under the author's own 
 
 ## Battle effects
 
-`sprites/battle-effects/` has a hit, a critical hit and something that flies for fire, thunder, ice, water, wind, earth, plant, light, dark and anti-magic, simpler ones for blood, poison, space and illusion, and plain weapon hits, healing, wards and releases. It is original pixel art from the same script as below. The files are named `Battle Fire` and so on, so they never replace your own `fire.effect.webp`. The battle map's sounds come from `sounds/effects/` and `sounds/common/`.
+`sprites/battle-effects/` has a hit, a critical hit and something that flies for fire, thunder, ice, water, wind, earth, plant, light, dark and anti-magic, simpler ones for blood, poison, space and illusion, and plain weapon hits, healing, wards and releases. It also has what happens to giants and other bodies with a weak spot: the change, heavy blows, a hand that seizes, a bite, cuts, the weak spot opening and struck, and steam. It is original pixel art from the same script as below. The files are named `Battle Fire` and so on, so they never replace your own `fire.effect.webp`. The battle map's sounds come from `sounds/effects/` and `sounds/common/`.
 
 ## Adding maps, figures, combat art or sounds
 
