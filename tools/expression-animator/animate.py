@@ -112,6 +112,24 @@ def blink(img, eyes, closed):
         covered = area(curve(a - dx, b - dy, c + dx, d + dy, -(up + width_px * 0.2)),
                        lid if closed < 0.99 else lower)
 
+        # an upper lash line outside that shape goes too; ink that runs on further out is a brow or hair, and stays
+        def grown(share):
+            size = max(1, int(width_px * share * SS)) * 2 + 1
+            return cv2.dilate(eye, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (size, size))) > 0
+        over = np.zeros(eye.shape, bool)
+        slope = (d - b) / ((c - a) or 1)
+        over[(gy / SS) < b + slope * (gx / SS - a) + down * 0.5] = True
+        near, rim = grown(0.2), grown(0.24)
+        ink_there = ((lab[..., 0] < 60) & ~skin_like & rim & over & (hair == 0) & (covered == 0)).astype(np.uint8)
+        _, parts = cv2.connectedComponents(ink_there)
+        beside = cv2.dilate(covered, np.ones((SS * 2 + 1, SS * 2 + 1), np.uint8)) > 0
+        gone = set(np.unique(parts[beside])) - {0}
+        for p in gone:
+            piece = parts == p
+            if (piece & ~near).sum() > 0.12 * piece.sum():  # runs on: take only what hugs the eye
+                piece &= grown(0.09)
+            covered[(cv2.dilate(piece.astype(np.uint8), np.ones((SS * 2 + 1, SS * 2 + 1), np.uint8)) > 0) & (hair == 0)] = 255
+
         painted = big.copy()
         painted[covered > 0] = skin[covered > 0]
         lash = painted.copy()

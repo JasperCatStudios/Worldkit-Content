@@ -1272,7 +1272,7 @@
       "file": "tools/expression-animator.zip",
       "guide": "tools/expression-animator/README.md",
       "description": "Makes a character's expression pictures breathe, blink and talk. It makes moving portraits for Tea Time and Share a Meal, and animated sprites for SillyTavern's expressions. Runs on a computer with Python, not on a phone.",
-      "size": 94285
+      "size": 95410
     },
     {
       "type": "art",
