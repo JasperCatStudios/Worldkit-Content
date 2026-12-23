@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>Portrait maker</title>
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:#15171b;color:#e8e2d4;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1240px;margin:0 auto;padding:20px 16px 60px}
+h1{font:600 26px Georgia,serif;margin:0 0 4px}p{margin:4px 0}.dim{color:#b3ab9b}
+.bar{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin:16px 0;padding:12px 14px;background:#1e2126;border:1px solid #3a3d42;border-radius:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.card{background:#1e2126;border:1px solid #3a3d42;border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px}
+.card.look{border-color:#d8a24a}
+canvas{width:100%;aspect-ratio:1;border-radius:8px;background:radial-gradient(circle at 50% 35%,#4a5c64,#20262b 75%);display:block}
+.top{display:flex;justify-content:space-between;align-items:baseline}.top b{font-size:18px}
+.warn{color:#f0c37a}label{display:flex;gap:9px;align-items:center;min-height:32px;cursor:pointer}input[type=checkbox]{width:20px;height:20px;accent-color:#c9a24b;flex:none}
+select,button{font:inherit;color:inherit;background:#2a2e34;border:1px solid #6d6350;border-radius:8px;padding:7px 12px;min-height:38px}select{width:100%}button{cursor:pointer}button.main{background:#6d5a35;border-color:#d8b76a}
+button:disabled{opacity:.5;cursor:default}:focus-visible{outline:2px solid #d8b76a;outline-offset:2px}
+#say{min-height:26px}#say.bad{color:#ff9c8c}.busy .grid{opacity:.45}
+details{margin-top:18px}summary{cursor:pointer;min-height:32px}code{background:#2a2e34;padding:1px 6px;border-radius:5px;overflow-wrap:anywhere}
+</style></head><body><main>
+<h1>Portrait maker</h1>
+<p class="dim">Every face blinks and talks here as it will in WorldKit. Change what looks wrong; the file is made again each time.</p>
+<p id="say" role="status">Making the portrait. The first time takes about half a minute.</p>
+<div class="bar" id="bar" hidden>
+<label><input type="checkbox" id="talk"> The mouth moves when they speak</label>
+<label><input type="checkbox" id="match"> Lay every picture on neutral, so only the face changes</label>
+<button id="eyes">Fix the eyes by hand</button><button id="again">Read the pictures again</button><button id="folder" class="main">Open the folder with the file</button>
+</div>
+<div class="grid" id="grid"></div>
+<details><summary>What to do when a face looks wrong</summary>
+<p><b>The mouth looks odd:</b> untick "Mouth moves" on that face. The others still talk.</p>
+<p><b>The eyes close in the wrong place:</b> Fix the eyes by hand. A window opens: click the face to zoom, press C to clear, then click the left corner, right corner, top lid and bottom lid of each eye. Right arrow goes to the next picture. Close the window when you are finished.</p>
+<p><b>"More than the face changed":</b> hands are in the picture, or the character is closer or further away. The picture still works, but the whole figure changes with it. Making that one picture again with another seed usually helps.</p>
+<p><b>A picture you made again:</b> save it over the old one, then Read the pictures again.</p>
+</details>
+<details><summary>Put it in WorldKit</summary><p>Open the character's profile, Gallery tab, "Add a moving portrait", and choose the file:</p><p><code id="file"></code></p></details>
+</main><script>
+const $ = (id) => document.getElementById(id), base = location.pathname;
+let now = null, faces = [];
+const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text !== undefined) n.textContent = text; return n; };
+const picture = (src) => new Promise((done, fail) => { const i = new Image(); i.onload = () => done(i); i.onerror = () => fail(Error('a picture could not be read')); i.src = src; });
+function say(text, bad) { $('say').textContent = text; $('say').className = bad ? 'bad' : ''; }
+async function ask(what, body = {}, words = 'Making it again…') {
+    document.body.classList.add('busy'); document.querySelectorAll('button,input,select').forEach(n => { n.disabled = true; }); say(words);
+    try {
+        const got = await (await fetch(base + what, { method: 'POST', body: JSON.stringify(body) })).json();
+        if (got.error) say(got.error, true); else if (got.pack) { now = got; await show(); }
+    } catch (err) { say(err instanceof TypeError ? 'The maker is no longer running. Drag the folder onto portrait_maker.bat again.' : String(err.message || err), true); }
+    document.body.classList.remove('busy'); document.querySelectorAll('button,input,select').forEach(n => { n.disabled = n.dataset.off === '1'; });
+}
+const send = () => ask('save', now.choices);
+function flip(list, name, on) { const s = new Set(now.choices[list]); if (on) s.add(name); else s.delete(name); now.choices[list] = [...s]; send(); }
+function tick(text, on, off, change) { const l = el('label'), i = el('input'); i.type = 'checkbox'; i.checked = on; i.disabled = off; if (off) i.dataset.off = '1'; i.onchange = () => change(i.checked); l.append(i, text); return l; }
+async function show() {
+    const { done, pack, choices, pictures } = now, cards = [], next = [];
+    for (const [name, f] of Object.entries(done.faces)) {
+        const box = pack.rig.faces[name], card = el('div', `card${f.warning ? ' look' : ''}`), cv = el('canvas'); cv.width = cv.height = 540; cv.setAttribute('role', 'img'); cv.setAttribute('aria-label', `${name}, blinking and talking`);
+        const top = el('div', 'top'); top.append(el('b', '', name), el('span', 'dim', [f.blinks ? 'blinks' : 'no blink', f.talks ? 'talks' : 'mouth still'].join(', ')));
+        card.append(cv, top);
+        if (f.warning) card.append(el('p', 'warn', f.warning));
+        const pick = el('select'); pick.setAttribute('aria-label', `Picture for ${name}`); for (const p of pictures) { const o = el('option', '', p); o.value = p; o.selected = p === f.picture; pick.append(o); } pick.onchange = () => { choices.faces[name] = pick.value; send(); };
+        card.append(pick, tick(f.painted ? 'Mouth moves, painted by hand' : choices.talk && !f.quiet && !f.talks ? 'Mouth moves (none found here)' : 'Mouth moves', f.talks, !choices.talk || f.painted || (!f.quiet && !f.talks), on => flip('quiet', f.picture, !on)));
+        if (name !== 'Neutral') card.append(tick(choices.match && !f.whole && !f.laid ? 'Only the face changes (not possible here)' : 'Only the face changes', f.laid, !choices.match || (!f.whole && !f.laid), on => flip('whole', f.picture, !on)));
+        cards.push(card);
+        const get = async (k) => (pack.img[k] ? picture(pack.img[k]) : null);
+        const [face, e1, e2, m1, m2] = await Promise.all([`face-${name}`, `eyes-${name}-1`, `eyes-${name}-2`, `mouth-${name}-1`, `mouth-${name}-2`].map(get));
+        next.push({ cv, face, e: [null, e1, e2], m: [null, m1, m2], box, shift: next.length * 370 });
+    }
+    faces = next; $('grid').replaceChildren(...cards); $('bar').hidden = false; $('talk').checked = choices.talk; $('match').checked = choices.match; $('file').textContent = done.file;
+    const look = Object.entries(done.faces).filter(([, f]) => f.warning).map(([n]) => n);
+    say(`Ready: ${cards.length} faces, ${done.kb} KB.${look.length ? ` Look at ${look.join(' and ')}.` : ''}${done.missing.length ? ` No picture for ${done.missing.join(', ')}; WorldKit uses another face there.` : ''}${done.eyeModel ? '' : ' Nobody blinks yet: run setup.bat once.'}`);
+}
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+function draw(time) {
+    for (const f of faces) {
+        const c = f.cv.getContext('2d'), [x, y, h] = now.pack.rig.head, W = f.cv.width, side = Math.min(h * 1.9, now.pack.rig.width), k = W / side;
+        const left = Math.max(0, Math.min(now.pack.rig.width - side, x - side / 2)), top = Math.max(0, y - h * 0.3), t = time + f.shift;
+        c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, W, W); c.setTransform(k, 0, 0, k, -left * k, -top * k); c.drawImage(f.face, 0, 0);
+        const b = t % 3200, blink = b < 60 ? 1 : b < 170 ? 2 : b < 230 ? 1 : 0, talk = t % 6000 < 3000 ? [0, 1, 2, 1, 0, 2, 1][Math.floor(t / 110) % 7] : 0;
+        if (f.box.eyes && f.e[blink]) c.drawImage(f.e[blink], f.box.eyes[0], f.box.eyes[1]);
+        if (f.box.mouth && f.m[talk]) c.drawImage(f.m[talk], f.box.mouth[0], f.box.mouth[1]);
+    }
+    if (calm) setTimeout(() => requestAnimationFrame(draw), 400); else requestAnimationFrame(draw);
+}
+$('talk').onchange = () => { now.choices.talk = $('talk').checked; send(); }; $('match').onchange = () => { now.choices.match = $('match').checked; send(); };
+$('eyes').onclick = () => ask('eyes', {}, 'Mark the eyes in the window that opened, then close it.'); $('again').onclick = () => ask('make'); $('folder').onclick = () => fetch(base + 'folder', { method: 'POST', body: '{}' });
+ask('make', {}, 'Making the portrait. The first time takes about half a minute.'); requestAnimationFrame(draw);
+</script></body></html>

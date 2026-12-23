@@ -22,8 +22,21 @@ then click left corner, right corner, top lid, bottom lid for each eye. `B` prev
 `N` means "no blink". Then run `animate.py` again.
 
 ## Moving portrait for WorldKit
-Drag the folder onto `worldkit.bat`. It makes one small file, `animated/<name> moving portrait.json`, for the Tea Time and
-Share a Meal screens. Add it on the character's profile, Gallery tab, "Add a moving portrait".
+Drag the folder onto `portrait_maker.bat`. A page opens in your browser where every face blinks and talks. It makes one small file,
+`animated/<name> moving portrait.json`, for the Tea Time and Share a Meal screens. Add it on the character's profile, Gallery tab,
+"Add a moving portrait". The page runs on your own computer only.
+
+On the page you can:
+- keep a mouth still, or choose another picture for a face,
+- fix the eyes by hand,
+- read the pictures again after you made one over.
+
+**Pictures made by an image model.** Such edits shift a little each time, and the hair and clothes would swim when the face changes.
+So every picture is laid on `neutral`: it is lined up, its colours are evened out, and only the face is carried over. When more than
+the face changed (hands in the picture, another pose, closer or further away), the page says so and uses the picture as it is.
+Making that one picture again usually helps. Ask for "only the face changes, same size, same place, no hands".
+
+`worldkit.bat` and `worldkit_talking.bat` make the same file without the page.
 
 It uses up to six pictures, all the same size: `neutral` (the only one it must have), `joy`, `anger`, `sadness`, `surprise`,
 `embarrassment`. To use another picture for a face: `python worldkit.py "folder" --face Blush=love`.

@@ -3,6 +3,9 @@
   python worldkit.py FOLDER                     -> FOLDER/animated/<folder name> moving portrait.json
   python worldkit.py FOLDER --face Blush=love   use another picture for one face
 
+portrait_maker.bat does the same on a page with buttons; what is chosen there is kept in portrait.json beside the pictures.
+Every picture is laid on the neutral one, so only the face changes (match.py). --whole NAME uses a picture as it is.
+
 It uses up to six pictures: neutral (the only one it must have), joy, anger, sadness, surprise and embarrassment.
 WorldKit does the moving, so the file stays small. Blinks are painted as in animate.py; fix them with fix_eyes.bat.
 
@@ -22,6 +25,7 @@ import numpy as np
 from PIL import Image
 
 import animate
+import match
 import mouth
 
 # WorldKit's six faces, and the names a picture for each may have, best first
@@ -65,75 +69,102 @@ def changed_box(images, base, pad=3, above=0):
     return [int(max(xs.min() - pad, 0)), int(max(ys.min() - pad, 0)), int(min(xs.max() + 1 + pad, w)), int(min(ys.max() + 1 + pad, h))]
 
 
-def main():
-    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("folder", type=Path)
-    p.add_argument("--face", action="append", default=[], metavar="Blush=love", help="use this picture for that face")
-    p.add_argument("--talk", action="store_true", help="find the mouths and make them move")
-    p.add_argument("--quiet", nargs="+", default=[], metavar="NAME", help="pictures whose mouth must not move")
-    p.add_argument("--size", type=int, default=1024, help="longest side of the pictures (default 1024)")
-    p.add_argument("--quality", type=int, default=88)
-    p.add_argument("--out", type=Path)
-    a = p.parse_args()
+def choices_of(folder):
+    """What was chosen on the check page (portrait.json beside the pictures)."""
+    try:
+        got = json.loads((folder / "portrait.json").read_text(encoding="utf-8"))
+        return got if isinstance(got, dict) else {}
+    except (OSError, ValueError):
+        return {}
 
-    files = sorted(a.folder.glob("*.png"))
+
+def make(folder, faces=None, talk=None, quiet=(), whole=(), size=1024, quality=88, out=None, match_neutral=None):
+    """Makes the file. Returns { file, kb, faces: { Happy: { picture, notes, blinks, talks, whole, warning } } }; ValueError in plain words."""
+    folder = Path(folder)
+    saved = choices_of(folder)
+    talk = saved.get("talk", False) if talk is None else talk
+    match_neutral = saved.get("match", True) if match_neutral is None else match_neutral
+    quiet, whole = set(quiet) | set(saved.get("quiet", [])), set(whole) | set(saved.get("whole", []))
+    files = sorted(folder.glob("*.png"))
     chosen = {}
     for face, names in FACES.items():
         f = find(files, names)
         if f:
             chosen[face] = f
-    for item in a.face:
-        face, _, name = item.partition("=")
-        f = next((f for f in files if f.stem.lower() == name.lower().removesuffix(".png")), None)
+    for face, name in {**saved.get("faces", {}), **(faces or {})}.items():
+        f = next((f for f in files if f.stem.lower() == str(name).lower().removesuffix(".png")), None)
         if face not in FACES or not f:
-            sys.exit(f"--face {item}: the face must be one of {', '.join(FACES)}, and the picture must be in the folder.")
+            raise ValueError(f"{face}={name}: the face must be one of {', '.join(FACES)}, and the picture must be in the folder.")
         chosen[face] = f
     if "Neutral" not in chosen:
-        sys.exit("There is no neutral.png in that folder. It is the only picture that must be there.")
+        raise ValueError("There is no neutral.png in that folder. It is the only picture that must be there.")
+    neutral = chosen["Neutral"]
 
-    store = a.folder / "eyes.json"
+    store = folder / "eyes.json"
     eyes = json.loads(store.read_text()) if store.exists() else {}
     for f in chosen.values():
         if f.stem not in eyes and animate.MODEL.exists():
             eyes[f.stem] = animate.detect(f)
             store.write_text("{\n" + ",\n".join(f'  "{k}": {json.dumps(v)}' for k, v in sorted(eyes.items())) + "\n}\n")
 
-    size = Image.open(chosen["Neutral"]).size
-    z = min(1, a.size / max(size))
-    small = (round(size[0] * z), round(size[1] * z))
+    dims = Image.open(neutral).size
+    z = min(1, size / max(dims))
+    small = (round(dims[0] * z), round(dims[1] * z))
 
-    def load(path):
+    def load(path, strict=True):
         img = Image.open(path).convert("RGBA")
-        if img.size != size:
-            sys.exit(f"{path.name} is {img.size[0]}x{img.size[1]}, but neutral is {size[0]}x{size[1]}. They must be the same size.")
+        if img.size != dims:
+            if strict or abs(img.width / img.height - dims[0] / dims[1]) > 0.02:
+                raise ValueError(f"{path.name} is {img.size[0]}x{img.size[1]}, but neutral is {dims[0]}x{dims[1]}. They must be the same size.")
+            img = img.resize(dims, Image.LANCZOS)
         return np.array(img)
 
     shrink = lambda img: np.array(Image.fromarray(img).resize(small, Image.LANCZOS)) if z < 1 else img
-    img, faces, sheet = {}, {}, []
+    plain = load(neutral)
+    clear = not (plain[[0, 0], [0, -1], 3] > 200).all()
+    base_eyes = eyes.get(neutral.stem) or []
+    matching = match_neutral and len(base_eyes) == 2
+    if match_neutral and clear:
+        plain = match.clean_edge(plain)
+    home = mouth.find_mouth(plain, base_eyes) if len(base_eyes) == 2 else None
+    img, rig_faces, sheet, report = {}, {}, [], {}
     for face, f in chosen.items():
-        full = load(f)
+        notes, warning = [], ""
+        lids = eyes.get(f.stem) or []
+        laid = f == neutral
+        full = plain if laid else load(f, strict=False)
+        if matching and not laid and f.stem not in whole:
+            full, found = match.match(full, plain, base_eyes)
+            laid = found["ok"]
+            warning = found["why"]
+            if laid:
+                notes.append("laid on neutral")
+                if found["moved"] and found["moved"] >= 0.35:  # the picture moved, and its eyes with it
+                    lids = match.moved_eyes(lids, found["matrix"])
+        if not laid and match_neutral and clear:
+            full = match.clean_edge(full)
         base = shrink(full)
         if (base[[0, 0], [0, -1], 3] > 200).all():
-            print(f"  warning: {f.name} has no transparent background")
-        img[f"face-{face}"] = data(base, a.quality)
-        faces[face] = {"eyes": None, "mouth": None}
-        notes = []
-        lids = eyes.get(f.stem) or []
+            warning = (warning + " " if warning else "") + "It has no transparent background."
+        img[f"face-{face}"] = data(base, quality)
+        rig_faces[face] = {"eyes": None, "mouth": None}
         if lids:
             pair = [shrink(animate.blink(full, lids, c)) for c in (0.55, 1.0)]
             box = changed_box(pair, base)
             if box:
-                faces[face]["eyes"] = box
+                rig_faces[face]["eyes"] = box
                 for n, lid in enumerate(pair, 1):
                     img[f"eyes-{face}-{n}"] = data(lid[box[1]:box[3], box[0]:box[2]], 92)
                 notes.append("blinks")
-        mouths = [a.folder / "mouths" / f"{f.stem}-{n}.png" for n in (1, 2)]
+        mouths = [folder / "mouths" / f"{f.stem}-{n}.png" for n in (1, 2)]
         painted = all(m.exists() for m in mouths)
         pair = None
         if painted:
             pair = [load(m) for m in mouths]
-        elif a.talk and f.stem not in a.quiet:
-            found = mouth.find_mouth(full, lids)
+        elif talk and f.stem not in quiet:
+            found = mouth.find_on_neutral(full, plain, base_eyes, home) if home and laid and matching else mouth.find_mouth(full, lids)
+            if found and not laid and mouth.teeth_above(full, found, lids):
+                found = None
             if found:
                 pair = [mouth.speak(full, found, amount) for amount in (0.5, 1.0)]
             else:
@@ -143,19 +174,20 @@ def main():
             pair = [shrink(m) for m in pair]
             box = changed_box(pair, base)
             if painted and box and (box[2] - box[0]) * (box[3] - box[1]) > base.shape[0] * base.shape[1] * 0.15:
-                sys.exit(f"The mouth pictures for {f.stem} differ from it in more than the mouth. Paint only the mouth on a copy.")
+                raise ValueError(f"The mouth pictures for {f.stem} differ from it in more than the mouth. Paint only the mouth on a copy.")
             if box:
-                faces[face]["mouth"] = box
+                rig_faces[face]["mouth"] = box
                 for n, m in enumerate(pair, 1):
                     img[f"mouth-{face}-{n}"] = data(m[box[1]:box[3], box[0]:box[2]], 92)
                 notes.append("talks, painted by hand" if painted else "talks")
-        print(f"  {face}: {f.name}" + (f" ({', '.join(notes)})" if notes else "") + ("" if faces[face]["eyes"] else " - no blink; see fix_eyes.bat"))
+        report[face] = {"picture": f.stem, "notes": notes, "warning": warning, "blinks": bool(rig_faces[face]["eyes"]), "talks": bool(rig_faces[face]["mouth"]),
+                        "painted": painted, "laid": laid, "quiet": f.stem in quiet, "whole": f.stem in whole}
 
     # Where the head is, from the eyes of the neutral picture (else from the outline), and what moves how
-    alpha = shrink(load(chosen["Neutral"]))[..., 3] > 20
+    alpha = shrink(plain)[..., 3] > 20
     ys, xs = np.nonzero(alpha)
     top, bottom = int(ys.min()), int(ys.max())
-    e = [[v * z for v in eye] for eye in eyes.get(chosen["Neutral"].stem) or []]
+    e = [[v * z for v in eye] for eye in base_eyes]
     if len(e) == 2:
         mid = [((v[0] + v[2]) / 2, (v[1] + v[3]) / 2) for v in e]
         apart = np.hypot(mid[0][0] - mid[1][0], mid[0][1] - mid[1][1])
@@ -172,23 +204,46 @@ def main():
     # a bust runs off the bottom of the picture; a whole figure stands on its feet
     still = small[1] if bottom >= small[1] - 3 else chin + (bottom - chin) * 0.45
     r = lambda v: [round(float(n), 1) for n in v]
-    rig = {"width": small[0], "height": small[1], "head": r(head), "faces": faces,
+    rig = {"width": small[0], "height": small[1], "head": r(head), "faces": rig_faces,
            "motion": {"still": round(float(still), 1), "chest": r([x, chin + h * 0.75, h * 0.5]), "neck": r([x, chin - h * 0.05, chin + h * 0.4])}}
-    out = a.out or a.folder / "animated" / f"{(a.folder.parent if a.folder.name.lower() == 'expressions' else a.folder).name} moving portrait.json"
+    out = Path(out) if out else folder / "animated" / f"{(folder.parent if folder.name.lower() == 'expressions' else folder).name} moving portrait.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     if sheet:
         # each talking face three times, so a wrong mouth is seen at a glance
         rows = Image.new("RGB", (900, 300 * len(sheet)), (110, 110, 115))
         for n, (name, full, pair) in enumerate(sheet):
-            box = changed_box(pair, full) or [0, 0, *size]
+            box = changed_box(pair, full) or [0, 0, *dims]
             mx, my, half = (box[0] + box[2]) / 2, (box[1] + box[3]) / 2, max(box[2] - box[0], box[3] - box[1]) * 1.4
             for k, m in enumerate([full, *pair]):
                 cut = Image.fromarray(m).crop((round(mx - half), round(my - half), round(mx + half), round(my + half))).resize((300, 300), Image.LANCZOS)
                 rows.paste(cut, (k * 300, n * 300), cut)
         rows.save(out.parent / "mouths.png")
-        print(f"Check the mouths: {out.parent / 'mouths.png'}")
     out.write_text(json.dumps({"format": "worldkit-moving-portrait-2", "rig": rig, "img": img}))
-    print(f"{out}: {len(faces)} faces, {out.stat().st_size // 1024} KB")
+    return {"file": str(out), "kb": out.stat().st_size // 1024, "talk": bool(talk), "match": bool(match_neutral), "faces": report,
+            "missing": [n for n in FACES if n not in chosen], "eyeModel": animate.MODEL.exists()}
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("folder", type=Path)
+    p.add_argument("--face", action="append", default=[], metavar="Blush=love", help="use this picture for that face")
+    p.add_argument("--talk", action="store_true", default=None, help="find the mouths and make them move")
+    p.add_argument("--quiet", nargs="+", default=[], metavar="NAME", help="pictures whose mouth must not move")
+    p.add_argument("--whole", nargs="+", default=[], metavar="NAME", help="pictures to use as they are, not laid on neutral")
+    p.add_argument("--no-match", action="store_true", help="use every picture as it is")
+    p.add_argument("--size", type=int, default=1024, help="longest side of the pictures (default 1024)")
+    p.add_argument("--quality", type=int, default=88)
+    p.add_argument("--out", type=Path)
+    a = p.parse_args()
+    try:
+        done = make(a.folder, dict(i.partition("=")[::2] for i in a.face), a.talk, a.quiet, a.whole, a.size, a.quality, a.out, False if a.no_match else None)
+    except ValueError as err:
+        sys.exit(str(err))
+    for face, f in done["faces"].items():
+        print(f"  {face}: {f['picture']}.png" + (f" ({', '.join(f['notes'])})" if f["notes"] else "") + ("" if f["blinks"] else " - no blink; see fix_eyes.bat"))
+        if f["warning"]:
+            print(f"    look at this one: {f['warning']}")
+    print(f"{done['file']}: {len(done['faces'])} faces, {done['kb']} KB")
 
 
 if __name__ == "__main__":

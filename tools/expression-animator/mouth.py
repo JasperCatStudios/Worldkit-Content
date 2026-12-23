@@ -32,6 +32,56 @@ def _look(lab, skin, box, limit, a, cx):
     return best
 
 
+def beside(m, near, a):
+    """Is this mouth about where the neutral picture has it? A lip's shadow or a nostril is not."""
+    line, home = (m[1] + m[3]) / 2, (near[1] + near[3]) / 2
+    return abs(line - home) < 0.3 * a and abs((m[0] + m[2]) - (near[0] + near[2])) / 2 < 0.4 * a
+
+
+def _measure(x, y, ww, hh, odd, x0, y0):
+    part = odd[y:y + hh, x:x + ww]
+    ends = [np.nonzero(part[:, c])[0].mean() for c in (slice(0, max(2, ww // 10)), slice(-max(2, ww // 10), None))]
+    left, right = y0 + y + ends[0], y0 + y + ends[1]
+    line = (left + right) / 2
+    return [round(x0 + x), round(left), round(x0 + x + ww), round(right), round(line - (y0 + y)), round(y0 + y + hh - line)]
+
+
+def find_changed(img, base, eyes, near):
+    """The mouth, from what is different from the neutral picture around its mouth. For pictures match.py laid on it."""
+    _, _, a = _face(eyes)
+    wide = max(near[2] - near[0], 0.35 * a)
+    mx, my = (near[0] + near[2]) / 2, (near[1] + near[3]) / 2
+    x0, x1 = max(int(mx - wide - 0.25 * a), 0), int(mx + wide + 0.25 * a)
+    y0, y1 = max(int(my - 0.3 * a), 0), int(my + 0.55 * a)
+    lab = lambda p: cv2.cvtColor(p[y0:y1, x0:x1, :3], cv2.COLOR_RGB2LAB).astype(np.float32) * np.float32([0.5, 1, 1])
+    A, B = lab(img), lab(base)
+    skin = np.median(A.reshape(-1, 3), 0)
+    odd = ((np.linalg.norm(A - B, axis=2) > 9) & (np.linalg.norm(A - skin, axis=2) > 11)).astype(np.uint8)
+    # the neutral's own closed line is gone when the mouth is open: only what is not skin now counts
+    odd = cv2.morphologyEx(odd, cv2.MORPH_CLOSE, np.ones((max(3, int(a * 0.05)) | 1,) * 2, np.uint8))
+    n, _, stats, _ = cv2.connectedComponentsWithStats(odd, connectivity=8)
+    best, score = None, 0
+    for x, y, ww, hh, area in stats[1:]:
+        if not 0.16 * a < ww < 1.3 * a or hh > ww * 1.5 or area < ww * 2:
+            continue
+        m = _measure(x, y, ww, hh, odd, x0, y0)
+        s = ww * hh
+        if beside(m, near, a) and s > score:
+            best, score = m, s
+    return best
+
+
+def find_on_neutral(img, base, eyes, near):
+    """The mouth of a picture that lies on the neutral one, whose mouth is at `near`; None when neither way finds one."""
+    _, _, a = _face(eyes)
+    m = find_mouth(img, eyes)
+    if m and beside(m, near, a) and (is_open(m) or abs((m[1] + m[3]) - (near[1] + near[3])) / 2 <= 0.12 * a):
+        return m
+    # a thin thing lower down is the shadow under the lip: the real mouth is a wide grin that touches something
+    m = find_changed(img, base, eyes, near)
+    return m if m and m[4] + m[5] < 0.52 * a else None
+
+
 def find_mouth(img, eyes):
     """[left x, left y, right x, right y, up, down] like an eye, or None when no mouth is plain to see."""
     if len(eyes) != 2:
@@ -50,15 +100,20 @@ def find_mouth(img, eyes):
     for limit in (13, 20, 28):
         found = _look(lab, skin, box, limit, a, cx - x0)
         if found:
-            x, y, ww, hh, odd = found
-            break
-    else:
-        return None
-    part = odd[y:y + hh, x:x + ww]
-    ends = [np.nonzero(part[:, c])[0].mean() for c in (slice(0, max(2, ww // 10)), slice(-max(2, ww // 10), None))]
-    left, right = y0 + y + ends[0], y0 + y + ends[1]
-    line = (left + right) / 2
-    return [round(x0 + x), round(left), round(x0 + x + ww), round(right), round(line - (y0 + y)), round(y0 + y + hh - line)]
+            return _measure(*found, x0, y0)
+    return None
+
+
+def teeth_above(img, m, eyes):
+    """Bare teeth above what was found: then that was the shadow under the lip of a wide grin, not the mouth."""
+    _, _, a = _face(eyes)
+    mx, top = (m[0] + m[2]) / 2, min(m[1], m[3]) - m[4]
+    box = img[max(int(top - 0.42 * a), 0): max(int(top - 0.02 * a), 1), max(int(mx - 0.25 * a), 0): int(mx + 0.25 * a), :3]
+    if not box.size:
+        return False
+    lab = cv2.cvtColor(box, cv2.COLOR_RGB2LAB).astype(int)
+    white = (lab[..., 0] > 200) & (np.hypot(lab[..., 1] - 128, lab[..., 2] - 128) < 11)
+    return white.sum() > 0.02 * a * a
 
 
 def is_open(m):

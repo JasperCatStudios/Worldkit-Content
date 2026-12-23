@@ -120,7 +120,7 @@ The audio was generated with ElevenLabs Sound Effects v3 under the author's own 
 
 ## 7. Tools (optional)
 
-`tools/expression-animator/` makes a character's expression pictures breathe, blink and, if you like, talk. It makes the moving portraits for WorldKit's Tea Time and Share a Meal screens, and animated sprites for SillyTavern's own expressions. It runs on a computer with Python, not on a phone. In the Content Kit, open **Tools** and press **Download**, unzip it, and double-click `setup.bat` once. Its [README](tools/expression-animator/README.md) has the rest.
+`tools/expression-animator/` makes a character's expression pictures breathe, blink and, if you like, talk. It makes the moving portraits for WorldKit's Tea Time and Share a Meal screens, and animated sprites for SillyTavern's own expressions. Its portrait maker shows every face on a page with buttons, where you can mend what looks wrong. It runs on a computer with Python, not on a phone. In the Content Kit, open **Tools** and press **Download**, unzip it, and double-click `setup.bat` once. Its [README](tools/expression-animator/README.md) has the rest.
 
 To add a tool, make a folder under `tools/` with a `README.md` and a `tool.json` (`{ "name": "...", "description": "..." }`), then run `node tools/build-catalog.mjs`. It packs the zip.
 
