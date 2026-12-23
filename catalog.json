@@ -461,7 +461,7 @@
       "file": "regex/cognition/Worldkit-Cognition-Context-Saver.json",
       "group": "Cognition (default look)",
       "description": "",
-      "size": 502
+      "size": 584
     },
     {
       "type": "regex",
@@ -502,6 +502,38 @@
       "group": "Cognition (default look)",
       "description": "",
       "size": 866
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Standing Even",
+      "file": "regex/cognition/Worldkit-Cognition-Standing-Even.json",
+      "group": "Cognition (default look)",
+      "description": "",
+      "size": 1529
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Standing Good",
+      "file": "regex/cognition/Worldkit-Cognition-Standing-Good.json",
+      "group": "Cognition (default look)",
+      "description": "",
+      "size": 1529
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Standing Poor",
+      "file": "regex/cognition/Worldkit-Cognition-Standing-Poor.json",
+      "group": "Cognition (default look)",
+      "description": "",
+      "size": 1529
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Standings",
+      "file": "regex/cognition/Worldkit-Cognition-Standings.json",
+      "group": "Cognition (default look)",
+      "description": "",
+      "size": 994
     },
     {
       "type": "regex",
@@ -574,6 +606,38 @@
       "group": "Cozy Parchment look",
       "description": "",
       "size": 957
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Parchment Standing Even",
+      "file": "regex/themes/parchment/Worldkit-Cognition-Parchment-Standing-Even.json",
+      "group": "Cozy Parchment look",
+      "description": "",
+      "size": 1618
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Parchment Standing Good",
+      "file": "regex/themes/parchment/Worldkit-Cognition-Parchment-Standing-Good.json",
+      "group": "Cozy Parchment look",
+      "description": "",
+      "size": 1618
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Parchment Standing Poor",
+      "file": "regex/themes/parchment/Worldkit-Cognition-Parchment-Standing-Poor.json",
+      "group": "Cozy Parchment look",
+      "description": "",
+      "size": 1618
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Parchment Standings",
+      "file": "regex/themes/parchment/Worldkit-Cognition-Parchment-Standings.json",
+      "group": "Cozy Parchment look",
+      "description": "",
+      "size": 858
     },
     {
       "type": "regex",
@@ -758,6 +822,38 @@
       "group": "Persona HUD look",
       "description": "",
       "size": 926
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Persona Standing Even",
+      "file": "regex/themes/persona/Worldkit-Cognition-Persona-Standing-Even.json",
+      "group": "Persona HUD look",
+      "description": "",
+      "size": 1575
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Persona Standing Good",
+      "file": "regex/themes/persona/Worldkit-Cognition-Persona-Standing-Good.json",
+      "group": "Persona HUD look",
+      "description": "",
+      "size": 1575
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Persona Standing Poor",
+      "file": "regex/themes/persona/Worldkit-Cognition-Persona-Standing-Poor.json",
+      "group": "Persona HUD look",
+      "description": "",
+      "size": 1575
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Persona Standings",
+      "file": "regex/themes/persona/Worldkit-Cognition-Persona-Standings.json",
+      "group": "Persona HUD look",
+      "description": "",
+      "size": 853
     },
     {
       "type": "regex",
@@ -966,6 +1062,38 @@
       "group": "Tactical Glass Telemetry look",
       "description": "",
       "size": 940
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Tactical Standing Even",
+      "file": "regex/themes/tactical/Worldkit-Cognition-Tactical-Standing-Even.json",
+      "group": "Tactical Glass Telemetry look",
+      "description": "",
+      "size": 1601
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Tactical Standing Good",
+      "file": "regex/themes/tactical/Worldkit-Cognition-Tactical-Standing-Good.json",
+      "group": "Tactical Glass Telemetry look",
+      "description": "",
+      "size": 1601
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Tactical Standing Poor",
+      "file": "regex/themes/tactical/Worldkit-Cognition-Tactical-Standing-Poor.json",
+      "group": "Tactical Glass Telemetry look",
+      "description": "",
+      "size": 1601
+    },
+    {
+      "type": "regex",
+      "name": "Worldkit - Cognition Tactical Standings",
+      "file": "regex/themes/tactical/Worldkit-Cognition-Tactical-Standings.json",
+      "group": "Tactical Glass Telemetry look",
+      "description": "",
+      "size": 865
     },
     {
       "type": "regex",

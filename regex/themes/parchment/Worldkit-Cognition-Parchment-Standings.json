@@ -1,0 +1,17 @@
+{
+  "id": "2a6a9d5c-8ec8-43e4-ab32-b8960c5ec5f4",
+  "scriptName": "Worldkit - Cognition Parchment Standings",
+  "findRegex": "/-?[ \\t]{0,8}COGGROUP:\\s{0,8}([^|\\n<]{1,60}?)\\s{0,8}\\|\\s{0,8}KIND:\\s{0,8}(standing|reputation|now)\\s{0,8}\\|\\s{0,8}COUNT:\\s{0,8}(\\d{1,4})\\s{0,8}(?=\\n|$|<)/gi",
+  "replaceString": "<div style=\"display:flex;align-items:baseline;gap:6px;margin:8px 0 4px;font-family:'Crimson Pro','Georgia',serif;font-weight:700;font-size:.95em;color:#8c2d19;border-bottom:1px dashed #7a5c3c;padding-bottom:2px;\"><span>$1</span><span style=\"font-family:'JetBrains Mono',monospace;font-size:.72em;color:#694e32;\">($3)</span></div>",
+  "trimStrings": [],
+  "placement": [
+    2
+  ],
+  "disabled": false,
+  "markdownOnly": true,
+  "promptOnly": false,
+  "runOnEdit": true,
+  "substituteRegex": 0,
+  "minDepth": null,
+  "maxDepth": null
+}

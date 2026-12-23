@@ -14,7 +14,7 @@ This is the look chosen by **Default - Freaky Frankenstein** in a tracker's Look
 | `vitals/` | Vitals Frame, Vitals Bars, Vitals Context Saver | The menu row, then health, hunger, energy and mood bars |
 | `inventory/` | Inventory Frame (Menu Gold), Inventory Person, Inventory Item, Inventory Context Saver | The panel, a header with money and item count per person, and a row per item |
 | `internal-states/` | Frame, four section menus, Collapse Spacing, six Tidy scripts, Context Saver | The navy header, the collapsed menu rows (teal agendas, locations, factions and bonds; purple quests, Chekhov, thoughts and the GM notebook; orange world sim and physics; pink body scale), a tidy-up of the gaps between rows, and the Tidy scripts that put each line in its own row (see below) |
-| `cognition/` | Cognition Frame, Closed, Opened, Groups, Row, Note, Cognition Context Saver | The Cognition tracker under a reply: a purple card, a coloured line per group (green for loops closed that turn, gold for loops opened, blue for the rest) and a row per thing kept |
+| `cognition/` | Cognition Frame, Closed, Opened, Groups, Standings, Row, Note, Standing Good, Standing Even, Standing Poor, Cognition Context Saver | The Cognition tracker under a reply: a purple card, a coloured line per group (green for loops closed that turn, gold for loops opened, teal for reputations and standings, blue for the rest), a row per thing kept, and for a reputation or a standing a pill with its word and a bar with a mark |
 
 The lines they match, for reference:
 
@@ -26,8 +26,9 @@ The lines they match, for reference:
     - COGGROUP: Closed this turn | KIND: closed | COUNT: 1
     - COGROW: Ichigo | called Orihime on speaker | REF: 0
     - COGNOTE: Reina asked Ichigo to call Orihime: kept | REF: 1
+    - COGSTAND: Byleth with Blue Lions | MOOD: good | BAND: Liked | AT: 65 | Up a lot: pulled Dimitri out of the fire | REF: 2
 
-The Cognition block is drawn by the extension, never written by the story model. `KIND` is one of closed, loop, memory, event, knowledge, views, moment or story. A row with no one in front is a `COGNOTE`. `REF` is the row's number; the Row and Note scripts leave an empty `<span class="snpc-cog-undo" data-cog-ref="...">` where the extension puts that row's undo button, so a script of your own keeps the undo buttons if it keeps that span. The extension draws the Cognition block under the reply and never puts it in the message text, so its context saver only matters if a Cognition block ends up in a message's text some other way. The Cognition tracker and its Look choice are on the extension's cognition branch for now.
+The Cognition block is drawn by the extension, never written by the story model. `KIND` is one of closed, loop, memory, event, knowledge, views, moment, story, reputation, standing or now (where things stand). A `COGSTAND` is a reputation or a standing: `MOOD` is good, even or poor, and `AT` is its place on the bar, 0 to 100 with neutral at 50. A row with no one in front is a `COGNOTE`. `REF` is the row's number; the Row and Note scripts leave an empty `<span class="snpc-cog-undo" data-cog-ref="...">` where the extension puts that row's undo button, so a script of your own keeps the undo buttons if it keeps that span. The extension draws the Cognition block under the reply and never puts it in the message text, so its context saver only matters if a Cognition block ends up in a message's text some other way. The Cognition tracker and its Look choice are on the extension's cognition branch for now.
 
 `DESIRE` is optional and its bar hides when it is missing. `MONEY` is `--` when money tracking is off. A vital that is switched off shows `--` and an empty bar.
 
