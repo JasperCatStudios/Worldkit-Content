@@ -170,7 +170,7 @@ def make(folder, faces=None, talk=None, quiet=(), whole=(), size=1024, quality=8
             pair = [load(m) for m in mouths]
         elif talk and f.stem not in quiet:
             found = mouth.find_on_neutral(full, plain, base_eyes, home) if home and laid and matching else mouth.find_mouth(full, lids)
-            if found and not laid and mouth.teeth_above(full, found, lids):
+            if found and not laid and len(lids) == 2 and mouth.teeth_above(full, found, lids):
                 found = None
             if found:
                 pair = [mouth.speak(full, found, amount) for amount in (0.5, 1.0)]

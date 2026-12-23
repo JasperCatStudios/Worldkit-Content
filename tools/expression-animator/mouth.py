@@ -5,6 +5,8 @@ import numpy as np
 
 def _face(eyes):
     """Middle between the eyes, a unit of size, and the head's tilt."""
+    if len(eyes) == 1:
+        eyes = [eyes[0], eyes[0]]
     mid = sorted(((v[0] + v[2]) / 2, (v[1] + v[3]) / 2) for v in eyes)
     dx, dy = mid[1][0] - mid[0][0], mid[1][1] - mid[0][1]
     unit = max(np.hypot(dx, dy), 1.45 * max(np.hypot(v[2] - v[0], v[3] - v[1]) for v in eyes))
@@ -75,15 +77,32 @@ def find_on_neutral(img, base, eyes, near):
     """The mouth of a picture that lies on the neutral one, whose mouth is at `near`; None when neither way finds one."""
     _, _, a = _face(eyes)
     m = find_mouth(img, eyes)
-    if m and beside(m, near, a) and (is_open(m) or abs((m[1] + m[3]) - (near[1] + near[3])) / 2 <= 0.12 * a):
+    if m and beside(m, near, a) and (is_open(img, m) or abs((m[1] + m[3]) - (near[1] + near[3])) / 2 <= 0.12 * a):
         return m
     # a thin thing lower down is the shadow under the lip: the real mouth is a wide grin that touches something
     m = find_changed(img, base, eyes, near)
     return m if m and m[4] + m[5] < 0.52 * a else None
 
 
+def other_eye(eye, side, apart=1.45):
+    """Where the second eye would be, when hair or a patch hides it."""
+    wide = np.hypot(eye[2] - eye[0], eye[3] - eye[1]) * apart
+    return [round(eye[0] + side * wide), eye[1], round(eye[2] + side * wide), eye[3], eye[4], eye[5]]
+
+
+def _one_eye(img, eye):
+    """A face with one eye to see: the mouth is on one side of it or the other; the wider find is the mouth."""
+    for apart in (1.45, 1.9, 1.1, 2.6, 3.2):  # a turned head shows its eyes closer together or further apart
+        got = [m for m in (find_mouth(img, [eye, other_eye(eye, side, apart)]) for side in (-1, 1)) if m]
+        if got:
+            return max(got, key=lambda m: m[2] - m[0])
+    return None
+
+
 def find_mouth(img, eyes):
     """[left x, left y, right x, right y, up, down] like an eye, or None when no mouth is plain to see."""
+    if len(eyes) == 1:
+        return _one_eye(img, eyes[0])
     if len(eyes) != 2:
         return None
     cx, cy, a = _face(eyes)
@@ -100,7 +119,8 @@ def find_mouth(img, eyes):
     for limit in (13, 20, 28):
         found = _look(lab, skin, box, limit, a, cx - x0)
         if found:
-            return _measure(*found, x0, y0)
+            m = _measure(*found, x0, y0)
+            return _line_above(img, m, a, cx) or m
     return None
 
 
@@ -116,8 +136,62 @@ def teeth_above(img, m, eyes):
     return white.sum() > 0.02 * a * a
 
 
-def is_open(m):
-    return (m[4] + m[5]) > 0.36 * (m[2] - m[0])
+def is_open(img, m):
+    """Whether the lips are apart: the dark part is thick. Lipstick, a curved smile or a shadow beside the line is not that."""
+    x0, y0, x1, y1, up, down = m
+    w = max(x1 - x0, 8)
+    top, low = int(max(min(y0, y1) - up, 0)), int(max(y0, y1) + down + 1)
+    if low - top <= 0.2 * w:
+        return False
+    head = top - max(top - int(w * 0.25), 0)
+    lum = cv2.cvtColor(img[top - head:low, x0:x1, :3], cv2.COLOR_RGB2LAB)[..., 0].astype(np.float32)
+    skin = np.median(lum[:max(head - 2, 1)])
+    return float(np.median((lum[head:, w // 5: w - w // 5] < 0.7 * skin).sum(0))) > 0.19 * w
+
+
+def _line_above(img, m, a, cx):
+    """The line of the lips above `m`, when `m` was only the shadow under the lower lip. It may run into folds or a beard."""
+    x0, x1 = max(int(cx - 0.5 * a), 0), int(cx + 0.5 * a)
+    low = int(min(m[1], m[3]) - m[4]) - 1
+    y0 = max(low - int(0.33 * a), 0)
+    box = img[y0:low, x0:x1]
+    if min(box.shape[:2]) < 6:
+        return None
+    lum = cv2.cvtColor(box[..., :3], cv2.COLOR_RGB2LAB)[..., 0].astype(np.float32)
+    dark = ((lum < np.median(lum) - 38) & (box[..., 3] > 200)).astype(np.uint8)
+    dark = cv2.morphologyEx(dark, cv2.MORPH_CLOSE, np.ones((3, max(3, int(a * 0.08)) | 1), np.uint8))
+    n, parts, stats, _ = cv2.connectedComponentsWithStats(dark, connectivity=8)
+    best = None
+    for k in range(1, n):
+        own = parts == k
+        cols = np.nonzero(own.any(0))[0]
+        if len(cols) < 0.36 * a:
+            continue
+        ys = np.arange(own.shape[0])[:, None]
+        mid = (own * ys).sum(0)[cols] / own.sum(0)[cols]
+        # folds and a beard at the ends climb or fall away from the line: only the part that runs along is the mouth
+        core = np.abs(cols - (cx - x0)) < 0.3 * a
+        if core.sum() < 0.3 * a:
+            continue
+        fit = np.polyfit(cols[core], mid[core], 2)
+        good = np.abs(mid - np.polyval(fit, cols)) < 0.05 * a
+        if good[core].mean() < 0.8 or abs(fit[0]) * (0.3 * a) ** 2 > 0.14 * a:
+            continue
+        tall = own.sum(0)[cols]
+        keep = cols[good & (tall < 0.3 * a)]
+        if len(keep) < 0.36 * a or np.median(tall[core]) > 0.13 * a:  # a nose is thicker
+            continue
+        l, r = int(keep.min()), int(keep.max())
+        if r - l < 1.12 * (m[2] - m[0]):  # lips are wider than their shadow; a nose is not wider than lips
+            continue
+        trim = max(0, (r - l) - int(0.78 * a)) // 2
+        l, r = l + trim, r - trim
+        line = np.polyval(fit, [l, r])
+        half = float(np.median(tall[core])) / 2 + 2
+        # what matters is where it is lowest: the nearest line above the shadow
+        if best is None or mid[core].mean() > best[0]:
+            best = mid[core].mean(), [x0 + l, round(y0 + line[0]), x0 + r, round(y0 + line[1]), round(half + max(0, line.mean() - np.polyval(fit, (l + r) / 2))), round(half + max(0, np.polyval(fit, (l + r) / 2) - line.mean()))]
+    return best and best[1]
 
 
 def speak(img, m, amount):
@@ -132,7 +206,7 @@ def speak(img, m, amount):
     mx = (x0 + x1) / 2
     t = (gx - mx) / (w / 2)
     out = img.copy()
-    if is_open(m):
+    if is_open(img, m):
         # squeeze it from top to bottom; the skin between it and the jaw stretches, and the jaw stays where it is
         top, line = min(y0, y1) - up, (y0 + y1) / 2
         low = max(y0, y1) + down
