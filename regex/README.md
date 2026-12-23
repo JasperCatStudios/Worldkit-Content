@@ -25,7 +25,7 @@ The lines they match, for reference:
     <details><summary>COGNITION</summary>
     - COGGROUP: Closed this turn | KIND: closed | COUNT: 1
     - COGROW: Ichigo | called Orihime on speaker | REF: 0
-    - COGNOTE: Reina asked Ichigo to call Orihime: kept | REF: 1
+    - COGNOTE: Seraphina asked Ichigo to call Orihime: kept | REF: 1
     - COGSTAND: Byleth with Blue Lions | MOOD: good | BAND: Liked | AT: 65 | Up a lot: pulled Dimitri out of the fire | REF: 2
 
 The Cognition block is drawn by the extension, never written by the story model. `KIND` is one of closed, loop, memory, event, knowledge, views, moment, story, reputation, standing or now (where things stand). A `COGSTAND` is a reputation or a standing: `MOOD` is good, even or poor, and `AT` is its place on the bar, 0 to 100 with neutral at 50. A row with no one in front is a `COGNOTE`. `REF` is the row's number; the Row and Note scripts leave an empty `<span class="snpc-cog-undo" data-cog-ref="...">` where the extension puts that row's undo button, so a script of your own keeps the undo buttons if it keeps that span. The extension draws the Cognition block under the reply and never puts it in the message text, so its context saver only matters if a Cognition block ends up in a message's text some other way. The Cognition tracker and its Look choice are on the extension's cognition branch for now.
