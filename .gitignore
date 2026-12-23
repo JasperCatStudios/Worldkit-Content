@@ -1,2 +1,4 @@
 # Your own pictures, shared by every profile on this computer. Never part of the repository.
 /local/
+__pycache__/
+/tools/expression-animator/models/

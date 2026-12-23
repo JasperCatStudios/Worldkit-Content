@@ -26,6 +26,7 @@ Worldkit-Content/
   art/           optional Fire Emblem artwork: house banners
   narrator-cards/ an example narrator card (one card that voices a whole cast) with original names; import it in SillyTavern like any character card
   presets/       SillyTavern Chat Completion presets (a simple "Assistant" preset for use with the modules); import it from the Content Kit under Presets
+  tools/         programs for your own computer: each folder with a tool.json is one, with a zip of it beside it. The loose files look after this repository
   workflows/     ComfyUI workflows for the Phone's pictures: selfie workflows and a general one
 ```
 
@@ -115,6 +116,12 @@ Things to know:
 The audio was generated with ElevenLabs Sound Effects v3 under the author's own paid plan; see `sounds/common/LICENSE-SOUNDS.md` before reusing the files elsewhere.
 
 `sounds/effects/` is a library of 200 one-shot sounds (300 files, about 15 MB) in categories: Animals, Bleach, Cloth, Combat and Impacts, Doors, Fire Emblem, Guns, Human, Kitchen, Phones and Shops, Resident Evil, Vehicles, Weather and Nature. When you press Import on it in the Content Kit you pick all of them or only some categories; they are added on top of your current sound map, and the story model is told the names you picked. More sounds cost more tokens per reply. See `sounds/effects/LICENSE-SOUNDS.md`.
+
+## 7. Tools (optional)
+
+`tools/expression-animator/` makes a character's expression pictures breathe, blink and, if you like, talk. It makes the moving portraits for WorldKit's Tea Time and Share a Meal screens, and animated sprites for SillyTavern's own expressions. It runs on a computer with Python, not on a phone. In the Content Kit, open **Tools** and press **Download**, unzip it, and double-click `setup.bat` once. Its [README](tools/expression-animator/README.md) has the rest.
+
+To add a tool, make a folder under `tools/` with a `README.md` and a `tool.json` (`{ "name": "...", "description": "..." }`), then run `node tools/build-catalog.mjs`. It packs the zip.
 
 ## Sharing your own
 

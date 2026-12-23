@@ -4,3 +4,5 @@
 *.mp3 binary
 *.ogg binary
 *.wav binary
+*.bat text eol=crlf
+*.zip binary

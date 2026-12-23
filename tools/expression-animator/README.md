@@ -1,0 +1,52 @@
+# Expression Animator
+
+Turns transparent character sprites (PNG) into looping animated WebP: breathing, idle sway and blinking.
+Feet stay planted. Output keeps the sprite's name (`joy.png` -> `animated/joy.webp`), so SillyTavern
+expression folders can use the results directly.
+
+## First time
+Install Python from python.org, then double-click `setup.bat`. It installs what the tool needs and downloads the model that finds
+the eyes (43 MB). This runs on a computer, not on a phone.
+
+## Use
+Drag a sprite folder onto `animate.bat`, or:
+
+    python animate.py "path\to\sprites"
+    python animate.py "path\to\sprites" --only joy anger
+
+Eyes are found automatically on the first run and saved to `eyes.json` in the sprite folder.
+
+## Fixing a blink
+Drag the folder onto `fix_eyes.bat` (or add `--edit`). Click the face to zoom, `C` to clear the eyes,
+then click left corner, right corner, top lid, bottom lid for each eye. `B` previews the closed eyes,
+`N` means "no blink". Then run `animate.py` again.
+
+## Moving portrait for WorldKit
+Drag the folder onto `worldkit.bat`. It makes one small file, `animated/<name> moving portrait.json`, for the Tea Time and
+Share a Meal screens. Add it on the character's profile, Gallery tab, "Add a moving portrait".
+
+It uses up to six pictures, all the same size: `neutral` (the only one it must have), `joy`, `anger`, `sadness`, `surprise`,
+`embarrassment`. To use another picture for a face: `python worldkit.py "folder" --face Blush=love`.
+
+**Talking (optional).** Use `worldkit_talking.bat` instead. It finds each mouth by itself: a shut mouth opens, an open one closes a
+little. A mouth hidden behind a hand stays still. Look at `animated/mouths.png` afterwards. If one looks wrong:
+- leave it still: `python worldkit.py "folder" --talk --quiet joy`, or
+- paint it yourself: make a folder `mouths` beside the pictures, copy the picture into it twice, change only the mouth, and call
+  them `joy-1.png` (a little open) and `joy-2.png` (wide open).
+
+## Options
+| Option | Default | Meaning |
+|---|---|---|
+| `--strength` | 1.0 | amount of movement (0 = blink only) |
+| `--seconds` | 8 | loop length |
+| `--breaths` | 2 | breaths per loop |
+| `--fps` | 12.5 | frame rate |
+| `--scale` | 1.0 | output size (0.75 = smaller files) |
+| `--quality` | 80 | WebP quality |
+| `--no-blink` | | body movement only |
+
+To redo eye detection, delete the folder's `eyes.json`.
+
+Needs Python with `pillow numpy opencv-python onnxruntime`. `setup.bat` installs them.
+The eye model is `eye_detect_v1.0_s` from [deepghs/anime_eye_detection](https://huggingface.co/deepghs/anime_eye_detection) (OpenRAIL licence). It is
+downloaded from there and is not part of this folder.

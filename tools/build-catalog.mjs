@@ -10,6 +10,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readPacks } from './packs.mjs';
+import { zipFolder } from './zip.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const items = [];
@@ -143,6 +144,16 @@ for (const f of list('loras', n => n.endsWith('.lora.json'))) {
 // Animation data: files for making figures outside SillyTavern
 for (const f of list('animation', n => /\.(json|zip)$/i.test(n))) {
     items.push({ type: 'animation', name: titleCase(f.replace(/\.(json|zip)$/i, '')), file: `animation/${f}`, description: 'Movement data for making battle figures.' });
+}
+
+// Tools: programs people run on their own computer. A folder under tools/ with a tool.json is one; it is packed into a zip beside
+// it, because a browser downloads one file. The loose files in tools/ look after this repository and are not listed.
+for (const dir of list('tools', n => fs.existsSync(path.join(root, 'tools', n, 'tool.json')))) {
+    const d = json(`tools/${dir}/tool.json`);
+    if (!d.name || !d.description) throw new Error(`tools/${dir}/tool.json needs a name and a description.`);
+    const zip = `tools/${dir}.zip`;
+    fs.writeFileSync(path.join(root, zip), zipFolder(path.join(root, 'tools', dir), dir, rel => rel !== 'tool.json' && !/(^|\/)(__pycache__|models)\//.test(rel)));
+    items.push({ type: 'tool', name: String(d.name), file: zip, guide: `tools/${dir}/README.md`, description: String(d.description) });
 }
 
 // Folders under art/, sprites/, maps/ and combat-art/ are not listed here: the Content Kit finds them by itself. The one entry below is

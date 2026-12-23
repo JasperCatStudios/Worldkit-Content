@@ -1139,6 +1139,14 @@
       "size": 25493
     },
     {
+      "type": "tool",
+      "name": "Expression Animator",
+      "file": "tools/expression-animator.zip",
+      "guide": "tools/expression-animator/README.md",
+      "description": "Makes a character's expression pictures breathe, blink and talk. It makes moving portraits for Tea Time and Share a Meal, and animated sprites for SillyTavern's expressions. Runs on a computer with Python, not on a phone.",
+      "size": 44022
+    },
+    {
       "type": "art",
       "name": "Fire Emblem artwork",
       "file": "art/fire-emblem/banners/neutral.png",
