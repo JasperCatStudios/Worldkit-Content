@@ -5,14 +5,14 @@ import path from 'node:path';
 const PICTURE = /\.(webp|png|jpe?g|gif|avif)$/i;
 
 /**
- * @param {string} root the folder that holds sprites/, maps/, combat-art/ and sounds/
+ * @param {string} root the folder that holds sprites/, maps/, combat-art/, backdrops/ and sounds/
  * @param {string} before what goes before each path, seen from the kit's own folder ('' or 'local/')
  * A pack is a folder in one of those. Pictures that lie loose in one are a pack too.
  */
 export function readPacks(root, before = '') {
     const names = (dir) => (fs.existsSync(dir) ? fs.readdirSync(dir, { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name)) : []);
     const out = { format: 'worldkit-packs', version: 1 };
-    for (const kind of ['sprites', 'maps', 'combat-art']) {
+    for (const kind of ['sprites', 'maps', 'combat-art', 'backdrops']) {
         const folders = ['', ...names(path.join(root, kind)).filter(e => e.isDirectory()).map(e => `/${e.name}`)];
         out[kind] = [];
         for (const f of folders) {

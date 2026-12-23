@@ -20,6 +20,7 @@ Worldkit-Content/
     spirit-effects/  beams, spells, barriers, sword cuts, petals and playing cards for the battle map (Bleach rules)
   maps/          battle map pictures: one folder is one pack; an optional ground.json says which tiles are what (none yet)
   combat-art/    cut-in pictures for fights: one folder is one pack (none yet)
+  backdrops/     wide pictures behind missions and activities: one folder is one pack
   loras/         (planned) picture styles: small .lora.json files with a link, because the files are too big for git
   animation/     (planned) movement data for making battle figures
   sounds/        sound packs: one folder with a map.json is one pack
@@ -141,6 +142,7 @@ WorldKit finds these by itself once somebody has the kit. There is nothing to sw
 | `maps/<pack>/` | `Old Bridge.map.webp` (6 by 8 tiles, 540 by 720), `Old Bridge.scene.webp`, and `ground.json`: `{ "old_bridge": [eight rows of six] }`, `f` forest, `m` mountain, `w` water, `#` wall, `.` open |
 | `sprites/<pack>/` | `Name.idle.webp`, `ready`, `attack`, `hurt`; `Name.effect.webp`, `shot`, `beam` |
 | `combat-art/<pack>/` | `Name.What.webp`, as WorldKit names combat art |
+| `backdrops/<pack>/` | `Name.back.webp`, a wide picture with no people in it |
 | `sounds/<pack>/` | audio files and a `map.json`; names such as `battle_fire` or `battle_victory` are used by the battle map |
 
 To give an ability an effect that is here under another name, write it in `sprites/names.json` (`{ "My spell": "Battle Fire" }`) instead of copying the picture. `local/sprites/names.json` does the same for yourself.

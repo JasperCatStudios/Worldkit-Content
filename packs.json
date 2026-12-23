@@ -169,6 +169,42 @@
  ],
  "maps": [],
  "combat-art": [],
+ "backdrops": [
+  {
+   "path": "backdrops/aot",
+   "files": [
+    "aot-forest.back.webp",
+    "aot-town.back.webp",
+    "giant-trees.back.webp"
+   ]
+  },
+  {
+   "path": "backdrops/blackclover",
+   "files": [
+    "bc-forest.back.webp",
+    "bc-sand.back.webp",
+    "bc-stone.back.webp"
+   ]
+  },
+  {
+   "path": "backdrops/bleach",
+   "files": [
+    "bleach-forest.back.webp",
+    "bleach-sand.back.webp",
+    "bleach-stone.back.webp",
+    "bleach-town.back.webp",
+    "rukongai-lanterns.back.webp"
+   ]
+  },
+  {
+   "path": "backdrops/fe3h",
+   "files": [
+    "fe-cave.back.webp",
+    "fe-forest.back.webp",
+    "fe-stone.back.webp"
+   ]
+  }
+ ],
  "sounds": [
   "sounds/activities",
   "sounds/common",
