@@ -3,6 +3,10 @@
   python worldkit.py FOLDER                     -> FOLDER/animated/<folder name> moving portrait.json
   python worldkit.py FOLDER --face Blush=love   use another picture for one face
 
+A folder with many characters (Felix-Happy.png, Dimitri-Sad.png) gives a file for each of them (group.py sorts them):
+  python worldkit.py FOLDER --who Felix Dimitri  only these
+  python worldkit.py FOLDER --all               make everyone again, also those whose pictures did not change
+
 portrait_maker.bat does the same on a page with buttons; what is chosen there is kept in portrait.json beside the pictures.
 Every picture is laid on the neutral one, so only the face changes (match.py). --whole NAME uses a picture as it is.
 
@@ -25,18 +29,10 @@ import numpy as np
 from PIL import Image
 
 import animate
+import group
 import match
 import mouth
-
-# WorldKit's six faces, and the names a picture for each may have, best first
-FACES = {
-    "Neutral": ["neutral"],
-    "Happy": ["joy", "happy", "amusement", "content"],
-    "Angry": ["anger", "angry", "annoyance"],
-    "Sad": ["sadness", "sad", "disappointment", "grief"],
-    "Surprised": ["surprise", "surprised", "realization"],
-    "Blush": ["embarrassment", "blush", "love"],
-}
+from group import FACES  # WorldKit's six faces, and the names a picture for each may have, best first
 
 
 def find(files, names):
@@ -69,8 +65,12 @@ def changed_box(images, base, pad=3, above=0):
     return [int(max(xs.min() - pad, 0)), int(max(ys.min() - pad, 0)), int(min(xs.max() + 1 + pad, w)), int(min(ys.max() + 1 + pad, h))]
 
 
-def choices_of(folder):
-    """What was chosen on the check page (portrait.json beside the pictures)."""
+def choices_of(folder, who=None):
+    """What was chosen on the check page (portrait.json beside the pictures); `who` in a folder with many characters."""
+    if who:
+        cast = choices_of(folder).get("cast")
+        got = cast.get(who) if isinstance(cast, dict) else None
+        return got if isinstance(got, dict) else {}
     try:
         got = json.loads((folder / "portrait.json").read_text(encoding="utf-8"))
         return got if isinstance(got, dict) else {}
@@ -78,16 +78,23 @@ def choices_of(folder):
         return {}
 
 
-def make(folder, faces=None, talk=None, quiet=(), whole=(), size=1024, quality=88, out=None, match_neutral=None):
-    """Makes the file. Returns { file, kb, faces: { Happy: { picture, notes, blinks, talks, whole, warning } } }; ValueError in plain words."""
+def made(folder, who, one):
+    """Whether this character's file is there and newer than the pictures."""
+    out = Path(folder) / "animated" / f"{who} moving portrait.json"
+    return out.exists() and out.stat().st_mtime >= max(f.stat().st_mtime for f in one["files"])
+
+
+def make(folder, faces=None, talk=None, quiet=(), whole=(), size=1024, quality=88, out=None, match_neutral=None, who=None, one=None):
+    """Makes the file. Returns { file, kb, faces: { Happy: { picture, notes, blinks, talks, whole, warning } } }; ValueError in plain words.
+    `who` and `one` (from group.py): one character of a folder with many."""
     folder = Path(folder)
-    saved = choices_of(folder)
+    saved = choices_of(folder, who)
     talk = saved.get("talk", False) if talk is None else talk
     match_neutral = saved.get("match", True) if match_neutral is None else match_neutral
     quiet, whole = set(quiet) | set(saved.get("quiet", [])), set(whole) | set(saved.get("whole", []))
-    files = sorted(folder.glob("*.png"))
-    chosen = {}
-    for face, names in FACES.items():
+    files = one["files"] if one else sorted(folder.glob("*.png"))
+    chosen = dict(one["faces"]) if one else {}
+    for face, names in ({} if one else FACES).items():
         f = find(files, names)
         if f:
             chosen[face] = f
@@ -206,7 +213,7 @@ def make(folder, faces=None, talk=None, quiet=(), whole=(), size=1024, quality=8
     r = lambda v: [round(float(n), 1) for n in v]
     rig = {"width": small[0], "height": small[1], "head": r(head), "faces": rig_faces,
            "motion": {"still": round(float(still), 1), "chest": r([x, chin + h * 0.75, h * 0.5]), "neck": r([x, chin - h * 0.05, chin + h * 0.4])}}
-    out = Path(out) if out else folder / "animated" / f"{(folder.parent if folder.name.lower() == 'expressions' else folder).name} moving portrait.json"
+    out = Path(out) if out else folder / "animated" / f"{who or (folder.parent if folder.name.lower() == 'expressions' else folder).name} moving portrait.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     if sheet:
         # each talking face three times, so a wrong mouth is seen at a glance
@@ -217,10 +224,50 @@ def make(folder, faces=None, talk=None, quiet=(), whole=(), size=1024, quality=8
             for k, m in enumerate([full, *pair]):
                 cut = Image.fromarray(m).crop((round(mx - half), round(my - half), round(mx + half), round(my + half))).resize((300, 300), Image.LANCZOS)
                 rows.paste(cut, (k * 300, n * 300), cut)
-        rows.save(out.parent / "mouths.png")
+        rows.save(out.parent / (f"{who} mouths.png" if who else "mouths.png"))
     out.write_text(json.dumps({"format": "worldkit-moving-portrait-2", "rig": rig, "img": img}))
     return {"file": str(out), "kb": out.stat().st_size // 1024, "talk": bool(talk), "match": bool(match_neutral), "faces": report,
             "missing": [n for n in FACES if n not in chosen], "eyeModel": animate.MODEL.exists()}
+
+
+def tell(done):
+    for face, f in done["faces"].items():
+        print(f"  {face}: {f['picture']}.png" + (f" ({', '.join(f['notes'])})" if f["notes"] else "") + ("" if f["blinks"] else " - no blink; see fix_eyes.bat"))
+        if f["warning"]:
+            print(f"    look at this one: {f['warning']}")
+    print(f"{done['file']}: {len(done['faces'])} faces, {done['kb']} KB", flush=True)
+
+
+def make_cast(a, cast, left):
+    """Everybody in the folder, one after the other. One that goes wrong does not stop the rest."""
+    if a.out or a.face:
+        sys.exit("--out and --face are for the folder of one character. Choose pictures on the page of portrait_maker.bat instead.")
+    names = {n.lower(): n for n in cast}
+    unknown = [w for w in a.who if w.lower() not in names]
+    if unknown:
+        sys.exit(f"Not in this folder: {', '.join(unknown)}. There is: {', '.join(cast)}")
+    todo = [names[w.lower()] for w in a.who] or list(cast)
+    wrong, look, same = [], [], 0
+    for n, who in enumerate(todo, 1):
+        if not a.all and not a.who and made(a.folder, who, cast[who]):
+            same += 1
+            continue
+        print(f"\n{who} ({n} of {len(todo)})", flush=True)
+        for note in cast[who]["notes"]:
+            print(f"  {note}")
+        try:
+            done = make(a.folder, None, a.talk, a.quiet, a.whole, a.size, a.quality, None, False if a.no_match else None, who, cast[who])
+            tell(done)
+            look += [f"{who}: {', '.join(f for f, v in done['faces'].items() if v['warning'])}"] if any(v["warning"] for v in done["faces"].values()) else []
+        except Exception as err:
+            wrong.append(f"{who}: {err}")
+            print(f"  did not work: {err}", flush=True)
+    print(f"\nFinished: {len(todo) - same - len(wrong)} made, {same} already there, {len(wrong)} did not work.")
+    for title, rows in (("Did not work", wrong), ("Worth a look", look), ("Pictures that were not used", [f"{name}: {why}" for name, why in left])):
+        if rows:
+            print(f"\n{title}:\n  " + "\n  ".join(rows))
+    if wrong:
+        sys.exit(1)
 
 
 def main():
@@ -234,16 +281,17 @@ def main():
     p.add_argument("--size", type=int, default=1024, help="longest side of the pictures (default 1024)")
     p.add_argument("--quality", type=int, default=88)
     p.add_argument("--out", type=Path)
+    p.add_argument("--who", nargs="+", default=[], metavar="NAME", help="in a folder with many characters: only these")
+    p.add_argument("--all", action="store_true", help="in a folder with many characters: also make again what is already there")
     a = p.parse_args()
+    many = group.many(a.folder)
+    if many:
+        return make_cast(a, *many)
     try:
         done = make(a.folder, dict(i.partition("=")[::2] for i in a.face), a.talk, a.quiet, a.whole, a.size, a.quality, a.out, False if a.no_match else None)
     except ValueError as err:
         sys.exit(str(err))
-    for face, f in done["faces"].items():
-        print(f"  {face}: {f['picture']}.png" + (f" ({', '.join(f['notes'])})" if f["notes"] else "") + ("" if f["blinks"] else " - no blink; see fix_eyes.bat"))
-        if f["warning"]:
-            print(f"    look at this one: {f['warning']}")
-    print(f"{done['file']}: {len(done['faces'])} faces, {done['kb']} KB")
+    tell(done)
 
 
 if __name__ == "__main__":

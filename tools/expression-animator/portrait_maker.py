@@ -2,11 +2,14 @@
 
   python portrait_maker.py FOLDER
 
+The folder may hold one character or many (Felix-Happy.png, Dimitri-Sad.png): then the page has a list of them.
+
 The page is served by this program on this computer only, and everything stays in FOLDER. Choices are kept in FOLDER/portrait.json.
 """
 import argparse, http.server, json, os, secrets, subprocess, sys, threading, webbrowser
 from pathlib import Path
 
+import group
 import worldkit
 
 HERE = Path(__file__).parent
@@ -18,36 +21,55 @@ class Maker:
         self.lock = threading.Lock()
         self.eyes = None
 
-    def choices(self):
-        return {"talk": True, "match": True, "quiet": [], "whole": [], "faces": {}, **worldkit.choices_of(self.folder)}
+    def cast(self):
+        """Read afresh each time, so pictures may be added while the page is open."""
+        return group.many(self.folder) or ({}, [])
 
-    def save(self, new):
+    def list(self):
+        cast, left = self.cast()
+        return {"cast": [{"name": n, "faces": list(one["faces"]), "notes": one["notes"], "made": worldkit.made(self.folder, n, one)} for n, one in cast.items()],
+                "left": [{"file": f, "why": why} for f, why in left], "folder": str(self.folder)}
+
+    def choices(self, who=None):
+        return {"talk": True, "match": True, "quiet": [], "whole": [], "faces": {}, **worldkit.choices_of(self.folder, who)}
+
+    def save(self, new, who=None):
         """Only what the page may choose, and only pictures that are in the folder."""
         names = {f.stem for f in self.folder.glob("*.png")}
         listed = lambda v: sorted({n for n in v if n in names}) if isinstance(v, list) else []
         faces = new.get("faces") if isinstance(new.get("faces"), dict) else {}
         keep = {"talk": bool(new.get("talk")), "match": bool(new.get("match")), "quiet": listed(new.get("quiet")), "whole": listed(new.get("whole")),
                 "faces": {k: v for k, v in faces.items() if k in worldkit.FACES and v in names}}
+        if who:
+            whole = worldkit.choices_of(self.folder)
+            keep = {**whole, "cast": {**(whole["cast"] if isinstance(whole.get("cast"), dict) else {}), who: keep}}
         (self.folder / "portrait.json").write_text(json.dumps(keep, indent=1), encoding="utf-8")
 
-    def make(self):
+    def make(self, who=None):
         with self.lock:
+            one = self.cast()[0].get(who) if who else None
+            if who and not one:
+                return {"error": f"The pictures of {who} are not in the folder any more."}
             try:
-                done = worldkit.make(self.folder, **({} if (self.folder / "portrait.json").exists() else {"talk": True}))
+                done = worldkit.make(self.folder, talk=self.choices(who)["talk"], who=who, one=one)
             except ValueError as err:
                 return {"error": str(err)}
             except Exception as err:  # a broken picture must not stop the page
                 return {"error": f"That did not work: {err}"}
-            return {"done": done, "choices": self.choices(), "pictures": sorted(f.stem for f in self.folder.glob("*.png")),
+            return {"done": done, "choices": self.choices(who), "pictures": sorted(f.stem for f in (one["files"] if one else self.folder.glob("*.png"))),
                     "pack": json.loads(Path(done["file"]).read_text())}
 
-    def fix_eyes(self):
+    def fix_eyes(self, who=None):
         """The window of fix_eyes.bat. Waits until it is closed."""
         if self.eyes and self.eyes.poll() is None:
             return {"error": "The window for the eyes is already open."}
-        self.eyes = subprocess.Popen([sys.executable, str(HERE / "animate.py"), str(self.folder), "--edit"])
+        one = self.cast()[0].get(who) if who else None
+        if who and not one:
+            return {"error": f"The pictures of {who} are not in the folder any more."}
+        only = ["--only", *(f.stem for f in one["files"])] if one else []
+        self.eyes = subprocess.Popen([sys.executable, str(HERE / "animate.py"), str(self.folder), "--edit", *only])
         self.eyes.wait()
-        return self.make()
+        return self.make(who)
 
 
 def serve(folder, port=0, show=True):
@@ -77,15 +99,22 @@ def serve(folder, port=0, show=True):
                 sent = json.loads(self.rfile.read(min(int(self.headers.get("Content-Length") or 0), 100000)) or "{}")
             except ValueError:
                 return self.answer({"error": "That could not be read."}, code=400)
-            if what == "save" and isinstance(sent, dict):
-                maker.save(sent)
-                return self.answer(maker.make())
+            sent = sent if isinstance(sent, dict) else {}
+            who = str(sent["who"]) if sent.get("who") else None
+            if what == "list":
+                return self.answer(maker.list())
+            if what == "save":
+                if who and who not in maker.cast()[0]:
+                    return self.answer({"error": f"The pictures of {who} are not in the folder any more."})
+                maker.save(sent, who)
+                return self.answer(maker.make(who))
             if what == "make":
-                return self.answer(maker.make())
+                return self.answer(maker.make(who))
             if what == "eyes":
-                return self.answer(maker.fix_eyes())
+                return self.answer(maker.fix_eyes(who))
             if what == "folder":
                 if hasattr(os, "startfile"):
+                    (maker.folder / "animated").mkdir(exist_ok=True)
                     os.startfile(maker.folder / "animated")
                 return self.answer({})
             if what == "stop":

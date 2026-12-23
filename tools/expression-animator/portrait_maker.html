@@ -16,16 +16,29 @@ select,button{font:inherit;color:inherit;background:#2a2e34;border:1px solid #6d
 button:disabled{opacity:.5;cursor:default}:focus-visible{outline:2px solid #d8b76a;outline-offset:2px}
 #say{min-height:26px}#say.bad{color:#ff9c8c}.busy .grid{opacity:.45}
 details{margin-top:18px}summary{cursor:pointer;min-height:32px}code{background:#2a2e34;padding:1px 6px;border-radius:5px;overflow-wrap:anywhere}
+.cast{display:flex;flex-wrap:wrap;gap:8px;max-height:300px;overflow:auto;padding:4px}.cast button{display:flex;gap:8px;align-items:center}.cast button::before{content:"";width:10px;height:10px;border-radius:50%;border:2px solid #8d8574;flex:none}
+.cast .made::before{background:#7fb98a;border-color:#7fb98a}.cast .look::before{background:#d8a24a;border-color:#d8a24a}.cast .wrong::before{background:#e0776d;border-color:#e0776d}.cast [aria-current=true]{background:#6d5a35;border-color:#d8b76a}
+.key span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 6px 0 14px;background:var(--c);border:2px solid var(--c)}.key span:first-child::before{margin-left:0;background:none}
+#many input[type=search]{font:inherit;color:inherit;background:#2a2e34;border:1px solid #6d6350;border-radius:8px;padding:7px 12px;min-height:38px;min-width:0;width:220px;max-width:100%}h2{font:600 21px Georgia,serif;margin:18px 0 4px}
 </style></head><body><main>
 <h1>Portrait maker</h1>
 <p class="dim">Every face blinks and talks here as it will in WorldKit. Change what looks wrong; the file is made again each time.</p>
-<p id="say" role="status">Making the portrait. The first time takes about half a minute.</p>
+<section id="many" hidden>
+<p id="count"></p>
+<div class="bar"><button id="all" class="main">Make everyone</button><button id="stop" hidden>Stop after this one</button><input id="seek" type="search" placeholder="Find a character" aria-label="Find a character"><label><input type="checkbox" id="redo"> Also make the ready ones again</label></div>
+<div class="cast" id="cast"></div>
+<p class="dim key"><span style="--c:#8d8574">not made yet</span><span style="--c:#7fb98a">ready</span><span style="--c:#d8a24a">ready, worth a look</span><span style="--c:#e0776d">did not work</span></p>
+<details id="leftbox"><summary id="leftsay"></summary><div id="left"></div></details>
+<h2 id="who"></h2><p class="dim" id="read"></p>
+</section>
+<p id="say" role="status">Reading the folder.</p>
 <div class="bar" id="bar" hidden>
 <label><input type="checkbox" id="talk"> The mouth moves when they speak</label>
 <label><input type="checkbox" id="match"> Lay every picture on neutral, so only the face changes</label>
 <button id="eyes">Fix the eyes by hand</button><button id="again">Read the pictures again</button><button id="folder" class="main">Open the folder with the file</button>
 </div>
 <div class="grid" id="grid"></div>
+<details><summary>A folder with many characters</summary><p>Name the pictures <code>character-expression.png</code>, like <code>Felix-Happy.png</code>. The last word is the expression, the rest is the character. Everyone needs a neutral picture. The others are happy, angry, sad, surprised and blush (or joy, anger, sadness, surprise, embarrassment).</p></details>
 <details><summary>What to do when a face looks wrong</summary>
 <p><b>The mouth looks odd:</b> untick "Mouth moves" on that face. The others still talk.</p>
 <p><b>The eyes close in the wrong place:</b> Fix the eyes by hand. A window opens: click the face to zoom, press C to clear, then click the left corner, right corner, top lid and bottom lid of each eye. Right arrow goes to the next picture. Close the window when you are finished.</p>
@@ -35,18 +48,46 @@ details{margin-top:18px}summary{cursor:pointer;min-height:32px}code{background:#
 <details><summary>Put it in WorldKit</summary><p>Open the character's profile, Gallery tab, "Add a moving portrait", and choose the file:</p><p><code id="file"></code></p></details>
 </main><script>
 const $ = (id) => document.getElementById(id), base = location.pathname;
-let now = null, faces = [];
+let now = null, faces = [], cast = [], who = '', stop = false, running = false; const state = {}, why = {};
 const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text !== undefined) n.textContent = text; return n; };
 const picture = (src) => new Promise((done, fail) => { const i = new Image(); i.onload = () => done(i); i.onerror = () => fail(Error('a picture could not be read')); i.src = src; });
 function say(text, bad) { $('say').textContent = text; $('say').className = bad ? 'bad' : ''; }
 async function ask(what, body = {}, words = 'Making it again…') {
     document.body.classList.add('busy'); document.querySelectorAll('button,input,select').forEach(n => { n.disabled = true; }); say(words);
     try {
-        const got = await (await fetch(base + what, { method: 'POST', body: JSON.stringify(body) })).json();
-        if (got.error) say(got.error, true); else if (got.pack) { now = got; await show(); }
+        const got = await (await fetch(base + what, { method: 'POST', body: JSON.stringify(who ? { ...body, who } : body) })).json();
+        if (got.error) { say(got.error, true); if (who) mark(who, 'wrong', got.error); } else if (got.pack) { now = got; await show(); if (who) mark(who, Object.values(got.done.faces).some(f => f.warning) ? 'look' : 'made'); }
     } catch (err) { say(err instanceof TypeError ? 'The maker is no longer running. Drag the folder onto portrait_maker.bat again.' : String(err.message || err), true); }
     document.body.classList.remove('busy'); document.querySelectorAll('button,input,select').forEach(n => { n.disabled = n.dataset.off === '1'; });
 }
+const post = async (what, body = {}) => (await fetch(base + what, { method: 'POST', body: JSON.stringify(body) })).json();
+function mark(name, how, text = '') { state[name] = how; why[name] = text; list(); }
+function list() {
+    const find = $('seek').value.trim().toLowerCase(), ready = cast.filter(c => ['made', 'look'].includes(state[c.name])).length;
+    $('count').textContent = `${cast.length} characters in this folder, ${ready} ready. Choose one to see and mend them.`; $('all').disabled = running; $('stop').hidden = !running;
+    $('cast').replaceChildren(...cast.filter(c => c.name.toLowerCase().includes(find)).map(c => { const b = el('button', state[c.name] || '', c.name); b.title = why[c.name] || `${c.faces.length} of 6 faces`; b.disabled = running; if (c.name === who) b.setAttribute('aria-current', 'true'); b.setAttribute('aria-label', `${c.name}, ${{ made: 'ready', look: 'ready, worth a look', wrong: 'did not work' }[state[c.name]] || 'not made yet'}`); b.onclick = () => open(c.name); return b; }));
+}
+async function open(name) {
+    who = name; now = null; faces = []; $('grid').replaceChildren(); $('bar').hidden = true; $('who').textContent = name; $('read').textContent = (cast.find(c => c.name === name)?.notes || []).join('. '); list();
+    await ask('make', {}, `Making ${name}. This takes a few seconds.`); list();
+}
+async function everyone() {
+    const todo = cast.filter(c => $('redo').checked || !['made', 'look'].includes(state[c.name])).map(c => c.name); if (!todo.length) return say('Everyone is ready. Tick "Also make the ready ones again" to make them all again.');
+    running = true; stop = false; document.body.classList.add('busy'); document.querySelectorAll('#bar button,#bar input,#grid input,#grid select').forEach(n => { n.disabled = true; }); list(); const began = Date.now(); let n = 0, bad = 0, lost = false;
+    for (const name of todo) {
+        if (stop) break; const left = n ? Math.ceil((Date.now() - began) / n * (todo.length - n) / 60000) : 0; say(`Making ${name}: ${n + 1} of ${todo.length}${left ? `, about ${left} more minute${left > 1 ? 's' : ''}` : ''}.`);
+        try { const got = await post('make', { who: name }); if (got.error) { bad++; mark(name, 'wrong', got.error); } else mark(name, Object.values(got.done.faces).some(f => f.warning) ? 'look' : 'made'); } catch { lost = true; break; } n++;
+    }
+    running = false; document.body.classList.remove('busy'); document.querySelectorAll('#bar button,#bar input,#grid input,#grid select').forEach(x => { x.disabled = x.dataset.off === '1'; }); list();
+    if (lost) say('The maker is no longer running. Drag the folder onto portrait_maker.bat again.', true); else say(`${stop && n < todo.length ? 'Stopped' : 'Finished'}: ${n - bad} made${bad ? `, ${bad} did not work (red; point at them to see why)` : ''}. The files are in the folder "animated".`, bad > 0);
+}
+async function begin() {
+    let got; try { got = await post('list'); } catch { return say('The maker is no longer running. Drag the folder onto portrait_maker.bat again.', true); }
+    if (!got.cast.length) return ask('make', {}, 'Making the portrait. The first time takes about half a minute.');
+    cast = got.cast; for (const c of cast) state[c.name] = c.made ? 'made' : ''; $('many').hidden = false; $('leftbox').hidden = !got.left.length; $('leftsay').textContent = `${got.left.length} pictures are not used`; $('left').replaceChildren(...got.left.map(l => { const p = el('p'); p.append(el('code', '', l.file), ` ${l.why}`); return p; }));
+    list(); say('Make everyone at once, or choose a character.');
+}
+$('seek').oninput = list; $('all').onclick = everyone; $('stop').onclick = () => { stop = true; $('stop').hidden = true; };
 const send = () => ask('save', now.choices);
 function flip(list, name, on) { const s = new Set(now.choices[list]); if (on) s.add(name); else s.delete(name); now.choices[list] = [...s]; send(); }
 function tick(text, on, off, change) { const l = el('label'), i = el('input'); i.type = 'checkbox'; i.checked = on; i.disabled = off; if (off) i.dataset.off = '1'; i.onchange = () => change(i.checked); l.append(i, text); return l; }
@@ -83,5 +124,5 @@ function draw(time) {
 }
 $('talk').onchange = () => { now.choices.talk = $('talk').checked; send(); }; $('match').onchange = () => { now.choices.match = $('match').checked; send(); };
 $('eyes').onclick = () => ask('eyes', {}, 'Mark the eyes in the window that opened, then close it.'); $('again').onclick = () => ask('make'); $('folder').onclick = () => fetch(base + 'folder', { method: 'POST', body: '{}' });
-ask('make', {}, 'Making the portrait. The first time takes about half a minute.'); requestAnimationFrame(draw);
+begin(); requestAnimationFrame(draw);
 </script></body></html>

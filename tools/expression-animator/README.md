@@ -26,6 +26,15 @@ Drag the folder onto `portrait_maker.bat`. A page opens in your browser where ev
 `animated/<name> moving portrait.json`, for the Tea Time and Share a Meal screens. Add it on the character's profile, Gallery tab,
 "Add a moving portrait". The page runs on your own computer only.
 
+**Many characters in one folder.** Name the pictures `character-expression.png` (`Felix-Happy.png`, `TS-Dimitri-Sad.png`) and drag the
+whole folder onto `portrait_maker.bat`. The page lists everybody. **Make everyone** makes a file for each of them, about ten seconds a
+character; the next time it only makes those with new or changed pictures. Click a name to see and mend that character. Nothing is moved or renamed.
+- The last word is the expression, the rest is the character, so names may have hyphens. Everybody needs a `neutral`.
+- The others are `happy`, `angry`, `sad`, `surprised`, `blush`, or `joy`, `anger`, `sadness`, `surprise`, `embarrassment`. Small spelling
+  mistakes are understood (`Haooy`), and the page says so.
+- Pictures that could not be used are listed with the reason.
+- Without the page: drag the folder onto `worldkit_talking.bat`. To only see who is in it: `python group.py "folder"`.
+
 On the page you can:
 - keep a mouth still, or choose another picture for a face,
 - fix the eyes by hand,
