@@ -543,7 +543,11 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Fists",
+       "prof": "hakuda",
+       "power": 0
+      },
       "status": null,
       "abilities": [
        "kaido_soten",
@@ -553,7 +557,33 @@
        "combat_instinct"
       ],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Fists",
+         "kind": "hakuda",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -1001,13 +1031,43 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Fists",
+       "prof": "hakuda",
+       "power": 0
+      },
       "status": null,
       "abilities": [
        "combat_instinct"
       ],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Fists",
+         "kind": "hakuda",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -1079,11 +1139,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Fists",
+       "prof": "hakuda",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Fists",
+         "kind": "hakuda",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -1155,11 +1245,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Fists",
+       "prof": "hakuda",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Fists",
+         "kind": "hakuda",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -1231,14 +1351,44 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Fists",
+       "prof": "hakuda",
+       "power": 0
+      },
       "status": null,
       "abilities": [
        "combat_instinct",
        "iron_fist"
       ],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Fists",
+         "kind": "hakuda",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -1310,11 +1460,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Fists",
+       "prof": "hakuda",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Fists",
+         "kind": "hakuda",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -1386,11 +1566,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Fists",
+       "prof": "hakuda",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Fists",
+         "kind": "hakuda",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -1462,13 +1672,43 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Fists",
+       "prof": "hakuda",
+       "power": 0
+      },
       "status": null,
       "abilities": [
        "combat_instinct"
       ],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Fists",
+         "kind": "hakuda",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -1540,14 +1780,44 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Fists",
+       "prof": "hakuda",
+       "power": 0
+      },
       "status": null,
       "abilities": [
        "combat_instinct",
        "iron_fist"
       ],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Fists",
+         "kind": "hakuda",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -1714,14 +1984,44 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Fists",
+       "prof": "hakuda",
+       "power": 0
+      },
       "status": null,
       "abilities": [
        "mod_kick",
        "mod_reflex"
       ],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Fists",
+         "kind": "hakuda",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -1780,14 +2080,44 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Fists",
+       "prof": "hakuda",
+       "power": 0
+      },
       "status": null,
       "abilities": [
        "mod_kick",
        "mod_reflex"
       ],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Fists",
+         "kind": "hakuda",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -1846,13 +2176,43 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Fists",
+       "prof": "hakuda",
+       "power": 0
+      },
       "status": null,
       "abilities": [
        "mod_kick"
       ],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Fists",
+         "kind": "hakuda",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -1911,14 +2271,44 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Fists",
+       "prof": "hakuda",
+       "power": 0
+      },
       "status": null,
       "abilities": [
        "mod_kick",
        "mod_reflex"
       ],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Fists",
+         "kind": "hakuda",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -4525,7 +4915,11 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Fists",
+       "prof": "hakuda",
+       "power": 0
+      },
       "status": null,
       "abilities": [
        "iron_fist",
@@ -4533,7 +4927,49 @@
        "hado_sokatsui"
       ],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Fists",
+         "kind": "hakuda",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        },
+        {
+         "id": "g2",
+         "name": "Kidō",
+         "kind": "kido_art",
+         "tier": "low",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": "g2"
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -4965,14 +5401,60 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Zanpakutō",
+       "prof": "zanjutsu",
+       "power": 0
+      },
       "status": null,
       "abilities": [
        "hado_byakurai",
        "bakudo_sai"
       ],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Zanpakutō",
+         "kind": "zanpakuto",
+         "tier": "sealed",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        },
+        {
+         "id": "g2",
+         "name": "Kidō",
+         "kind": "kido_art",
+         "tier": "low",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": "g2"
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -5046,7 +5528,33 @@
        "bakudo_sai"
       ],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Kidō",
+         "kind": "kido_art",
+         "tier": "low",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": null,
+        "off": null,
+        "focus": "g1"
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -10467,13 +10975,43 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Zanpakutō",
+       "prof": "zanjutsu",
+       "power": 0
+      },
       "status": null,
       "abilities": [
        "cero_debil"
       ],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Zanpakutō",
+         "kind": "zanpakuto",
+         "tier": "sealed",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -10549,13 +11087,43 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Zanpakutō",
+       "prof": "zanjutsu",
+       "power": 0
+      },
       "status": null,
       "abilities": [
        "hierro_hardening"
       ],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Zanpakutō",
+         "kind": "zanpakuto",
+         "tier": "sealed",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -10627,7 +11195,11 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Zanpakutō",
+       "prof": "zanjutsu",
+       "power": 0
+      },
       "status": null,
       "abilities": [
        "kaido",
@@ -10635,7 +11207,49 @@
        "bakudo_sai"
       ],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Zanpakutō",
+         "kind": "zanpakuto",
+         "tier": "sealed",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        },
+        {
+         "id": "g2",
+         "name": "Kidō",
+         "kind": "kido_art",
+         "tier": "low",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": "g2"
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -11061,11 +11675,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Fists",
+       "prof": "hakuda",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Fists",
+         "kind": "hakuda",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -11731,13 +12375,43 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Fists",
+       "prof": "hakuda",
+       "power": 0
+      },
       "status": null,
       "abilities": [
        "hierro"
       ],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Fists",
+         "kind": "hakuda",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -12040,13 +12714,43 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Zanpakutō",
+       "prof": "zanjutsu",
+       "power": 0
+      },
       "status": null,
       "abilities": [
        "cero_debil"
       ],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Zanpakutō",
+         "kind": "zanpakuto",
+         "tier": "sealed",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],

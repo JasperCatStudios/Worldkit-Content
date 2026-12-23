@@ -3162,11 +3162,41 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Sword",
+        "prof": "sword",
+        "power": 0
+       },
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Sword",
+          "kind": "sword",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -3269,11 +3299,41 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Axe",
+        "prof": "axe",
+        "power": 0
+       },
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Axe",
+          "kind": "axe",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -3372,7 +3432,33 @@
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Tome",
+          "kind": "tome",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -3467,11 +3553,41 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Lance",
+        "prof": "lance",
+        "power": 0
+       },
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Lance",
+          "kind": "lance",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -3570,7 +3686,33 @@
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Staff",
+          "kind": "staff",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -3665,11 +3807,41 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Axe",
+        "prof": "axe",
+        "power": 0
+       },
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Axe",
+          "kind": "axe",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -3768,11 +3940,41 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Bow",
+        "prof": "bow",
+        "power": 0
+       },
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Bow",
+          "kind": "bow",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -3871,7 +4073,33 @@
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Tome",
+          "kind": "tome",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -3966,11 +4194,41 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Sword",
+        "prof": "sword",
+        "power": 0
+       },
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Sword",
+          "kind": "sword",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -4073,11 +4331,41 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Lance",
+        "prof": "lance",
+        "power": 0
+       },
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Lance",
+          "kind": "lance",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -4172,11 +4460,41 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Axe",
+        "prof": "axe",
+        "power": 0
+       },
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Axe",
+          "kind": "axe",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -4271,11 +4589,41 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Sword",
+        "prof": "sword",
+        "power": 0
+       },
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Sword",
+          "kind": "sword",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -4370,11 +4718,41 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Bow",
+        "prof": "bow",
+        "power": 0
+       },
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Bow",
+          "kind": "bow",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -4469,11 +4847,41 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Lance",
+        "prof": "lance",
+        "power": 0
+       },
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Lance",
+          "kind": "lance",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -4576,7 +4984,33 @@
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Staff",
+          "kind": "staff",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -4679,7 +5113,33 @@
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Tome",
+          "kind": "tome",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -4774,11 +5234,41 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Lance",
+        "prof": "lance",
+        "power": 0
+       },
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Lance",
+          "kind": "lance",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -4877,11 +5367,41 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Bow",
+        "prof": "bow",
+        "power": 0
+       },
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Bow",
+          "kind": "bow",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -4976,11 +5496,41 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Lance",
+        "prof": "lance",
+        "power": 0
+       },
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Lance",
+          "kind": "lance",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -5075,11 +5625,41 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Gauntlets",
+        "prof": "brawling",
+        "power": 0
+       },
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Gauntlets",
+          "kind": "gauntlets",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -5174,11 +5754,41 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Bow",
+        "prof": "bow",
+        "power": 0
+       },
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Bow",
+          "kind": "bow",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -5277,7 +5887,33 @@
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Tome",
+          "kind": "tome",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -5376,7 +6012,33 @@
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Staff",
+          "kind": "staff",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -5471,11 +6133,41 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Axe",
+        "prof": "axe",
+        "power": 0
+       },
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Axe",
+          "kind": "axe",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -5570,11 +6262,41 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Lance",
+        "prof": "lance",
+        "power": 0
+       },
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Lance",
+          "kind": "lance",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -5669,11 +6391,41 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Sword",
+        "prof": "sword",
+        "power": 0
+       },
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Sword",
+          "kind": "sword",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -5772,13 +6524,43 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Gauntlets",
+        "prof": "brawling",
+        "power": 0
+       },
        "status": null,
        "abilities": [
         "crest_chevalier"
        ],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Gauntlets",
+          "kind": "gauntlets",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -5877,7 +6659,33 @@
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Tome",
+          "kind": "tome",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -5971,7 +6779,33 @@
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Tome",
+          "kind": "tome",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -6074,11 +6908,41 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Sword",
+        "prof": "sword",
+        "power": 0
+       },
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Sword",
+          "kind": "sword",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -6173,11 +7037,41 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Lance",
+        "prof": "lance",
+        "power": 0
+       },
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Lance",
+          "kind": "lance",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -6276,7 +7170,33 @@
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Staff",
+          "kind": "staff",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -6375,11 +7295,41 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Lance",
+        "prof": "lance",
+        "power": 0
+       },
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Lance",
+          "kind": "lance",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -6482,7 +7432,33 @@
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Tome",
+          "kind": "tome",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -6581,7 +7557,33 @@
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Tome",
+          "kind": "tome",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -6680,7 +7682,33 @@
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Staff",
+          "kind": "staff",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -6779,11 +7807,41 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Sword",
+        "prof": "sword",
+        "power": 0
+       },
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Sword",
+          "kind": "sword",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -6878,11 +7936,41 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Bow",
+        "prof": "bow",
+        "power": 0
+       },
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Bow",
+          "kind": "bow",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -6972,11 +8060,41 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Axe",
+        "prof": "axe",
+        "power": 0
+       },
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Axe",
+          "kind": "axe",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -7071,11 +8189,41 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Axe",
+        "prof": "axe",
+        "power": 0
+       },
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Axe",
+          "kind": "axe",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -7174,11 +8322,41 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Axe",
+        "prof": "axe",
+        "power": 0
+       },
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Axe",
+          "kind": "axe",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -7281,11 +8459,41 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Lance",
+        "prof": "lance",
+        "power": 0
+       },
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Lance",
+          "kind": "lance",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -7380,11 +8588,41 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Lance",
+        "prof": "lance",
+        "power": 0
+       },
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Lance",
+          "kind": "lance",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -7483,7 +8721,33 @@
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Tome",
+          "kind": "tome",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -7582,7 +8846,33 @@
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Tome",
+          "kind": "tome",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -7681,11 +8971,41 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Dagger",
+        "prof": "sword",
+        "power": 0
+       },
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Dagger",
+          "kind": "dagger",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -7784,7 +9104,33 @@
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Tome",
+          "kind": "tome",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": null,
+         "off": null,
+         "focus": "g1"
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -7883,11 +9229,41 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Sword",
+        "prof": "sword",
+        "power": 0
+       },
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Sword",
+          "kind": "sword",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],
@@ -7977,11 +9353,41 @@
        "growth": {},
        "unknown": {},
        "history": [],
-       "weapon": null,
+       "weapon": {
+        "name": "Silver Sword",
+        "prof": "sword",
+        "power": 0
+       },
        "status": null,
        "abilities": [],
        "xp": 0,
-       "level": null
+       "level": null,
+       "gear": {
+        "items": [
+         {
+          "id": "g1",
+          "name": "Silver Sword",
+          "kind": "sword",
+          "tier": "silver",
+          "pair": false,
+          "desc": "",
+          "special": "",
+          "partner": "",
+          "mutes": "",
+          "bonus": {
+           "power": 0,
+           "hit": 0,
+           "crit": 0
+          }
+         }
+        ],
+        "equipped": {
+         "main": "g1",
+         "off": null,
+         "focus": null
+        },
+        "belt": []
+       }
       }
      },
      "conditions": [],

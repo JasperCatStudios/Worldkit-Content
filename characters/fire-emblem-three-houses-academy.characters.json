@@ -47,15 +47,15 @@
         "xp": 0
        },
        "lance": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "axe": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "bow": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "brawling": {
@@ -63,11 +63,11 @@
         "xp": 0
        },
        "reason": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "faith": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "authority": {
@@ -75,15 +75,15 @@
         "xp": 0
        },
        "heavyArmor": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "riding": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "flying": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        }
       },
@@ -91,11 +91,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Sword",
+       "prof": "sword",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Sword",
+         "kind": "sword",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -151,7 +181,7 @@
         "xp": 0
        },
        "lance": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "axe": {
@@ -159,19 +189,19 @@
         "xp": 0
        },
        "bow": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "brawling": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "reason": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "faith": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "authority": {
@@ -183,11 +213,11 @@
         "xp": 0
        },
        "riding": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "flying": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        }
       },
@@ -195,11 +225,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Axe",
+       "prof": "axe",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Axe",
+         "kind": "axe",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -243,15 +303,15 @@
       },
       "profs": {
        "sword": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "lance": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "axe": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "bow": {
@@ -259,7 +319,7 @@
         "xp": 0
        },
        "brawling": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "reason": {
@@ -267,7 +327,7 @@
         "xp": 0
        },
        "faith": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "authority": {
@@ -275,15 +335,15 @@
         "xp": 0
        },
        "heavyArmor": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "riding": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "flying": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        }
       },
@@ -295,7 +355,33 @@
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Tome",
+         "kind": "tome",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": null,
+        "off": null,
+        "focus": "g1"
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -351,27 +437,27 @@
         "xp": 0
        },
        "bow": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "brawling": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "reason": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "faith": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "authority": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "heavyArmor": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "riding": {
@@ -379,7 +465,7 @@
         "xp": 0
        },
        "flying": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        }
       },
@@ -387,11 +473,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Lance",
+       "prof": "lance",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Lance",
+         "kind": "lance",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -435,23 +551,23 @@
       },
       "profs": {
        "sword": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "lance": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "axe": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "bow": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "brawling": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "reason": {
@@ -463,19 +579,19 @@
         "xp": 0
        },
        "authority": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "heavyArmor": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "riding": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "flying": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        }
       },
@@ -487,7 +603,33 @@
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Staff",
+         "kind": "staff",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": null,
+        "off": null,
+        "focus": "g1"
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -531,11 +673,11 @@
       },
       "profs": {
        "sword": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "lance": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "axe": {
@@ -543,7 +685,7 @@
         "xp": 0
        },
        "bow": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "brawling": {
@@ -551,27 +693,27 @@
         "xp": 0
        },
        "reason": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "faith": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "authority": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "heavyArmor": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "riding": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "flying": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        }
       },
@@ -579,11 +721,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Axe",
+       "prof": "axe",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Axe",
+         "kind": "axe",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -631,7 +803,7 @@
       },
       "profs": {
        "sword": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "lance": {
@@ -639,7 +811,7 @@
         "xp": 0
        },
        "axe": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "bow": {
@@ -647,31 +819,31 @@
         "xp": 0
        },
        "brawling": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "reason": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "faith": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "authority": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "heavyArmor": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "riding": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "flying": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        }
       },
@@ -679,11 +851,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Bow",
+       "prof": "bow",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Bow",
+         "kind": "bow",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -731,19 +933,19 @@
         "xp": 0
        },
        "lance": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "axe": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "bow": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "brawling": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "reason": {
@@ -751,23 +953,23 @@
         "xp": 0
        },
        "faith": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "authority": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "heavyArmor": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "riding": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "flying": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        }
       },
@@ -779,7 +981,33 @@
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Tome",
+         "kind": "tome",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": null,
+        "off": null,
+        "focus": "g1"
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -827,7 +1055,7 @@
         "xp": 0
        },
        "lance": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "axe": {
@@ -839,27 +1067,27 @@
         "xp": 0
        },
        "brawling": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "reason": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "faith": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "authority": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "heavyArmor": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "riding": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "flying": {
@@ -871,11 +1099,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Sword",
+       "prof": "sword",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Sword",
+         "kind": "sword",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -935,23 +1193,23 @@
         "xp": 0
        },
        "axe": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "bow": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "brawling": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "reason": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "faith": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "authority": {
@@ -959,7 +1217,7 @@
         "xp": 0
        },
        "heavyArmor": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "riding": {
@@ -967,7 +1225,7 @@
         "xp": 0
        },
        "flying": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        }
       },
@@ -975,11 +1233,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Lance",
+       "prof": "lance",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Lance",
+         "kind": "lance",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -1023,7 +1311,7 @@
       },
       "profs": {
        "sword": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "lance": {
@@ -1035,7 +1323,7 @@
         "xp": 0
        },
        "bow": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "brawling": {
@@ -1043,15 +1331,15 @@
         "xp": 0
        },
        "reason": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "faith": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "authority": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "heavyArmor": {
@@ -1059,11 +1347,11 @@
         "xp": 0
        },
        "riding": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "flying": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        }
       },
@@ -1071,11 +1359,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Axe",
+       "prof": "axe",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Axe",
+         "kind": "axe",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -1123,11 +1441,11 @@
         "xp": 0
        },
        "lance": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "axe": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "bow": {
@@ -1139,27 +1457,27 @@
         "xp": 0
        },
        "reason": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "faith": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "authority": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "heavyArmor": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "riding": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "flying": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        }
       },
@@ -1167,11 +1485,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Sword",
+       "prof": "sword",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Sword",
+         "kind": "sword",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -1215,11 +1563,11 @@
       },
       "profs": {
        "sword": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "lance": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "axe": {
@@ -1231,31 +1579,31 @@
         "xp": 0
        },
        "brawling": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "reason": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "faith": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "authority": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "heavyArmor": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "riding": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "flying": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        }
       },
@@ -1263,11 +1611,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Bow",
+       "prof": "bow",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Bow",
+         "kind": "bow",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -1311,7 +1689,7 @@
       },
       "profs": {
        "sword": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "lance": {
@@ -1323,27 +1701,27 @@
         "xp": 0
        },
        "bow": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "brawling": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "reason": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "faith": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "authority": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "heavyArmor": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "riding": {
@@ -1351,7 +1729,7 @@
         "xp": 0
        },
        "flying": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        }
       },
@@ -1359,11 +1737,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Lance",
+       "prof": "lance",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Lance",
+         "kind": "lance",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -1411,23 +1819,23 @@
       },
       "profs": {
        "sword": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "lance": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "axe": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "bow": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "brawling": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "reason": {
@@ -1439,19 +1847,19 @@
         "xp": 0
        },
        "authority": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "heavyArmor": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "riding": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "flying": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        }
       },
@@ -1463,7 +1871,33 @@
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Staff",
+         "kind": "staff",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": null,
+        "off": null,
+        "focus": "g1"
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -1511,11 +1945,11 @@
       },
       "profs": {
        "sword": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "lance": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "axe": {
@@ -1523,11 +1957,11 @@
         "xp": 0
        },
        "bow": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "brawling": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "reason": {
@@ -1535,7 +1969,7 @@
         "xp": 0
        },
        "faith": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "authority": {
@@ -1543,15 +1977,15 @@
         "xp": 0
        },
        "heavyArmor": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "riding": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "flying": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        }
       },
@@ -1563,7 +1997,33 @@
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Tome",
+         "kind": "tome",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": null,
+        "off": null,
+        "focus": "g1"
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -1615,31 +2075,31 @@
         "xp": 0
        },
        "axe": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "bow": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "brawling": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "reason": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "faith": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "authority": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "heavyArmor": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "riding": {
@@ -1655,11 +2115,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Lance",
+       "prof": "lance",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Lance",
+         "kind": "lance",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -1711,11 +2201,11 @@
         "xp": 0
        },
        "lance": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "axe": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "bow": {
@@ -1723,15 +2213,15 @@
         "xp": 0
        },
        "brawling": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "reason": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "faith": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "authority": {
@@ -1739,7 +2229,7 @@
         "xp": 0
        },
        "heavyArmor": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "riding": {
@@ -1755,11 +2245,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Bow",
+       "prof": "bow",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Bow",
+         "kind": "bow",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -1803,7 +2323,7 @@
       },
       "profs": {
        "sword": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "lance": {
@@ -1811,15 +2331,15 @@
         "xp": 0
        },
        "axe": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "bow": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "brawling": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "reason": {
@@ -1827,15 +2347,15 @@
         "xp": 0
        },
        "faith": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "authority": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "heavyArmor": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "riding": {
@@ -1843,7 +2363,7 @@
         "xp": 0
        },
        "flying": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        }
       },
@@ -1851,11 +2371,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Lance",
+       "prof": "lance",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Lance",
+         "kind": "lance",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -1899,11 +2449,11 @@
       },
       "profs": {
        "sword": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "lance": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "axe": {
@@ -1911,7 +2461,7 @@
         "xp": 0
        },
        "bow": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "brawling": {
@@ -1919,15 +2469,15 @@
         "xp": 0
        },
        "reason": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "faith": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "authority": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "heavyArmor": {
@@ -1935,11 +2485,11 @@
         "xp": 0
        },
        "riding": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "flying": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        }
       },
@@ -1947,11 +2497,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Gauntlets",
+       "prof": "brawling",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Gauntlets",
+         "kind": "gauntlets",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -1999,11 +2579,11 @@
         "xp": 0
        },
        "lance": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "axe": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "bow": {
@@ -2011,15 +2591,15 @@
         "xp": 0
        },
        "brawling": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "reason": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "faith": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "authority": {
@@ -2027,15 +2607,15 @@
         "xp": 0
        },
        "heavyArmor": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "riding": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "flying": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        }
       },
@@ -2043,11 +2623,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Bow",
+       "prof": "bow",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Bow",
+         "kind": "bow",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -2091,23 +2701,23 @@
       },
       "profs": {
        "sword": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "lance": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "axe": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "bow": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "brawling": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "reason": {
@@ -2123,15 +2733,15 @@
         "xp": 0
        },
        "heavyArmor": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "riding": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "flying": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        }
       },
@@ -2143,7 +2753,33 @@
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Tome",
+         "kind": "tome",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": null,
+        "off": null,
+        "focus": "g1"
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -2191,23 +2827,23 @@
         "xp": 0
        },
        "lance": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "axe": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "bow": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "brawling": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "reason": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "faith": {
@@ -2215,19 +2851,19 @@
         "xp": 0
        },
        "authority": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "heavyArmor": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "riding": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "flying": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        }
       },
@@ -2239,7 +2875,33 @@
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Staff",
+         "kind": "staff",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": null,
+        "off": null,
+        "focus": "g1"
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -2283,7 +2945,7 @@
       },
       "profs": {
        "sword": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "lance": {
@@ -2295,35 +2957,35 @@
         "xp": 0
        },
        "bow": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "brawling": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "reason": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "faith": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "authority": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "heavyArmor": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "riding": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "flying": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        }
       },
@@ -2331,11 +2993,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Axe",
+       "prof": "axe",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Axe",
+         "kind": "axe",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -2379,7 +3071,7 @@
       },
       "profs": {
        "sword": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "lance": {
@@ -2387,7 +3079,7 @@
         "xp": 0
        },
        "axe": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "bow": {
@@ -2395,23 +3087,23 @@
         "xp": 0
        },
        "brawling": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "reason": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "faith": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "authority": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "heavyArmor": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "riding": {
@@ -2419,7 +3111,7 @@
         "xp": 0
        },
        "flying": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        }
       },
@@ -2427,11 +3119,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Lance",
+       "prof": "lance",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Lance",
+         "kind": "lance",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -2523,11 +3245,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Sword",
+       "prof": "sword",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Sword",
+         "kind": "sword",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -2623,13 +3375,43 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Gauntlets",
+       "prof": "brawling",
+       "power": 0
+      },
       "status": null,
       "abilities": [
        "crest_chevalier"
       ],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Gauntlets",
+         "kind": "gauntlets",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -2725,7 +3507,33 @@
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Tome",
+         "kind": "tome",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": null,
+        "off": null,
+        "focus": "g1"
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -2816,7 +3624,33 @@
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Tome",
+         "kind": "tome",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": null,
+        "off": null,
+        "focus": "g1"
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -2872,19 +3706,19 @@
         "xp": 0
        },
        "lance": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "axe": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "bow": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "brawling": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "reason": {
@@ -2900,15 +3734,15 @@
         "xp": 0
        },
        "heavyArmor": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "riding": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "flying": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        }
       },
@@ -2916,11 +3750,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Sword",
+       "prof": "sword",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Sword",
+         "kind": "sword",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -2976,19 +3840,19 @@
         "xp": 0
        },
        "bow": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "brawling": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "reason": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "faith": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "authority": {
@@ -2996,11 +3860,11 @@
         "xp": 0
        },
        "heavyArmor": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "riding": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "flying": {
@@ -3012,11 +3876,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Lance",
+       "prof": "lance",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Lance",
+         "kind": "lance",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -3060,7 +3954,7 @@
       },
       "profs": {
        "sword": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "lance": {
@@ -3068,19 +3962,19 @@
         "xp": 0
        },
        "axe": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "bow": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "brawling": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "reason": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "faith": {
@@ -3088,15 +3982,15 @@
         "xp": 0
        },
        "authority": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "heavyArmor": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "riding": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "flying": {
@@ -3112,7 +4006,33 @@
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Staff",
+         "kind": "staff",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": null,
+        "off": null,
+        "focus": "g1"
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -3168,23 +4088,23 @@
         "xp": 0
        },
        "axe": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "bow": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "brawling": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "reason": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "faith": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "authority": {
@@ -3192,7 +4112,7 @@
         "xp": 0
        },
        "heavyArmor": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "riding": {
@@ -3200,7 +4120,7 @@
         "xp": 0
        },
        "flying": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        }
       },
@@ -3208,11 +4128,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Lance",
+       "prof": "lance",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Lance",
+         "kind": "lance",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -3312,7 +4262,33 @@
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Tome",
+         "kind": "tome",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": null,
+        "off": null,
+        "focus": "g1"
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -3356,15 +4332,15 @@
       },
       "profs": {
        "sword": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "lance": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "axe": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "bow": {
@@ -3372,7 +4348,7 @@
         "xp": 0
        },
        "brawling": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "reason": {
@@ -3380,7 +4356,7 @@
         "xp": 0
        },
        "faith": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "authority": {
@@ -3388,7 +4364,7 @@
         "xp": 0
        },
        "heavyArmor": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "riding": {
@@ -3396,7 +4372,7 @@
         "xp": 0
        },
        "flying": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        }
       },
@@ -3408,7 +4384,33 @@
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Tome",
+         "kind": "tome",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": null,
+        "off": null,
+        "focus": "g1"
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -3456,23 +4458,23 @@
         "xp": 0
        },
        "lance": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "axe": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "bow": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "brawling": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "reason": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "faith": {
@@ -3480,15 +4482,15 @@
         "xp": 0
        },
        "authority": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "heavyArmor": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "riding": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "flying": {
@@ -3504,7 +4506,33 @@
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Staff",
+         "kind": "staff",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": null,
+        "off": null,
+        "focus": "g1"
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -3556,15 +4584,15 @@
         "xp": 0
        },
        "lance": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "axe": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "bow": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "brawling": {
@@ -3572,11 +4600,11 @@
         "xp": 0
        },
        "reason": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "faith": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "authority": {
@@ -3584,15 +4612,15 @@
         "xp": 0
        },
        "heavyArmor": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "riding": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "flying": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        }
       },
@@ -3600,11 +4628,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Sword",
+       "prof": "sword",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Sword",
+         "kind": "sword",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -3648,7 +4706,7 @@
       },
       "profs": {
        "sword": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "lance": {
@@ -3656,7 +4714,7 @@
         "xp": 0
        },
        "axe": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "bow": {
@@ -3664,15 +4722,15 @@
         "xp": 0
        },
        "brawling": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "reason": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "faith": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "authority": {
@@ -3680,15 +4738,15 @@
         "xp": 0
        },
        "heavyArmor": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "riding": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "flying": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        }
       },
@@ -3696,11 +4754,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Bow",
+       "prof": "bow",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Bow",
+         "kind": "bow",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -3739,11 +4827,11 @@
       },
       "profs": {
        "sword": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "lance": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "axe": {
@@ -3755,31 +4843,31 @@
         "xp": 0
        },
        "brawling": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "reason": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "faith": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "authority": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "heavyArmor": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "riding": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "flying": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        }
       },
@@ -3787,11 +4875,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Axe",
+       "prof": "axe",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Axe",
+         "kind": "axe",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -3835,11 +4953,11 @@
       },
       "profs": {
        "sword": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "lance": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "axe": {
@@ -3847,7 +4965,7 @@
         "xp": 0
        },
        "bow": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "brawling": {
@@ -3855,11 +4973,11 @@
         "xp": 0
        },
        "reason": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "faith": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "authority": {
@@ -3871,11 +4989,11 @@
         "xp": 0
        },
        "riding": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "flying": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        }
       },
@@ -3883,11 +5001,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Axe",
+       "prof": "axe",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Axe",
+         "kind": "axe",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -3935,7 +5083,7 @@
       },
       "profs": {
        "sword": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "lance": {
@@ -3947,19 +5095,19 @@
         "xp": 0
        },
        "bow": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "brawling": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "reason": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "faith": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        },
        "authority": {
@@ -3975,7 +5123,7 @@
         "xp": 0
        },
        "flying": {
-        "rank": "&nbsp;",
+        "rank": "E",
         "xp": 0
        }
       },
@@ -3983,11 +5131,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Axe",
+       "prof": "axe",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Axe",
+         "kind": "axe",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -4087,11 +5265,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Lance",
+       "prof": "lance",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Lance",
+         "kind": "lance",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -4183,11 +5391,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Lance",
+       "prof": "lance",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Lance",
+         "kind": "lance",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -4283,7 +5521,33 @@
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Tome",
+         "kind": "tome",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": null,
+        "off": null,
+        "focus": "g1"
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -4379,7 +5643,33 @@
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Tome",
+         "kind": "tome",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": null,
+        "off": null,
+        "focus": "g1"
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -4475,11 +5765,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Dagger",
+       "prof": "sword",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Dagger",
+         "kind": "dagger",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -4575,7 +5895,33 @@
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Tome",
+         "kind": "tome",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": null,
+        "off": null,
+        "focus": "g1"
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -4671,11 +6017,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Sword",
+       "prof": "sword",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Sword",
+         "kind": "sword",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],
@@ -4762,11 +6138,41 @@
       "growth": {},
       "unknown": {},
       "history": [],
-      "weapon": null,
+      "weapon": {
+       "name": "Iron Sword",
+       "prof": "sword",
+       "power": 0
+      },
       "status": null,
       "abilities": [],
       "xp": 0,
-      "level": null
+      "level": null,
+      "gear": {
+       "items": [
+        {
+         "id": "g1",
+         "name": "Iron Sword",
+         "kind": "sword",
+         "tier": "common",
+         "pair": false,
+         "desc": "",
+         "special": "",
+         "partner": "",
+         "mutes": "",
+         "bonus": {
+          "power": 0,
+          "hit": 0,
+          "crit": 0
+         }
+        }
+       ],
+       "equipped": {
+        "main": "g1",
+        "off": null,
+        "focus": null
+       },
+       "belt": []
+      }
      }
     },
     "conditions": [],

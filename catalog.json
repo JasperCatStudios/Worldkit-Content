@@ -21,21 +21,21 @@
       "name": "Bleach, Arrancar arc",
       "file": "worlds/bleach-arrancar-arc_system.json",
       "description": "109 characters with combat sheets, their family trees and circles, and the Bleach rules switched on. No portraits, no lorebook.",
-      "size": 319371
+      "size": 334173
     },
     {
       "type": "system",
       "name": "Bleach, Thousand-Year Blood War",
       "file": "worlds/bleach-blood-war-arc_system.json",
       "description": "111 characters with combat sheets, their family trees and circles, and the Bleach rules switched on. No portraits, no lorebook.",
-      "size": 325063
+      "size": 339252
     },
     {
       "type": "system",
       "name": "Bleach, Lost Agent arc",
       "file": "worlds/bleach-lost-agent-arc_system.json",
       "description": "83 characters with combat sheets, their family trees and circles, and the Bleach rules switched on. No portraits, no lorebook.",
-      "size": 244126
+      "size": 258315
     },
     {
       "type": "system",
@@ -49,35 +49,35 @@
       "name": "Fire Emblem: Three Houses, Academy phase",
       "file": "worlds/fire-emblem-three-houses-academy_system.json",
       "description": "49 characters with combat sheets, their family trees and circles, and the Fire Emblem rules switched on. No portraits, no lorebook.",
-      "size": 153014
+      "size": 179938
     },
     {
       "type": "system",
       "name": "Fire Emblem: Three Houses, War (Azure Moon)",
       "file": "worlds/fire-emblem-three-houses-war-azure-moon_system.json",
       "description": "49 characters with combat sheets, their family trees and circles as Azure Moon has them when the war phase begins, and the Fire Emblem rules switched on. No portraits, no lorebook.",
-      "size": 164407
+      "size": 192900
     },
     {
       "type": "system",
       "name": "Fire Emblem: Three Houses, War (Crimson Flower)",
       "file": "worlds/fire-emblem-three-houses-war-crimson-flower_system.json",
       "description": "49 characters with combat sheets, their family trees and circles as Crimson Flower has them when the war phase begins, and the Fire Emblem rules switched on. No portraits, no lorebook.",
-      "size": 161409
+      "size": 189902
     },
     {
       "type": "system",
       "name": "Fire Emblem: Three Houses, War (Silver Snow)",
       "file": "worlds/fire-emblem-three-houses-war-silver-snow_system.json",
       "description": "49 characters with combat sheets, their family trees and circles as Silver Snow has them when the war phase begins, and the Fire Emblem rules switched on. No portraits, no lorebook.",
-      "size": 162781
+      "size": 191274
     },
     {
       "type": "system",
       "name": "Fire Emblem: Three Houses, War (Verdant Wind)",
       "file": "worlds/fire-emblem-three-houses-war-verdant-wind_system.json",
       "description": "49 characters with combat sheets, their family trees and circles as Verdant Wind has them when the war phase begins, and the Fire Emblem rules switched on. No portraits, no lorebook.",
-      "size": 164840
+      "size": 193333
     },
     {
       "type": "characters",
@@ -91,35 +91,35 @@
       "name": "Bleach Arrancar Arc",
       "file": "characters/bleach-arrancar-arc.characters.json",
       "description": "109 characters with combat sheets filled in. No portraits or lore.",
-      "size": 219695
+      "size": 233763
     },
     {
       "type": "characters",
       "name": "Bleach Blood War Arc",
       "file": "characters/bleach-blood-war-arc.characters.json",
       "description": "111 characters with combat sheets filled in. No portraits or lore.",
-      "size": 225513
+      "size": 238998
     },
     {
       "type": "characters",
       "name": "Bleach Lost Agent Arc",
       "file": "characters/bleach-lost-agent-arc.characters.json",
       "description": "83 characters with combat sheets filled in. No portraits or lore.",
-      "size": 165488
+      "size": 178973
     },
     {
       "type": "characters",
       "name": "Fire Emblem Three Houses Academy",
       "file": "characters/fire-emblem-three-houses-academy.characters.json",
       "description": "49 characters with combat sheets filled in. No portraits or lore.",
-      "size": 81374
+      "size": 106892
     },
     {
       "type": "characters",
       "name": "Fire Emblem Three Houses War",
       "file": "characters/fire-emblem-three-houses-war.characters.json",
       "description": "49 characters with combat sheets filled in. No portraits or lore.",
-      "size": 80675
+      "size": 107762
     },
     {
       "type": "characters",
