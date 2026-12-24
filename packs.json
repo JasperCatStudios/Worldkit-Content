@@ -266,6 +266,7 @@
      {
       "id": "courtyard",
       "name": "Courtyard",
+      "area": "Monastery",
       "picture": "courtyard.webp",
       "people": [
        "Dorothea",
@@ -380,6 +381,7 @@
      {
       "id": "dining-hall",
       "name": "Dining Hall",
+      "area": "Monastery",
       "picture": "dining-hall.webp",
       "people": [
        "Raphael",
@@ -512,6 +514,7 @@
      {
       "id": "training-grounds",
       "name": "Training Grounds",
+      "area": "Monastery",
       "picture": "training-grounds.webp",
       "people": [
        "Felix",
@@ -596,6 +599,7 @@
      {
       "id": "fishing-pond",
       "name": "Fishing Pond",
+      "area": "Monastery",
       "picture": "fishing-pond.webp",
       "people": [
        "Flayn",
@@ -672,6 +676,7 @@
      {
       "id": "library",
       "name": "Library",
+      "area": "Monastery",
       "picture": "library.webp",
       "people": [
        "Linhardt",
@@ -790,6 +795,7 @@
      {
       "id": "stables",
       "name": "Stables",
+      "area": "Monastery",
       "picture": "stables.webp",
       "people": [
        "Marianne",
@@ -854,6 +860,7 @@
      {
       "id": "marketplace",
       "name": "Marketplace",
+      "area": "Town and roads",
       "picture": "marketplace.webp",
       "people": [
        "Anna",
@@ -923,6 +930,7 @@
      {
       "id": "monastery-gates",
       "name": "Monastery Gates",
+      "area": "Monastery",
       "picture": "monastery-gates.webp",
       "people": [
        "Gatekeeper",
@@ -993,6 +1001,7 @@
      {
       "id": "abyss",
       "name": "Abyss",
+      "area": "Abyss",
       "picture": "abyss.webp",
       "people": [
        "Yuri",
@@ -1044,6 +1053,7 @@
      {
       "id": "abyss-entrance",
       "name": "Abyss Entrance",
+      "area": "Abyss",
       "picture": "abyss-entrance.webp",
       "size": 0.8,
       "about": "An overgrown yard behind the greenhouse, where a dark stair goes down under the monastery.",
@@ -1106,6 +1116,7 @@
      {
       "id": "armory",
       "name": "Armory",
+      "area": "Monastery",
       "picture": "armory.webp",
       "size": 0.85,
       "spots": [
@@ -1161,6 +1172,7 @@
      {
       "id": "audience-chamber",
       "name": "Audience Chamber",
+      "area": "Offices",
       "picture": "audience-chamber.webp",
       "people": [
        "Rhea"
@@ -1237,6 +1249,7 @@
      {
       "id": "bath-house",
       "name": "Bath House",
+      "area": "Monastery",
       "picture": "bath-house.webp",
       "size": 0.7,
       "about": "Two steaming baths behind wooden screens, with a changing room of lockers and benches.",
@@ -1320,6 +1333,7 @@
      {
       "id": "black-eagles-classroom",
       "name": "Black Eagles Classroom",
+      "area": "Classrooms and dorms",
       "picture": "black-eagles-classroom.webp",
       "people": [
        "Edelgard",
@@ -1413,6 +1427,7 @@
      {
       "id": "black-eagles-dorm",
       "name": "Black Eagles Dorm",
+      "area": "Classrooms and dorms",
       "picture": "black-eagles-dorm.webp",
       "size": 0.75,
       "about": "The Black Eagles' dormitory: small rooms with red beds on both sides of a long hall.",
@@ -1467,6 +1482,7 @@
      {
       "id": "blue-lions-classroom",
       "name": "Blue Lions Classroom",
+      "area": "Classrooms and dorms",
       "picture": "blue-lions-classroom.webp",
       "people": [
        "Dimitri",
@@ -1568,6 +1584,7 @@
      {
       "id": "blue-lions-common-room",
       "name": "Blue Lions Common Room",
+      "area": "Classrooms and dorms",
       "picture": "blue-lions-common-room.webp",
       "size": 0.8,
       "about": "The Blue Lions' common room: a table of maps and games, and armchairs at the fire.",
@@ -1671,6 +1688,7 @@
      {
       "id": "blue-lions-dorm",
       "name": "Blue Lions Dorm",
+      "area": "Classrooms and dorms",
       "picture": "blue-lions-dorm.webp",
       "size": 0.75,
       "about": "The Blue Lions' dormitory: small rooms with blue beds on both sides of a long hall.",
@@ -1734,6 +1752,7 @@
      {
       "id": "captain-s-quarters",
       "name": "Captain's Quarters",
+      "area": "Offices",
       "picture": "captain-s-quarters.webp",
       "people": [
        "Jeralt"
@@ -1804,6 +1823,7 @@
      {
       "id": "cathedral",
       "name": "Cathedral",
+      "area": "Monastery",
       "picture": "cathedral.webp",
       "people": [
        "Rhea",
@@ -1900,6 +1920,7 @@
      {
       "id": "copper-kettle-tavern",
       "name": "Copper Kettle Tavern",
+      "area": "Town and roads",
       "picture": "copper-kettle-tavern.webp",
       "size": 0.8,
       "spots": [
@@ -2024,6 +2045,7 @@
      {
       "id": "goddess-tower",
       "name": "Goddess Tower",
+      "area": "Monastery",
       "picture": "goddess-tower.webp",
       "size": 0.6,
       "about": "An old round tower among dark trees, with lanterns on the winding stairs and stars above.",
@@ -2077,6 +2099,7 @@
      {
       "id": "golden-deer-classroom",
       "name": "Golden Deer Classroom",
+      "area": "Classrooms and dorms",
       "picture": "golden-deer-classroom.webp",
       "people": [
        "Claude",
@@ -2170,6 +2193,7 @@
      {
       "id": "golden-deer-common-room",
       "name": "Golden Deer Common Room",
+      "area": "Classrooms and dorms",
       "picture": "golden-deer-common-room.webp",
       "size": 0.8,
       "about": "The Golden Deer's common room: a big shared table, green rugs, and sofas at the fire.",
@@ -2281,6 +2305,7 @@
      {
       "id": "golden-deer-dorm",
       "name": "Golden Deer Dorm",
+      "area": "Classrooms and dorms",
       "picture": "golden-deer-dorm.webp",
       "size": 0.75,
       "about": "The Golden Deer's dormitory: small rooms with green and yellow beds on both sides of a long hall.",
@@ -2348,6 +2373,7 @@
      {
       "id": "graveyard",
       "name": "Graveyard",
+      "area": "Monastery",
       "picture": "graveyard.webp",
       "people": [
        "Jeralt"
@@ -2404,6 +2430,7 @@
      {
       "id": "infirmary",
       "name": "Infirmary",
+      "area": "Monastery",
       "picture": "infirmary.webp",
       "people": [
        "Manuela",
@@ -2469,6 +2496,7 @@
      {
       "id": "inn-rooms",
       "name": "Inn Rooms",
+      "area": "Town and roads",
       "picture": "inn-rooms.webp",
       "size": 0.75,
       "spots": [
@@ -2531,6 +2559,7 @@
      {
       "id": "knights-hall",
       "name": "Knights' Hall",
+      "area": "Monastery",
       "picture": "knights-hall.webp",
       "people": [
        "Catherine",
@@ -2644,6 +2673,7 @@
      {
       "id": "reception-hall",
       "name": "Reception Hall",
+      "area": "Monastery",
       "picture": "reception-hall.webp",
       "size": 0.75,
       "about": "A bright hall for feasts and dances, with a stage of instruments and tables along the walls.",
@@ -2768,6 +2798,7 @@
      {
       "id": "road-to-silverpine",
       "name": "Road to Silverpine",
+      "area": "Town and roads",
       "picture": "road-to-silverpine.webp",
       "size": 0.55,
       "about": "A dirt road winding down through pine woods, past a signpost and over a small stream.",
@@ -2821,6 +2852,7 @@
      {
       "id": "scholar-s-office",
       "name": "Scholar's Office",
+      "area": "Offices",
       "picture": "scholar-s-office.webp",
       "people": [
        "Hanneman"
@@ -2884,6 +2916,7 @@
      {
       "id": "second-floor-corridor",
       "name": "Second Floor Corridor",
+      "area": "Monastery",
       "picture": "second-floor-corridor.webp",
       "size": 0.75,
       "about": "The second-floor corridor, with doors to the offices on both sides.",
@@ -2973,6 +3006,7 @@
      {
       "id": "seteth-s-office",
       "name": "Seteth's Office",
+      "area": "Offices",
       "picture": "seteth-s-office.webp",
       "people": [
        "Seteth"
@@ -3034,6 +3068,7 @@
      {
       "id": "silver-maiden-inn",
       "name": "Silver Maiden Inn",
+      "area": "Town and roads",
       "picture": "silver-maiden-inn.webp",
       "size": 0.75,
       "spots": [
@@ -3163,6 +3198,7 @@
      {
       "id": "silverpine",
       "name": "Silverpine",
+      "area": "Town and roads",
       "picture": "silverpine.webp",
       "size": 0.5,
       "about": "A small village in a forest clearing, its houses in a ring around a fountain and a well.",
@@ -3218,6 +3254,7 @@
      {
       "id": "star-terrace",
       "name": "Star Terrace",
+      "area": "Monastery",
       "picture": "star-terrace.webp",
       "size": 0.85,
       "spots": [
@@ -3307,6 +3344,7 @@
      {
       "id": "star-crossed-tankard",
       "name": "Star-Crossed Tankard",
+      "area": "Town and roads",
       "picture": "star-crossed-tankard.webp",
       "size": 0.75,
       "spots": [
@@ -3443,6 +3481,7 @@
      {
       "id": "student-room",
       "name": "Student Room",
+      "area": "Classrooms and dorms",
       "picture": "student-room.webp",
       "size": 1.1,
       "about": "A small stone bedroom at night, with a tea table and moonlight on a round rug.",
