@@ -22,7 +22,7 @@ Worldkit-Content/
   combat-art/    cut-in pictures for fights: one folder is one pack (none yet)
   backdrops/     wide pictures behind missions and activities: one folder is one pack
   explore/       places seen from above to walk around in: one folder is one pack
-  world-maps/    one overview picture of a whole world, for a world map view (not read by WorldKit yet)
+  world-maps/    one overview picture of a whole world, with pins for its places (Explore, World)
     fire-emblem/     Garreg Mach: 39 places
   loras/         (planned) picture styles: small .lora.json files with a link, because the files are too big for git
   animation/     (planned) movement data for making battle figures
@@ -155,7 +155,7 @@ Then run `node tools/build-catalog.mjs` and commit everything, `packs.json` incl
 
 ## World maps
 
-`world-maps/` holds one overview picture per world, kept apart from `explore/` so a pack does not read it as a place: `fire-emblem-mountain-monastery-academy.webp` (Garreg Mach from above) and `bleach-karakura-town.webp` (Karakura Town, which has no room maps yet). WorldKit does not read them yet; they are for a planned world map view, where places are marked on the picture and each leads to its room map.
+`world-maps/` holds one overview picture per world, kept apart from `explore/` so a pack does not read it as a place: `fire-emblem-mountain-monastery-academy.webp` (Garreg Mach from above) and `bleach-karakura-town.webp` (Karakura Town, which has no room maps yet). `world-maps.json` says which rules each is for (`type`: `fe`, `bleach`, `bc` or `aot`) and where its places are: `pins` with a `name` and `x` and `y` in per cent. A pin finds the place of the same name; one without a room map works too.
 
 ## Explore maps
 

@@ -1,0 +1,220 @@
+{
+ "format": "worldkit-world-maps",
+ "version": 1,
+ "maps": [
+  {
+   "name": "Garreg Mach",
+   "type": "fe",
+   "picture": "fire-emblem-mountain-monastery-academy.webp",
+   "pins": [
+    {
+     "name": "Cathedral",
+     "x": 49,
+     "y": 23
+    },
+    {
+     "name": "Goddess Tower",
+     "x": 88.5,
+     "y": 24
+    },
+    {
+     "name": "Star Terrace",
+     "x": 60.5,
+     "y": 25.5
+    },
+    {
+     "name": "Training Grounds",
+     "x": 32,
+     "y": 26
+    },
+    {
+     "name": "Bath House",
+     "x": 11.5,
+     "y": 39.5
+    },
+    {
+     "name": "Infirmary",
+     "x": 71,
+     "y": 33
+    },
+    {
+     "name": "Library",
+     "x": 80,
+     "y": 24
+    },
+    {
+     "name": "Audience Chamber",
+     "x": 70,
+     "y": 17
+    },
+    {
+     "name": "Student Room",
+     "x": 19.5,
+     "y": 46
+    },
+    {
+     "name": "Black Eagles Classroom",
+     "x": 32,
+     "y": 38
+    },
+    {
+     "name": "Blue Lions Classroom",
+     "x": 35.5,
+     "y": 36.5
+    },
+    {
+     "name": "Golden Deer Classroom",
+     "x": 38.5,
+     "y": 35.5
+    },
+    {
+     "name": "Courtyard",
+     "x": 48.7,
+     "y": 46.5
+    },
+    {
+     "name": "Reception Hall",
+     "x": 73,
+     "y": 43.5
+    },
+    {
+     "name": "Knights' Hall",
+     "x": 65,
+     "y": 31
+    },
+    {
+     "name": "Graveyard",
+     "x": 82,
+     "y": 53
+    },
+    {
+     "name": "Dining Hall",
+     "x": 37,
+     "y": 58
+    },
+    {
+     "name": "Fishing Pond",
+     "x": 36.5,
+     "y": 72
+    },
+    {
+     "name": "Stables",
+     "x": 10.5,
+     "y": 60.5
+    },
+    {
+     "name": "Marketplace",
+     "x": 62,
+     "y": 62
+    },
+    {
+     "name": "Armory",
+     "x": 68,
+     "y": 57
+    },
+    {
+     "name": "Copper Kettle Tavern",
+     "x": 75.5,
+     "y": 65
+    },
+    {
+     "name": "Silver Maiden Inn",
+     "x": 82.5,
+     "y": 61
+    },
+    {
+     "name": "Star-Crossed Tankard",
+     "x": 78,
+     "y": 71
+    },
+    {
+     "name": "Monastery Gates",
+     "x": 51.5,
+     "y": 72
+    },
+    {
+     "name": "Abyss Entrance",
+     "x": 43,
+     "y": 64
+    },
+    {
+     "name": "Road to Silverpine",
+     "x": 51.5,
+     "y": 90
+    },
+    {
+     "name": "Silverpine",
+     "x": 82,
+     "y": 93
+    }
+   ]
+  },
+  {
+   "name": "Karakura Town",
+   "type": "bleach",
+   "picture": "bleach-karakura-town.webp",
+   "pins": [
+    {
+     "name": "Karakura High School",
+     "x": 79,
+     "y": 24
+    },
+    {
+     "name": "Kurosaki Clinic",
+     "x": 63,
+     "y": 58
+    },
+    {
+     "name": "Urahara Shop",
+     "x": 37,
+     "y": 66
+    },
+    {
+     "name": "Karakura Riverside",
+     "x": 61,
+     "y": 42
+    },
+    {
+     "name": "Karakura Town Centre",
+     "x": 38,
+     "y": 44
+    },
+    {
+     "name": "Karakura Hospital",
+     "x": 76,
+     "y": 39
+    },
+    {
+     "name": "Shrine on the Hill",
+     "x": 47,
+     "y": 18
+    },
+    {
+     "name": "Karakura Park",
+     "x": 35.5,
+     "y": 27
+    },
+    {
+     "name": "Karakura Beach",
+     "x": 72,
+     "y": 74
+    },
+    {
+     "name": "Lighthouse",
+     "x": 94.5,
+     "y": 76
+    },
+    {
+     "name": "Harbour",
+     "x": 19,
+     "y": 70
+    },
+    {
+     "name": "Vizard Warehouse",
+     "x": 32,
+     "y": 76
+    }
+   ]
+  }
+ ]
+}
