@@ -22,6 +22,7 @@ Worldkit-Content/
   combat-art/    cut-in pictures for fights: one folder is one pack (none yet)
   backdrops/     wide pictures behind missions and activities: one folder is one pack
   explore/       places seen from above to walk around in: one folder is one pack
+  world-maps/    one overview picture of a whole world, for a world map view (not read by WorldKit yet)
     fire-emblem/     Garreg Mach: 39 places
   loras/         (planned) picture styles: small .lora.json files with a link, because the files are too big for git
   animation/     (planned) movement data for making battle figures
@@ -151,6 +152,10 @@ WorldKit finds these by itself once somebody has the kit. There is nothing to sw
 To give an ability an effect that is here under another name, write it in `sprites/names.json` (`{ "My spell": "Battle Fire" }`) instead of copying the picture. `local/sprites/names.json` does the same for yourself.
 
 Then run `node tools/build-catalog.mjs` and commit everything, `packs.json` included. Only add work you made or may share.
+
+## World maps
+
+`world-maps/` holds one overview picture per world, kept apart from `explore/` so a pack does not read it as a place: `fire-emblem-mountain-monastery-academy.webp` (Garreg Mach from above) and `bleach-karakura-town.webp` (Karakura Town, which has no room maps yet). WorldKit does not read them yet; they are for a planned world map view, where places are marked on the picture and each leads to its room map.
 
 ## Explore maps
 
