@@ -21,6 +21,8 @@ Worldkit-Content/
   maps/          battle map pictures: one folder is one pack; an optional ground.json says which tiles are what (none yet)
   combat-art/    cut-in pictures for fights: one folder is one pack (none yet)
   backdrops/     wide pictures behind missions and activities: one folder is one pack
+  explore/       places seen from above to walk around in: one folder is one pack
+    fire-emblem/     Garreg Mach: 39 places
   loras/         (planned) picture styles: small .lora.json files with a link, because the files are too big for git
   animation/     (planned) movement data for making battle figures
   sounds/        sound packs: one folder with a map.json is one pack
@@ -143,11 +145,18 @@ WorldKit finds these by itself once somebody has the kit. There is nothing to sw
 | `sprites/<pack>/` | `Name.idle.webp`, `ready`, `attack`, `hurt`; `Name.effect.webp`, `shot`, `beam` |
 | `combat-art/<pack>/` | `Name.What.webp`, as WorldKit names combat art |
 | `backdrops/<pack>/` | `Name.back.webp`, a wide picture with no people in it |
+| `explore/<pack>/` | square pictures seen from above, named after the place: `Fishing Pond.webp`. See below |
 | `sounds/<pack>/` | audio files and a `map.json`; names such as `battle_fire` or `battle_victory` are used by the battle map |
 
 To give an ability an effect that is here under another name, write it in `sprites/names.json` (`{ "My spell": "Battle Fire" }`) instead of copying the picture. `local/sprites/names.json` does the same for yourself.
 
 Then run `node tools/build-catalog.mjs` and commit everything, `packs.json` included. Only add work you made or may share.
+
+## Explore maps
+
+Make a folder in `explore/` for each world and put square pictures in it (1024 by 1024 is good). That is all: each picture becomes a place named after its file, and a name such as "Library" or "Fishing Pond" already offers what is done there. A folder whose name starts with `fire-emblem`, `bleach`, `black-clover` or `attack-on-titan` shows in every world with those rules, any other in all worlds.
+
+`explore.json` in the folder is optional and says more: `{ "id": "garreg-mach", "name": "Garreg Mach", "type": "fe", "places": [ { "name": "Library", "picture": "library.webp", "about": "A quiet library.", "aliases": ["reading room"], "people": ["Linhardt"] } ] }`. Walls, doors, seats and things to do are easiest to draw in WorldKit (Activities, Explore, **Edit maps**); **Share** saves them as a file whose `set` holds the same places. `type` is `fe`, `bleach`, `bc` or `aot`.
 
 ## Your own maps, shared by every profile
 

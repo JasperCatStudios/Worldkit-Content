@@ -205,6 +205,1200 @@
    ]
   }
  ],
+ "explore": [
+  {
+   "path": "explore/fire-emblem",
+   "files": [
+    "abyss-entrance.webp",
+    "abyss.webp",
+    "armory.webp",
+    "audience-chamber.webp",
+    "bath-house.webp",
+    "black-eagles-classroom.webp",
+    "black-eagles-dorm.webp",
+    "blue-lions-classroom.webp",
+    "blue-lions-common-room.webp",
+    "blue-lions-dorm.webp",
+    "captain-s-quarters.webp",
+    "cathedral.webp",
+    "copper-kettle-tavern.webp",
+    "courtyard.webp",
+    "dining-hall.webp",
+    "fishing-pond.webp",
+    "goddess-tower.webp",
+    "golden-deer-classroom.webp",
+    "golden-deer-common-room.webp",
+    "golden-deer-dorm.webp",
+    "graveyard.webp",
+    "infirmary.webp",
+    "inn-rooms.webp",
+    "knights-hall.webp",
+    "library.webp",
+    "marketplace.webp",
+    "monastery-gates.webp",
+    "reception-hall.webp",
+    "road-to-silverpine.webp",
+    "scholar-s-office.webp",
+    "second-floor-corridor.webp",
+    "seteth-s-office.webp",
+    "silver-maiden-inn.webp",
+    "silverpine.webp",
+    "stables.webp",
+    "star-crossed-tankard.webp",
+    "star-terrace.webp",
+    "student-room.webp",
+    "training-grounds.webp"
+   ],
+   "set": {
+    "format": "worldkit-explore-pack",
+    "version": 1,
+    "id": "garreg-mach",
+    "name": "Garreg Mach",
+    "type": "fe",
+    "away": [
+     "Thales",
+     "Solon",
+     "Kronya",
+     "Cornelia",
+     "Nemesis"
+    ],
+    "places": [
+     {
+      "id": "courtyard",
+      "name": "Courtyard",
+      "picture": "courtyard.webp",
+      "people": [
+       "Dorothea",
+       "Hilda",
+       "Sylvain",
+       "Bernadetta"
+      ],
+      "size": 0.9,
+      "rows": [
+       "###########..###########",
+       "###########..###########",
+       "###########..###########",
+       "###########..###########",
+       "####................####",
+       "####..####....####..####",
+       "####..####....####..####",
+       "####.#####....####..####",
+       "####.####......###..####",
+       "####.###........##..####",
+       "####......####..........",
+       "#.........####..........",
+       "#.........####..........",
+       "####.###..####..##..####",
+       "####.###........##..####",
+       "####.####......###..####",
+       "####.#####....####..####",
+       "####.#####....####..####",
+       "####................####",
+       "####...............#####",
+       "#.....####....##########",
+       "#....#####....##########",
+       "##########....##########",
+       "###########..###########"
+      ],
+      "doors": [
+       {
+        "x": 11,
+        "y": 0,
+        "to": "cathedral"
+       },
+       {
+        "x": 1,
+        "y": 12,
+        "to": "library"
+       },
+       {
+        "x": 23,
+        "y": 11,
+        "to": "dining-hall"
+       },
+       {
+        "x": 12,
+        "y": 23,
+        "to": "fishing-pond"
+       },
+       {
+        "x": 2,
+        "y": 21,
+        "to": "training-grounds"
+       }
+      ],
+      "spots": [
+       {
+        "x": 10,
+        "y": 16,
+        "activity": "tea"
+       }
+      ],
+      "start": {
+       "x": 12,
+       "y": 19
+      },
+      "about": "A sunny stone courtyard with a fountain, four statues, benches, and trees in flower.",
+      "aliases": [
+       "officers academy"
+      ],
+      "seats": [
+       {
+        "x": 9,
+        "y": 6
+       },
+       {
+        "x": 15,
+        "y": 6
+       },
+       {
+        "x": 6,
+        "y": 9
+       },
+       {
+        "x": 17,
+        "y": 9
+       },
+       {
+        "x": 6,
+        "y": 14
+       },
+       {
+        "x": 17,
+        "y": 14
+       },
+       {
+        "x": 9,
+        "y": 17
+       },
+       {
+        "x": 15,
+        "y": 17
+       }
+      ]
+     },
+     {
+      "id": "dining-hall",
+      "name": "Dining Hall",
+      "picture": "dining-hall.webp",
+      "people": [
+       "Raphael",
+       "Dedue",
+       "Ingrid",
+       "Petra",
+       "Ashe"
+      ],
+      "size": 0.8,
+      "rows": [
+       "########################",
+       "########################",
+       "########################",
+       "####..###########...####",
+       "###.................####",
+       "###.####.............###",
+       "###.####..##########.###",
+       "###.####..##########.###",
+       "###...##..##########.###",
+       "###...##..##########.###",
+       "###.#.##.............###",
+       "###.#.##..##########..##",
+       "###...##..##########..##",
+       "###...##..##########.###",
+       "########.............###",
+       "########..##########.###",
+       "########..##########.###",
+       "########..##########.###",
+       "###...........######.###",
+       "###...........######.###",
+       "########......######.###",
+       "########......######.###",
+       "############.###########",
+       "########################"
+      ],
+      "doors": [
+       {
+        "x": 21,
+        "y": 11,
+        "to": "courtyard"
+       },
+       {
+        "x": 12,
+        "y": 22,
+        "to": "marketplace"
+       },
+       {
+        "x": 18,
+        "y": 3,
+        "to": "knights-hall"
+       }
+      ],
+      "spots": [
+       {
+        "x": 12,
+        "y": 10,
+        "activity": "meal"
+       },
+       {
+        "x": 9,
+        "y": 11,
+        "activity": "cook"
+       }
+      ],
+      "start": {
+       "x": 12,
+       "y": 19
+      },
+      "about": "A busy dining hall: long tables full of food, with the kitchen fires on the left.",
+      "aliases": [
+       "mess hall",
+       "cafeteria",
+       "kitchen"
+      ],
+      "seats": [
+       {
+        "x": 11,
+        "y": 9
+       },
+       {
+        "x": 14,
+        "y": 9
+       },
+       {
+        "x": 17,
+        "y": 9
+       },
+       {
+        "x": 19,
+        "y": 9
+       },
+       {
+        "x": 11,
+        "y": 13
+       },
+       {
+        "x": 14,
+        "y": 13
+       },
+       {
+        "x": 17,
+        "y": 13
+       },
+       {
+        "x": 19,
+        "y": 13
+       },
+       {
+        "x": 12,
+        "y": 17
+       },
+       {
+        "x": 16,
+        "y": 17
+       },
+       {
+        "x": 19,
+        "y": 17
+       },
+       {
+        "x": 4,
+        "y": 21
+       },
+       {
+        "x": 8,
+        "y": 21
+       }
+      ]
+     },
+     {
+      "id": "training-grounds",
+      "name": "Training Grounds",
+      "picture": "training-grounds.webp",
+      "people": [
+       "Felix",
+       "Edelgard",
+       "Dimitri",
+       "Catherine",
+       "Leonie",
+       "Caspar",
+       "Jeritza"
+      ],
+      "size": 0.9,
+      "rows": [
+       "########################",
+       "########################",
+       "########################",
+       "########################",
+       "########################",
+       "########################",
+       "########################",
+       "####................####",
+       "####..................##",
+       "####..................##",
+       "####..................##",
+       "###...................##",
+       "###.#..#.#..#.#.####..##",
+       "###.#..#.#..#.#.####..##",
+       "###...................##",
+       "###...................##",
+       "###...................##",
+       "###...................##",
+       "####..................##",
+       "#########......#########",
+       "#########......#########",
+       "#########......#########",
+       "##########....##########",
+       "########################"
+      ],
+      "doors": [
+       {
+        "x": 11,
+        "y": 22,
+        "to": "courtyard"
+       },
+       {
+        "x": 21,
+        "y": 16,
+        "to": "armory"
+       }
+      ],
+      "spots": [
+       {
+        "x": 12,
+        "y": 10,
+        "activity": "archery"
+       },
+       {
+        "x": 8,
+        "y": 16,
+        "activity": "rhythm"
+       },
+       {
+        "x": 17,
+        "y": 16,
+        "activity": "dodge"
+       },
+       {
+        "x": 5,
+        "y": 8,
+        "activity": "target"
+       }
+      ],
+      "start": {
+       "x": 11,
+       "y": 19
+      },
+      "about": "A walled yard of sand with a row of straw dummies and racks of training weapons.",
+      "aliases": [
+       "training hall",
+       "training yard"
+      ]
+     },
+     {
+      "id": "fishing-pond",
+      "name": "Fishing Pond",
+      "picture": "fishing-pond.webp",
+      "people": [
+       "Flayn",
+       "Leonie",
+       "Linhardt"
+      ],
+      "size": 0.85,
+      "rows": [
+       "#...####################",
+       "#...####..........######",
+       "#...####..........######",
+       "#...####..........######",
+       "##..####..........###...",
+       "##..###.................",
+       "##..####......####......",
+       "##............##########",
+       "##............##########",
+       "##...#####....##########",
+       "##...#####....##########",
+       "##..######....##########",
+       "##..######....##########",
+       "##..######....##########",
+       "##..######....##########",
+       "##..######....##########",
+       "##########....##########",
+       "##########....##########",
+       "########################",
+       "########################",
+       "########################",
+       "########################",
+       "########################",
+       "########################"
+      ],
+      "doors": [
+       {
+        "x": 12,
+        "y": 1,
+        "to": "dining-hall"
+       },
+       {
+        "x": 1,
+        "y": 0,
+        "to": "courtyard"
+       },
+       {
+        "x": 23,
+        "y": 5,
+        "to": "stables"
+       }
+      ],
+      "spots": [
+       {
+        "x": 12,
+        "y": 17,
+        "activity": "fish"
+       },
+       {
+        "x": 3,
+        "y": 15,
+        "activity": "garden"
+       }
+      ],
+      "start": {
+       "x": 11,
+       "y": 7
+      },
+      "about": "A clear pond with a wooden pier, a bait stall, and the greenhouse close by.",
+      "aliases": [
+       "the pond",
+       "greenhouse",
+       "fish pond"
+      ]
+     },
+     {
+      "id": "library",
+      "name": "Library",
+      "picture": "library.webp",
+      "people": [
+       "Linhardt",
+       "Lysithea",
+       "Claude",
+       "Annette",
+       "Ignatz"
+      ],
+      "size": 0.75,
+      "rows": [
+       "########################",
+       "########################",
+       "########################",
+       "###.####........####.###",
+       "###.####..####..####.###",
+       "###.####..####..####.###",
+       "###.####........####.###",
+       "###.......#..#.......###",
+       "###.####..#..#..####.###",
+       "###.####..#..#..####.###",
+       "###.......#..#..####.###",
+       "###.####..#..#..####.###",
+       "###.####..#..#..####.###",
+       "###.......#..#.......###",
+       "###.####..#..#..####.###",
+       "###.####..#..#..####.###",
+       "###.......#..#.......###",
+       "###.####..#..#..####.###",
+       "###.####..#..#..####.###",
+       "###.####..#..#..####.###",
+       "###..................###",
+       "###..................###",
+       "########################",
+       "########################"
+      ],
+      "doors": [
+       {
+        "x": 11,
+        "y": 3,
+        "to": "second-floor-corridor"
+       },
+       {
+        "x": 12,
+        "y": 21,
+        "to": "courtyard"
+       }
+      ],
+      "spots": [
+       {
+        "x": 8,
+        "y": 12,
+        "activity": "study"
+       },
+       {
+        "x": 15,
+        "y": 12,
+        "activity": "study"
+       }
+      ],
+      "start": {
+       "x": 12,
+       "y": 20
+      },
+      "about": "A quiet library: long shelves down the middle and candlelit desks on both sides.",
+      "seats": [
+       {
+        "x": 5,
+        "y": 4
+       },
+       {
+        "x": 7,
+        "y": 4
+       },
+       {
+        "x": 17,
+        "y": 4
+       },
+       {
+        "x": 19,
+        "y": 4
+       },
+       {
+        "x": 5,
+        "y": 10
+       },
+       {
+        "x": 7,
+        "y": 10
+       },
+       {
+        "x": 17,
+        "y": 10
+       },
+       {
+        "x": 19,
+        "y": 10
+       },
+       {
+        "x": 5,
+        "y": 17
+       },
+       {
+        "x": 7,
+        "y": 17
+       },
+       {
+        "x": 17,
+        "y": 17
+       },
+       {
+        "x": 19,
+        "y": 17
+       }
+      ]
+     },
+     {
+      "id": "stables",
+      "name": "Stables",
+      "picture": "stables.webp",
+      "people": [
+       "Marianne",
+       "Ingrid",
+       "Ferdinand"
+      ],
+      "size": 0.7,
+      "rows": [
+       "########################",
+       "########################",
+       "#####################..#",
+       "#####################..#",
+       "#####################..#",
+       "#####################..#",
+       "#####################..#",
+       "#####################..#",
+       "#####################..#",
+       "#......................#",
+       "#......................#",
+       "#.....#####..#####.....#",
+       "#.....#####..#####..####",
+       "#.....#####..#####..####",
+       "#.....#####..#####..####",
+       "####...............#####",
+       "#####..............#####",
+       "###########..###########",
+       "###########..###########",
+       "###########..###########",
+       "###########..###########",
+       "........................",
+       "........................",
+       "########################"
+      ],
+      "doors": [
+       {
+        "x": 0,
+        "y": 22,
+        "to": "fishing-pond"
+       },
+       {
+        "x": 23,
+        "y": 22,
+        "to": "monastery-gates"
+       }
+      ],
+      "spots": [
+       {
+        "x": 12,
+        "y": 13,
+        "activity": "flight"
+       }
+      ],
+      "start": {
+       "x": 12,
+       "y": 19
+      },
+      "about": "Stables with horses and pegasi, hay, and fenced paddocks in the sun.",
+      "aliases": [
+       "pegasus stables"
+      ]
+     },
+     {
+      "id": "marketplace",
+      "name": "Marketplace",
+      "picture": "marketplace.webp",
+      "people": [
+       "Anna",
+       "Ignatz",
+       "Cyril"
+      ],
+      "size": 0.75,
+      "rows": [
+       "########################",
+       "###########..###########",
+       "##########....##########",
+       "##########....##########",
+       "##########....##########",
+       "###..................###",
+       "###.######....######.###",
+       "###.######....######.###",
+       "###.######....######.###",
+       "###..................###",
+       "###.######....######.###",
+       "###.######....######.###",
+       "###.######....######.###",
+       "###..................###",
+       "###.######....######.###",
+       "###.######....######.###",
+       "###..................###",
+       "####.................###",
+       "#######.........########",
+       "########################",
+       "########################",
+       "########################",
+       "########################",
+       "########################"
+      ],
+      "doors": [
+       {
+        "x": 11,
+        "y": 1,
+        "to": "dining-hall"
+       },
+       {
+        "x": 12,
+        "y": 18,
+        "to": "monastery-gates"
+       }
+      ],
+      "spots": [
+       {
+        "x": 7,
+        "y": 5,
+        "activity": "smithing"
+       },
+       {
+        "x": 13,
+        "y": 9,
+        "activity": "meal"
+       }
+      ],
+      "start": {
+       "x": 12,
+       "y": 16
+      },
+      "about": "A busy market: rows of stalls with bright awnings, carts, and a smith at work.",
+      "aliases": [
+       "market"
+      ]
+     },
+     {
+      "id": "monastery-gates",
+      "name": "Monastery Gates",
+      "picture": "monastery-gates.webp",
+      "people": [
+       "Gatekeeper",
+       "Alois"
+      ],
+      "size": 0.6,
+      "rows": [
+       "########################",
+       "########################",
+       "########################",
+       "########################",
+       "########################",
+       "########################",
+       "########################",
+       "########################",
+       "########################",
+       "########################",
+       "########################",
+       "##########....##########",
+       "##########....##########",
+       "##########....##########",
+       "##########....##########",
+       "##########....##########",
+       "######............######",
+       "######............######",
+       "##########....##########",
+       "........................",
+       "........................",
+       "##########....##########",
+       "##########....##########",
+       "##########....##########"
+      ],
+      "doors": [
+       {
+        "x": 12,
+        "y": 11,
+        "to": "marketplace"
+       },
+       {
+        "x": 0,
+        "y": 19,
+        "to": "stables"
+       },
+       {
+        "x": 23,
+        "y": 19,
+        "to": "road-to-silverpine"
+       }
+      ],
+      "spots": [
+       {
+        "x": 12,
+        "y": 15,
+        "activity": "missions"
+       }
+      ],
+      "start": {
+       "x": 12,
+       "y": 19
+      },
+      "about": "The great gates of the monastery, with the market town just inside and the open road outside.",
+      "aliases": [
+       "main gate",
+       "front gate",
+       "gatehouse"
+      ]
+     },
+     {
+      "id": "abyss",
+      "name": "Abyss",
+      "picture": "abyss.webp",
+      "people": [
+       "Yuri",
+       "Balthus",
+       "Constance",
+       "Hapi"
+      ],
+      "size": 0.9,
+      "about": "The hidden town under the monastery: old stone houses, lanterns, and one long stair up to the light."
+     },
+     {
+      "id": "abyss-entrance",
+      "name": "Abyss Entrance",
+      "picture": "abyss-entrance.webp",
+      "size": 0.9,
+      "about": "An overgrown yard behind the greenhouse, where a dark stair goes down under the monastery.",
+      "aliases": [
+       "entrance to abyss"
+      ]
+     },
+     {
+      "id": "armory",
+      "name": "Armory",
+      "picture": "armory.webp",
+      "size": 0.9,
+      "spots": [
+       {
+        "activity": "smithing"
+       }
+      ],
+      "about": "Racks of swords and armour around a workbench, with a small forge in the corner.",
+      "aliases": [
+       "armoury"
+      ]
+     },
+     {
+      "id": "audience-chamber",
+      "name": "Audience Chamber",
+      "picture": "audience-chamber.webp",
+      "people": [
+       "Rhea"
+      ],
+      "size": 0.9,
+      "about": "The Archbishop's hall on the second floor: white stone, a red throne on steps, and paintings of the saints.",
+      "aliases": [
+       "throne room"
+      ]
+     },
+     {
+      "id": "bath-house",
+      "name": "Bath House",
+      "picture": "bath-house.webp",
+      "size": 0.9,
+      "about": "Two steaming baths behind wooden screens, with a changing room of lockers and benches.",
+      "aliases": [
+       "baths",
+       "bathhouse",
+       "sauna"
+      ]
+     },
+     {
+      "id": "black-eagles-classroom",
+      "name": "Black Eagles Classroom",
+      "picture": "black-eagles-classroom.webp",
+      "people": [
+       "Edelgard",
+       "Hubert",
+       "Dorothea"
+      ],
+      "size": 0.9,
+      "spots": [
+       {
+        "activity": "study"
+       }
+      ],
+      "about": "The Black Eagles' classroom: a red carpet, eagle banners, desks and a blackboard.",
+      "aliases": [
+       "black eagles"
+      ]
+     },
+     {
+      "id": "black-eagles-dorm",
+      "name": "Black Eagles Dorm",
+      "picture": "black-eagles-dorm.webp",
+      "size": 0.9,
+      "about": "The Black Eagles' dormitory: small rooms with red beds on both sides of a long hall."
+     },
+     {
+      "id": "blue-lions-classroom",
+      "name": "Blue Lions Classroom",
+      "picture": "blue-lions-classroom.webp",
+      "people": [
+       "Dimitri",
+       "Dedue",
+       "Annette"
+      ],
+      "size": 0.9,
+      "spots": [
+       {
+        "activity": "study"
+       }
+      ],
+      "about": "The Blue Lions' classroom: cool blue light, lion banners, desks and a long blue carpet.",
+      "aliases": [
+       "blue lions"
+      ]
+     },
+     {
+      "id": "blue-lions-common-room",
+      "name": "Blue Lions Common Room",
+      "picture": "blue-lions-common-room.webp",
+      "size": 0.9,
+      "about": "The Blue Lions' common room: a table of maps and games, and armchairs at the fire."
+     },
+     {
+      "id": "blue-lions-dorm",
+      "name": "Blue Lions Dorm",
+      "picture": "blue-lions-dorm.webp",
+      "size": 0.9,
+      "about": "The Blue Lions' dormitory: small rooms with blue beds on both sides of a long hall."
+     },
+     {
+      "id": "captain-s-quarters",
+      "name": "Captain's Quarters",
+      "picture": "captain-s-quarters.webp",
+      "people": [
+       "Jeralt"
+      ],
+      "size": 0.9,
+      "about": "The captain's stone room: a desk full of maps, weapon racks, a bed, and armchairs at a small fire.",
+      "aliases": [
+       "captain's office",
+       "jeralt's office"
+      ]
+     },
+     {
+      "id": "cathedral",
+      "name": "Cathedral",
+      "picture": "cathedral.webp",
+      "people": [
+       "Rhea",
+       "Seteth",
+       "Flayn",
+       "Mercedes",
+       "Marianne"
+      ],
+      "size": 0.9,
+      "about": "The great cathedral: rows of pews, saints' statues, and coloured light falling on a golden altar.",
+      "aliases": [
+       "chapel"
+      ]
+     },
+     {
+      "id": "copper-kettle-tavern",
+      "name": "Copper Kettle Tavern",
+      "picture": "copper-kettle-tavern.webp",
+      "size": 0.9,
+      "spots": [
+       {
+        "activity": "meal"
+       }
+      ],
+      "about": "A warm, crowded tavern with copper pans, a curved bar, and armchairs at the fire.",
+      "aliases": [
+       "copper kettle"
+      ]
+     },
+     {
+      "id": "goddess-tower",
+      "name": "Goddess Tower",
+      "picture": "goddess-tower.webp",
+      "size": 0.9,
+      "about": "An old round tower among dark trees, with lanterns on the winding stairs and stars above.",
+      "aliases": [
+       "the tower"
+      ]
+     },
+     {
+      "id": "golden-deer-classroom",
+      "name": "Golden Deer Classroom",
+      "picture": "golden-deer-classroom.webp",
+      "people": [
+       "Claude",
+       "Hilda",
+       "Lorenz"
+      ],
+      "size": 0.9,
+      "spots": [
+       {
+        "activity": "study"
+       }
+      ],
+      "about": "The Golden Deer's classroom: a yellow carpet, deer banners, desks and a blackboard.",
+      "aliases": [
+       "golden deer"
+      ]
+     },
+     {
+      "id": "golden-deer-common-room",
+      "name": "Golden Deer Common Room",
+      "picture": "golden-deer-common-room.webp",
+      "size": 0.9,
+      "about": "The Golden Deer's common room: a big shared table, green rugs, and sofas at the fire."
+     },
+     {
+      "id": "golden-deer-dorm",
+      "name": "Golden Deer Dorm",
+      "picture": "golden-deer-dorm.webp",
+      "size": 0.9,
+      "about": "The Golden Deer's dormitory: small rooms with green and yellow beds on both sides of a long hall."
+     },
+     {
+      "id": "graveyard",
+      "name": "Graveyard",
+      "picture": "graveyard.webp",
+      "people": [
+       "Jeralt"
+      ],
+      "size": 0.9,
+      "about": "A quiet graveyard with trimmed hedges and willows around a small stone shrine.",
+      "aliases": [
+       "cemetery"
+      ]
+     },
+     {
+      "id": "infirmary",
+      "name": "Infirmary",
+      "picture": "infirmary.webp",
+      "people": [
+       "Manuela",
+       "Mercedes"
+      ],
+      "size": 0.9,
+      "spots": [
+       {
+        "activity": "alchemy"
+       }
+      ],
+      "about": "A clean white infirmary: beds behind screens, and a table of instruments in the middle.",
+      "aliases": [
+       "manuela's office",
+       "medical wing"
+      ]
+     },
+     {
+      "id": "inn-rooms",
+      "name": "Inn Rooms",
+      "picture": "inn-rooms.webp",
+      "size": 0.9,
+      "spots": [
+       {
+        "activity": "meal"
+       }
+      ],
+      "about": "The upstairs of an inn: plain rooms with tidy beds along a dark wooden hall.",
+      "aliases": [
+       "inn room"
+      ]
+     },
+     {
+      "id": "knights-hall",
+      "name": "Knights' Hall",
+      "picture": "knights-hall.webp",
+      "people": [
+       "Catherine",
+       "Shamir",
+       "Alois",
+       "Jeralt",
+       "Gilbert"
+      ],
+      "size": 0.9,
+      "about": "The knights' hall: training dummies, armour along the wall, a table of maps, and chairs at the fire.",
+      "aliases": [
+       "knights of seiros"
+      ]
+     },
+     {
+      "id": "reception-hall",
+      "name": "Reception Hall",
+      "picture": "reception-hall.webp",
+      "size": 0.9,
+      "about": "A bright hall for feasts and dances, with a stage of instruments and tables along the walls.",
+      "aliases": [
+       "ballroom",
+       "entrance hall"
+      ]
+     },
+     {
+      "id": "road-to-silverpine",
+      "name": "Road to Silverpine",
+      "picture": "road-to-silverpine.webp",
+      "size": 0.9,
+      "about": "A dirt road winding down through pine woods, past a signpost and over a small stream.",
+      "aliases": [
+       "forest road"
+      ]
+     },
+     {
+      "id": "scholar-s-office",
+      "name": "Scholar's Office",
+      "picture": "scholar-s-office.webp",
+      "people": [
+       "Hanneman"
+      ],
+      "size": 0.9,
+      "spots": [
+       {
+        "activity": "study"
+       }
+      ],
+      "about": "A scholar's crowded study: fossils and stones on the table, a glass case, and books to the ceiling.",
+      "aliases": [
+       "hanneman's office"
+      ]
+     },
+     {
+      "id": "second-floor-corridor",
+      "name": "Second Floor Corridor",
+      "picture": "second-floor-corridor.webp",
+      "size": 0.9,
+      "about": "The second-floor corridor, with doors to the offices on both sides.",
+      "aliases": [
+       "corridor",
+       "second floor"
+      ]
+     },
+     {
+      "id": "seteth-s-office",
+      "name": "Seteth's Office",
+      "picture": "seteth-s-office.webp",
+      "people": [
+       "Seteth"
+      ],
+      "size": 0.9,
+      "about": "A tidy office with a big desk full of papers, shelves of records, and a worn path across the floor."
+     },
+     {
+      "id": "silver-maiden-inn",
+      "name": "Silver Maiden Inn",
+      "picture": "silver-maiden-inn.webp",
+      "size": 0.9,
+      "spots": [
+       {
+        "activity": "meal"
+       }
+      ],
+      "about": "A cheerful inn: a common room with a fire, and small bedrooms along the back.",
+      "aliases": [
+       "silver maiden"
+      ]
+     },
+     {
+      "id": "silverpine",
+      "name": "Silverpine",
+      "picture": "silverpine.webp",
+      "size": 0.9,
+      "about": "A small village in a forest clearing, its houses in a ring around a fountain and a well.",
+      "aliases": [
+       "silverpine village"
+      ]
+     },
+     {
+      "id": "star-terrace",
+      "name": "Star Terrace",
+      "picture": "star-terrace.webp",
+      "size": 0.9,
+      "spots": [
+       {
+        "activity": "tea"
+       }
+      ],
+      "about": "A high marble terrace with stone benches and a telescope, looking out over mountains and rivers.",
+      "aliases": [
+       "terrace"
+      ]
+     },
+     {
+      "id": "star-crossed-tankard",
+      "name": "Star-Crossed Tankard",
+      "picture": "star-crossed-tankard.webp",
+      "size": 0.9,
+      "spots": [
+       {
+        "activity": "meal"
+       }
+      ],
+      "about": "A lively tavern with long tables, a small stage, and a long bar full of bottles.",
+      "aliases": [
+       "the tankard"
+      ]
+     },
+     {
+      "id": "student-room",
+      "name": "Student Room",
+      "picture": "student-room.webp",
+      "size": 0.9,
+      "about": "A small stone bedroom at night, with a tea table and moonlight on a round rug.",
+      "aliases": [
+       "dormitory",
+       "bedroom"
+      ]
+     }
+    ]
+   }
+  }
+ ],
  "sounds": [
   "sounds/activities",
   "sounds/common",

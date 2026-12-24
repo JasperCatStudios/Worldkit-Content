@@ -156,7 +156,13 @@ for (const dir of list('tools', n => fs.existsSync(path.join(root, 'tools', n, '
     items.push({ type: 'tool', name: String(d.name), file: zip, guide: `tools/${dir}/README.md`, description: String(d.description) });
 }
 
-// Folders under art/, sprites/, maps/ and combat-art/ are not listed here: the Content Kit finds them by itself. The one entry below is
+// What a pack of Explore maps is called and holds. The pictures themselves are found like those of every other pack.
+for (const dir of list('explore', n => fs.existsSync(path.join(root, 'explore', n, 'explore.json')))) {
+    const d = json(`explore/${dir}/explore.json`);
+    items.push({ type: 'explore', name: `${titleCase(dir)}: ${d.name}`, file: `explore/${dir}/explore.json`, description: `${(d.places || []).length} places seen from above to walk around in.` });
+}
+
+// Folders under art/, sprites/, maps/, explore/ and combat-art/ are not listed here: the Content Kit finds them by itself. The one entry below is
 // for versions of Worldkit that do not.
 if (fs.existsSync(path.join(root, 'art', 'fire-emblem'))) {
     items.push({ type: 'art', name: 'Fire Emblem artwork', file: 'art/fire-emblem/banners/neutral.png', description: 'House banners. Used straight from the download.' });
@@ -179,7 +185,7 @@ const dirSize = (dir) => {
 for (const it of items) {
     const file = path.join(root, it.file);
     if (it.type === 'art') it.size = dirSize(path.join(root, 'art', 'fire-emblem'));
-    else if (it.type === 'sounds') it.size = dirSize(path.dirname(file));
+    else if (it.type === 'sounds' || it.type === 'explore') it.size = dirSize(path.dirname(file));
     else if (fs.existsSync(file)) it.size = fs.statSync(file).size;
 }
 
