@@ -215,6 +215,215 @@
      "y": 76
     }
    ]
+  },
+  {
+   "name": "Paradis",
+   "type": "aot",
+   "picture": "attack-on-titan-three-walls.webp",
+   "pins": [
+    {
+     "name": "Royal Palace",
+     "x": 55.5,
+     "y": 36
+    },
+    {
+     "name": "Mitras",
+     "x": 44,
+     "y": 41
+    },
+    {
+     "name": "Ehrmich District",
+     "x": 50,
+     "y": 50
+    },
+    {
+     "name": "Survey Corps Headquarters",
+     "x": 33,
+     "y": 48
+    },
+    {
+     "name": "Courthouse",
+     "x": 70,
+     "y": 39
+    },
+    {
+     "name": "Reiss Chapel",
+     "x": 67.5,
+     "y": 48
+    },
+    {
+     "name": "Ragako Village",
+     "x": 54,
+     "y": 57
+    },
+    {
+     "name": "Trost District",
+     "x": 50,
+     "y": 65
+    },
+    {
+     "name": "Forest of Giant Trees",
+     "x": 13,
+     "y": 54
+    },
+    {
+     "name": "Utgard Castle",
+     "x": 20.5,
+     "y": 61
+    },
+    {
+     "name": "Cadet Training Camp",
+     "x": 71,
+     "y": 69
+    },
+    {
+     "name": "Lake",
+     "x": 80,
+     "y": 62
+    },
+    {
+     "name": "Farming Village",
+     "x": 85,
+     "y": 38
+    },
+    {
+     "name": "Shiganshina District",
+     "x": 50,
+     "y": 91
+    },
+    {
+     "name": "Harbour",
+     "x": 85,
+     "y": 15
+    }
+   ]
+  },
+  {
+   "name": "Clover Kingdom",
+   "type": "bc",
+   "picture": "black-clover-kingdom.webp",
+   "pins": [
+    {
+     "name": "Royal Palace",
+     "x": 50,
+     "y": 27
+    },
+    {
+     "name": "Noble Realm",
+     "x": 48,
+     "y": 39
+    },
+    {
+     "name": "Magic Knights Headquarters",
+     "x": 60,
+     "y": 36
+    },
+    {
+     "name": "Royal Capital Arena",
+     "x": 39.5,
+     "y": 48
+    },
+    {
+     "name": "Castle Town Kikka",
+     "x": 44,
+     "y": 62
+    },
+    {
+     "name": "Black Market",
+     "x": 29,
+     "y": 56
+    },
+    {
+     "name": "Cathedral",
+     "x": 60,
+     "y": 56
+    },
+    {
+     "name": "Golden Dawn Base",
+     "x": 19,
+     "y": 41
+    },
+    {
+     "name": "Crimson Lion Kings Base",
+     "x": 33,
+     "y": 31
+    },
+    {
+     "name": "Green Mantises Base",
+     "x": 67,
+     "y": 31
+    },
+    {
+     "name": "Blue Rose Knights Base",
+     "x": 79,
+     "y": 53
+    },
+    {
+     "name": "Black Bulls Base",
+     "x": 85,
+     "y": 84
+    },
+    {
+     "name": "Hage Village",
+     "x": 21,
+     "y": 91
+    },
+    {
+     "name": "Hage Church",
+     "x": 13,
+     "y": 83
+    },
+    {
+     "name": "Demon Skull",
+     "x": 18,
+     "y": 72
+    },
+    {
+     "name": "Sosshi Village",
+     "x": 9,
+     "y": 52
+    },
+    {
+     "name": "Nairn Village",
+     "x": 92,
+     "y": 64
+    },
+    {
+     "name": "Underwater Temple",
+     "x": 64.5,
+     "y": 73
+    },
+    {
+     "name": "Hot Springs",
+     "x": 76,
+     "y": 40
+    },
+    {
+     "name": "Yultim Volcano",
+     "x": 31,
+     "y": 14
+    },
+    {
+     "name": "Dungeon",
+     "x": 10,
+     "y": 25
+    },
+    {
+     "name": "Spade Kingdom",
+     "x": 69.5,
+     "y": 15
+    },
+    {
+     "name": "Diamond Kingdom",
+     "x": 89.5,
+     "y": 18
+    },
+    {
+     "name": "Heart Kingdom",
+     "x": 92,
+     "y": 43
+    }
+   ]
   }
  ]
 }

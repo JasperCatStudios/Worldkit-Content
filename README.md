@@ -155,7 +155,7 @@ Then run `node tools/build-catalog.mjs` and commit everything, `packs.json` incl
 
 ## World maps
 
-`world-maps/` holds one overview picture per world, kept apart from `explore/` so a pack does not read it as a place: `fire-emblem-mountain-monastery-academy.webp` (Garreg Mach from above) and `bleach-karakura-town.webp` (Karakura Town, which has no room maps yet). `world-maps.json` says which rules each is for (`type`: `fe`, `bleach`, `bc` or `aot`) and where its places are: `pins` with a `name` and `x` and `y` in per cent. A pin finds the place of the same name; one without a room map works too.
+`world-maps/` holds one overview picture per world, kept apart from `explore/` so a pack does not read it as a place: `fire-emblem-mountain-monastery-academy.webp` (Garreg Mach from above), `bleach-karakura-town.webp` (Karakura Town), `attack-on-titan-three-walls.webp` (the land inside the three walls) and `black-clover-kingdom.webp` (the Clover Kingdom and its neighbours); the last three have no room maps yet. `world-maps.json` says which rules each is for (`type`: `fe`, `bleach`, `bc` or `aot`) and where its places are: `pins` with a `name` and `x` and `y` in per cent. A pin finds the place of the same name; one without a room map works too.
 
 ## Explore maps
 
