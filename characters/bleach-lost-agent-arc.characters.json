@@ -113,7 +113,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 7,
+    "day": 15,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Uryu",
@@ -233,7 +240,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 11,
+    "day": 6,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Kisuke",
@@ -365,7 +379,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 12,
+    "day": 31,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Yoruichi",
@@ -477,7 +498,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 1,
+    "day": 1,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Orihime",
@@ -589,7 +617,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 9,
+    "day": 3,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Chad",
@@ -713,7 +748,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 4,
+    "day": 7,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Isshin",
@@ -841,7 +883,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 12,
+    "day": 10,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Ryuken",
@@ -965,7 +1014,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 3,
+    "day": 14,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Karin",
@@ -1073,7 +1129,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 5,
+    "day": 6,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Yuzu",
@@ -1179,7 +1242,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 5,
+    "day": 6,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Keigo",
@@ -1285,7 +1355,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 4,
+    "day": 1,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Tatsuki",
@@ -1394,7 +1471,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 7,
+    "day": 17,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Chizuru",
@@ -1500,7 +1584,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 4,
+    "day": 13,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Mizuiro",
@@ -1606,7 +1697,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 5,
+    "day": 23,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Jinta",
@@ -1714,7 +1812,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 4,
+    "day": 4,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Ururu",
@@ -1823,7 +1928,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 9,
+    "day": 9,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Tessai",
@@ -1931,7 +2043,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 5,
+    "day": 12,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Kon",
@@ -2027,7 +2146,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 12,
+    "day": 30,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Ririn",
@@ -2442,7 +2568,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 1,
+    "day": 21,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Chojiro",
@@ -2570,7 +2703,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 11,
+    "day": 4,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Soi Fon",
@@ -2677,7 +2817,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 2,
+    "day": 11,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Omaeda",
@@ -2789,7 +2936,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 5,
+    "day": 5,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Izuru",
@@ -2901,7 +3055,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 3,
+    "day": 27,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Unohana",
@@ -3029,7 +3190,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 4,
+    "day": 21,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Isane",
@@ -3141,7 +3309,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 8,
+    "day": 2,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Momo",
@@ -3269,7 +3444,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 6,
+    "day": 3,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Byakuya",
@@ -3397,7 +3579,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 1,
+    "day": 31,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Renji",
@@ -3509,7 +3698,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 8,
+    "day": 31,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Sajin",
@@ -3621,7 +3817,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 8,
+    "day": 23,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Iba",
@@ -3733,7 +3936,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 7,
+    "day": 18,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Kyoraku",
@@ -3873,7 +4083,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 7,
+    "day": 11,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Nanao",
@@ -4001,7 +4218,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 7,
+    "day": 7,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Shuhei",
@@ -4121,7 +4345,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 8,
+    "day": 14,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Toshiro",
@@ -4257,7 +4488,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 12,
+    "day": 20,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Rangiku",
@@ -4373,7 +4611,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 9,
+    "day": 29,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Kenpachi",
@@ -4489,7 +4734,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 11,
+    "day": 19,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Ikkaku",
@@ -4605,7 +4857,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 11,
+    "day": 9,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Yumichika",
@@ -4721,7 +4980,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 9,
+    "day": 19,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Mayuri",
@@ -4849,7 +5115,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 3,
+    "day": 30,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Nemu",
@@ -4975,7 +5248,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 3,
+    "day": 30,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Jushiro",
@@ -5111,7 +5391,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 12,
+    "day": 21,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Rukia",
@@ -5239,7 +5526,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 1,
+    "day": 14,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Akon",
@@ -5340,7 +5634,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 6,
+    "day": 29,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Rin",
@@ -5460,7 +5761,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 2,
+    "day": 24,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Hiyosu",
@@ -5560,7 +5868,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 9,
+    "day": 30,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Aizen",
@@ -5700,7 +6015,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 5,
+    "day": 29,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Harribel",
@@ -5820,7 +6142,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 7,
+    "day": 25,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Grimmjow",
@@ -5940,7 +6269,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 7,
+    "day": 31,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Gantenbainne",
@@ -6059,7 +6395,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 9,
+    "day": 21,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Ginjo",
@@ -6187,7 +6530,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 11,
+    "day": 15,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Tsukishima",
@@ -6306,7 +6656,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 2,
+    "day": 4,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Riruka",
@@ -6423,7 +6780,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 4,
+    "day": 14,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Jackie",
@@ -6787,7 +7151,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 8,
+    "day": 1,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Aikawa",
@@ -6919,7 +7290,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 10,
+    "day": 10,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Rose",
@@ -7059,7 +7437,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 3,
+    "day": 17,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Kensei",
@@ -7195,7 +7580,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 7,
+    "day": 30,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Mashiro",
@@ -7327,7 +7719,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 4,
+    "day": 1,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Hachi",
@@ -7607,7 +8006,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 2,
+    "day": 3,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Neliel",
@@ -7731,7 +8137,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 4,
+    "day": 24,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Pesche",
@@ -7843,7 +8256,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 5,
+    "day": 25,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Dondochakka",
@@ -7955,7 +8375,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 6,
+    "day": 30,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Hanataro",
@@ -8081,7 +8508,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 4,
+    "day": 1,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Shusuke",
@@ -8322,7 +8756,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 9,
+    "day": 22,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Sentaro",
@@ -8431,7 +8872,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 9,
+    "day": 22,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Don Kanonji",
@@ -8541,7 +8989,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 3,
+    "day": 23,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Yachiru",
@@ -8653,7 +9108,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 2,
+    "day": 12,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Yukio",
@@ -9014,7 +9476,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 5,
+    "day": 10,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Bawabawa",
@@ -9236,7 +9705,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 6,
+    "day": 25,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Loly",
@@ -9348,7 +9824,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 1,
+    "day": 27,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Menoly",
@@ -9460,7 +9943,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 12,
+    "day": 7,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Sung-Sun",
@@ -9575,7 +10065,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 2,
+    "day": 17,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Mila Rose",
@@ -9690,7 +10187,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 8,
+    "day": 17,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   },
   {
    "name": "Emilou",
@@ -9805,7 +10309,14 @@
     "conditions": [],
     "dead": false
    },
-   "lore": null
+   "lore": null,
+   "birthday": {
+    "month": 5,
+    "day": 17,
+    "year": null,
+    "knows": "all",
+    "who": []
+   }
   }
  ]
 }

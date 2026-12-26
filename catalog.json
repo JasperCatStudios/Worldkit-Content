@@ -21,21 +21,21 @@
       "name": "Bleach, Arrancar arc",
       "file": "worlds/bleach-arrancar-arc_system.json",
       "description": "109 characters with combat sheets, their family trees and circles, and the Bleach rules switched on. No portraits, no lorebook.",
-      "size": 334173
+      "size": 344672
     },
     {
       "type": "system",
       "name": "Bleach, Thousand-Year Blood War",
       "file": "worlds/bleach-blood-war-arc_system.json",
       "description": "111 characters with combat sheets, their family trees and circles, and the Bleach rules switched on. No portraits, no lorebook.",
-      "size": 339252
+      "size": 347719
     },
     {
       "type": "system",
       "name": "Bleach, Lost Agent arc",
       "file": "worlds/bleach-lost-agent-arc_system.json",
       "description": "83 characters with combat sheets, their family trees and circles, and the Bleach rules switched on. No portraits, no lorebook.",
-      "size": 258315
+      "size": 266555
     },
     {
       "type": "system",
@@ -49,35 +49,35 @@
       "name": "Fire Emblem: Three Houses, Academy phase",
       "file": "worlds/fire-emblem-three-houses-academy_system.json",
       "description": "49 characters with combat sheets, their family trees and circles, and the Fire Emblem rules switched on. No portraits, no lorebook.",
-      "size": 179938
+      "size": 184453
     },
     {
       "type": "system",
       "name": "Fire Emblem: Three Houses, War (Azure Moon)",
       "file": "worlds/fire-emblem-three-houses-war-azure-moon_system.json",
       "description": "49 characters with combat sheets, their family trees and circles as Azure Moon has them when the war phase begins, and the Fire Emblem rules switched on. No portraits, no lorebook.",
-      "size": 192900
+      "size": 197415
     },
     {
       "type": "system",
       "name": "Fire Emblem: Three Houses, War (Crimson Flower)",
       "file": "worlds/fire-emblem-three-houses-war-crimson-flower_system.json",
       "description": "49 characters with combat sheets, their family trees and circles as Crimson Flower has them when the war phase begins, and the Fire Emblem rules switched on. No portraits, no lorebook.",
-      "size": 189902
+      "size": 194417
     },
     {
       "type": "system",
       "name": "Fire Emblem: Three Houses, War (Silver Snow)",
       "file": "worlds/fire-emblem-three-houses-war-silver-snow_system.json",
       "description": "49 characters with combat sheets, their family trees and circles as Silver Snow has them when the war phase begins, and the Fire Emblem rules switched on. No portraits, no lorebook.",
-      "size": 191274
+      "size": 195789
     },
     {
       "type": "system",
       "name": "Fire Emblem: Three Houses, War (Verdant Wind)",
       "file": "worlds/fire-emblem-three-houses-war-verdant-wind_system.json",
       "description": "49 characters with combat sheets, their family trees and circles as Verdant Wind has them when the war phase begins, and the Fire Emblem rules switched on. No portraits, no lorebook.",
-      "size": 193333
+      "size": 197848
     },
     {
       "type": "characters",
@@ -91,35 +91,35 @@
       "name": "Bleach Arrancar Arc",
       "file": "characters/bleach-arrancar-arc.characters.json",
       "description": "109 characters with combat sheets filled in. No portraits or lore.",
-      "size": 233763
+      "size": 243611
     },
     {
       "type": "characters",
       "name": "Bleach Blood War Arc",
       "file": "characters/bleach-blood-war-arc.characters.json",
       "description": "111 characters with combat sheets filled in. No portraits or lore.",
-      "size": 238998
+      "size": 246940
     },
     {
       "type": "characters",
       "name": "Bleach Lost Agent Arc",
       "file": "characters/bleach-lost-agent-arc.characters.json",
       "description": "83 characters with combat sheets filled in. No portraits or lore.",
-      "size": 178973
+      "size": 186702
     },
     {
       "type": "characters",
       "name": "Fire Emblem Three Houses Academy",
       "file": "characters/fire-emblem-three-houses-academy.characters.json",
       "description": "49 characters with combat sheets filled in. No portraits or lore.",
-      "size": 106892
+      "size": 111127
     },
     {
       "type": "characters",
       "name": "Fire Emblem Three Houses War",
       "file": "characters/fire-emblem-three-houses-war.characters.json",
       "description": "49 characters with combat sheets filled in. No portraits or lore.",
-      "size": 107762
+      "size": 111997
     },
     {
       "type": "characters",
@@ -231,14 +231,14 @@
       "name": "Activity sounds",
       "file": "sounds/activities/map.json",
       "description": "88 sounds (8 loops), with a map for the Sound module. Optional.",
-      "size": 1877136
+      "size": 1877131
     },
     {
       "type": "sounds",
       "name": "Common sounds",
       "file": "sounds/common/map.json",
       "description": "99 sounds (20 loops), with a map for the Sound module. Optional.",
-      "size": 10068687
+      "size": 10067731
     },
     {
       "type": "sounds",
@@ -1250,7 +1250,7 @@
       "name": "Selfie Character Sheet Qwen21 Fast",
       "file": "workflows/selfie-character-sheet-qwen21-fast.workflow.json",
       "description": "A ComfyUI workflow for the Phone. Import saves it in your profile's workflows folder (user/workflows).",
-      "size": 28923
+      "size": 28500
     },
     {
       "type": "workflow",

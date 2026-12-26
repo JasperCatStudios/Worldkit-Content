@@ -14,6 +14,7 @@ Worldkit-Content/
   lorebooks/     a SillyTavern lorebook for the sample world
   characters/    character packs, each with combat sheets filled in
   items/         item databases for the Inventory tab (items and presets); import from the Content Kit under Item databases
+  calendars/     holidays of a world for the calendar: download one, then Scene menu, Calendar, Birthdays and events, Import a file
   regex/         SillyTavern regex scripts that dress the bond, vitals and inventory blocks under replies, plus three looks (parchment, persona, tactical)
   sprites/       battle figures and effects: one folder is one pack to choose
     battle-effects/  every element, weapon hits, healing and guarding for the battle map (any world)
