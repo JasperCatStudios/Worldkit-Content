@@ -175,11 +175,6 @@
      "y": 42
     },
     {
-     "name": "Karakura Town Centre",
-     "x": 38,
-     "y": 44
-    },
-    {
      "name": "Karakura Hospital",
      "x": 76,
      "y": 39
@@ -213,6 +208,81 @@
      "name": "Vizard Warehouse",
      "x": 32,
      "y": 76
+    },
+    {
+     "name": "Karakura High Classroom",
+     "x": 74.5,
+     "y": 21
+    },
+    {
+     "name": "Karakura High Hallway",
+     "x": 82,
+     "y": 20.5
+    },
+    {
+     "name": "Karakura High Rooftop",
+     "x": 77.5,
+     "y": 17.5
+    },
+    {
+     "name": "Karakura High Gym",
+     "x": 84.5,
+     "y": 26
+    },
+    {
+     "name": "Karakura High Library",
+     "x": 70,
+     "y": 24.5
+    },
+    {
+     "name": "Karakura High Nurse's Office",
+     "x": 72,
+     "y": 27.5
+    },
+    {
+     "name": "Karakura High Cafeteria",
+     "x": 87.5,
+     "y": 22
+    },
+    {
+     "name": "Karakura High Pool",
+     "x": 82.5,
+     "y": 30.5
+    },
+    {
+     "name": "Ramen Shop",
+     "x": 42,
+     "y": 51
+    },
+    {
+     "name": "Movie Theater",
+     "x": 33.5,
+     "y": 48.5
+    },
+    {
+     "name": "Movie Theater Lobby",
+     "x": 31,
+     "y": 46
+    },
+    {
+     "name": "Shopping Street",
+     "x": 44,
+     "y": 46
+    },
+    {
+     "name": "Arcade",
+     "x": 36,
+     "y": 52
+    },
+    {
+     "name": "Convenience Store",
+     "x": 47,
+     "y": 54
+    },
+    {
+     "name": "Karakura Station",
+     "x": 28,
+     "y": 42
     }
    ]
   },
@@ -225,16 +295,6 @@
      "name": "Royal Palace",
      "x": 55.5,
      "y": 36
-    },
-    {
-     "name": "Mitras",
-     "x": 44,
-     "y": 41
-    },
-    {
-     "name": "Ehrmich District",
-     "x": 50,
-     "y": 50
     },
     {
      "name": "Survey Corps Headquarters",
@@ -255,11 +315,6 @@
      "name": "Ragako Village",
      "x": 54,
      "y": 57
-    },
-    {
-     "name": "Trost District",
-     "x": 50,
-     "y": 65
     },
     {
      "name": "Forest of Giant Trees",
@@ -287,14 +342,74 @@
      "y": 38
     },
     {
-     "name": "Shiganshina District",
-     "x": 50,
-     "y": 91
-    },
-    {
      "name": "Harbour",
      "x": 85,
      "y": 15
+    },
+    {
+     "name": "Trost Gate Square",
+     "x": 50,
+     "y": 69
+    },
+    {
+     "name": "Trost Street",
+     "x": 44,
+     "y": 66.5
+    },
+    {
+     "name": "Trost Supply Depot",
+     "x": 56,
+     "y": 66.5
+    },
+    {
+     "name": "Trost Tavern",
+     "x": 47,
+     "y": 63.5
+    },
+    {
+     "name": "Ehrmich Market",
+     "x": 47,
+     "y": 51.5
+    },
+    {
+     "name": "Ehrmich Inn",
+     "x": 54,
+     "y": 51.5
+    },
+    {
+     "name": "Mitras Noble Street",
+     "x": 43,
+     "y": 38
+    },
+    {
+     "name": "Military Police Headquarters",
+     "x": 49,
+     "y": 42
+    },
+    {
+     "name": "Underground City",
+     "x": 39,
+     "y": 42.5
+    },
+    {
+     "name": "Shiganshina Gate Square",
+     "x": 50,
+     "y": 95
+    },
+    {
+     "name": "Jaeger House",
+     "x": 41,
+     "y": 88.5
+    },
+    {
+     "name": "Jaeger Basement",
+     "x": 41,
+     "y": 92.5
+    },
+    {
+     "name": "Shiganshina Canal",
+     "x": 57,
+     "y": 91
     }
    ]
   },
@@ -309,11 +424,6 @@
      "y": 27
     },
     {
-     "name": "Noble Realm",
-     "x": 48,
-     "y": 39
-    },
-    {
      "name": "Magic Knights Headquarters",
      "x": 60,
      "y": 36
@@ -322,11 +432,6 @@
      "name": "Royal Capital Arena",
      "x": 39.5,
      "y": 48
-    },
-    {
-     "name": "Castle Town Kikka",
-     "x": 44,
-     "y": 62
     },
     {
      "name": "Black Market",
@@ -422,6 +527,46 @@
      "name": "Heart Kingdom",
      "x": 92,
      "y": 43
+    },
+    {
+     "name": "Kikka Market Street",
+     "x": 41,
+     "y": 60
+    },
+    {
+     "name": "Kikka Tavern",
+     "x": 48,
+     "y": 64
+    },
+    {
+     "name": "Kikka Magic Shop",
+     "x": 38,
+     "y": 63.5
+    },
+    {
+     "name": "Kikka Fountain Square",
+     "x": 44,
+     "y": 66
+    },
+    {
+     "name": "Grimoire Tower",
+     "x": 25,
+     "y": 88
+    },
+    {
+     "name": "House Silva Hall",
+     "x": 53.5,
+     "y": 40
+    },
+    {
+     "name": "Noble Garden",
+     "x": 45,
+     "y": 41.5
+    },
+    {
+     "name": "Diamond Laboratory",
+     "x": 86,
+     "y": 21
     }
    ]
   }

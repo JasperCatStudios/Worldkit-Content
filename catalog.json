@@ -231,14 +231,14 @@
       "name": "Activity sounds",
       "file": "sounds/activities/map.json",
       "description": "88 sounds (8 loops), with a map for the Sound module. Optional.",
-      "size": 1877131
+      "size": 1877136
     },
     {
       "type": "sounds",
       "name": "Common sounds",
       "file": "sounds/common/map.json",
       "description": "99 sounds (20 loops), with a map for the Sound module. Optional.",
-      "size": 10067731
+      "size": 10068687
     },
     {
       "type": "sounds",
@@ -1250,7 +1250,7 @@
       "name": "Selfie Character Sheet Qwen21 Fast",
       "file": "workflows/selfie-character-sheet-qwen21-fast.workflow.json",
       "description": "A ComfyUI workflow for the Phone. Import saves it in your profile's workflows folder (user/workflows).",
-      "size": 28500
+      "size": 28923
     },
     {
       "type": "workflow",
@@ -1273,6 +1273,27 @@
       "guide": "tools/expression-animator/README.md",
       "description": "Makes a character's expression pictures breathe, blink and talk. It makes moving portraits for Tea Time and Share a Meal, and animated sprites for SillyTavern's expressions. Runs on a computer with Python, not on a phone.",
       "size": 95410
+    },
+    {
+      "type": "explore",
+      "name": "Attack On Titan: Paradis",
+      "file": "explore/attack-on-titan/explore.json",
+      "description": "24 places seen from above to walk around in.",
+      "size": 3533760
+    },
+    {
+      "type": "explore",
+      "name": "Black Clover: Clover Kingdom",
+      "file": "explore/black-clover/explore.json",
+      "description": "30 places seen from above to walk around in.",
+      "size": 4781629
+    },
+    {
+      "type": "explore",
+      "name": "Bleach: Karakura Town",
+      "file": "explore/bleach/explore.json",
+      "description": "26 places seen from above to walk around in.",
+      "size": 3050139
     },
     {
       "type": "explore",

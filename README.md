@@ -25,6 +25,9 @@ Worldkit-Content/
   explore/       places seen from above to walk around in: one folder is one pack
   world-maps/    one overview picture of a whole world, with pins for its places (Explore, World)
     fire-emblem/     Garreg Mach: 39 places
+    bleach/          Karakura Town: 26 places
+    attack-on-titan/ Paradis: 24 places
+    black-clover/    the Clover Kingdom and its neighbours: 30 places
   loras/         (planned) picture styles: small .lora.json files with a link, because the files are too big for git
   animation/     (planned) movement data for making battle figures
   sounds/        sound packs: one folder with a map.json is one pack
