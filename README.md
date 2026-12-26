@@ -25,7 +25,7 @@ Worldkit-Content/
   explore/       places seen from above to walk around in: one folder is one pack
   world-maps/    one overview picture of a whole world, with pins for its places (Explore, World)
     fire-emblem/     Garreg Mach: 39 places
-    bleach/          Karakura Town: 26 places
+    bleach/          Karakura Town, Soul Society and Hueco Mundo: 46 places
     attack-on-titan/ Paradis: 24 places
     black-clover/    the Clover Kingdom and its neighbours: 30 places
   loras/         (planned) picture styles: small .lora.json files with a link, because the files are too big for git
@@ -159,7 +159,7 @@ Then run `node tools/build-catalog.mjs` and commit everything, `packs.json` incl
 
 ## World maps
 
-`world-maps/` holds one overview picture per world, kept apart from `explore/` so a pack does not read it as a place: `fire-emblem-mountain-monastery-academy.webp` (Garreg Mach from above), `bleach-karakura-town.webp` (Karakura Town), `attack-on-titan-three-walls.webp` (the land inside the three walls) and `black-clover-kingdom.webp` (the Clover Kingdom and its neighbours); the last three have no room maps yet. `world-maps.json` says which rules each is for (`type`: `fe`, `bleach`, `bc` or `aot`) and where its places are: `pins` with a `name` and `x` and `y` in per cent. A pin finds the place of the same name; one without a room map works too.
+`world-maps/` holds one overview picture per world, kept apart from `explore/` so a pack does not read it as a place: `fire-emblem-mountain-monastery-academy.webp` (Garreg Mach from above), `bleach-karakura-town.webp` (Karakura Town), `attack-on-titan-three-walls.webp` (the land inside the three walls) and `black-clover-kingdom.webp` (the Clover Kingdom and its neighbours). `bleach-three-worlds.webp` shows Karakura Town, Soul Society and Hueco Mundo together, and is the one a Bleach world gets first. `world-maps.json` says which rules each is for (`type`: `fe`, `bleach`, `bc` or `aot`) and where its places are: `pins` with a `name` and `x` and `y` in per cent. A pin finds the place of the same name; one without a room map works too.
 
 ## Explore maps
 

@@ -1290,10 +1290,10 @@
     },
     {
       "type": "explore",
-      "name": "Bleach: Karakura Town",
+      "name": "Bleach: Karakura Town, Soul Society and Hueco Mundo",
       "file": "explore/bleach/explore.json",
-      "description": "26 places seen from above to walk around in.",
-      "size": 3050139
+      "description": "46 places seen from above to walk around in.",
+      "size": 5687508
     },
     {
       "type": "explore",

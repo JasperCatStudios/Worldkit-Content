@@ -150,6 +150,258 @@
    ]
   },
   {
+   "name": "Karakura Town, Soul Society and Hueco Mundo",
+   "type": "bleach",
+   "picture": "bleach-three-worlds.webp",
+   "pins": [
+    {
+     "name": "Captains' Meeting Hall",
+     "x": 84,
+     "y": 37
+    },
+    {
+     "name": "Seireitei Street",
+     "x": 84,
+     "y": 44
+    },
+    {
+     "name": "Squad 4 Infirmary",
+     "x": 75,
+     "y": 38
+    },
+    {
+     "name": "Squad 11 Training Grounds",
+     "x": 95,
+     "y": 38
+    },
+    {
+     "name": "Squad 12 Laboratory",
+     "x": 72,
+     "y": 30
+    },
+    {
+     "name": "Squad 13 Barracks",
+     "x": 96.5,
+     "y": 30
+    },
+    {
+     "name": "Squad 7 Courtyard",
+     "x": 91,
+     "y": 43
+    },
+    {
+     "name": "Rukongai",
+     "x": 84,
+     "y": 72
+    },
+    {
+     "name": "Sokyoku Hill",
+     "x": 84,
+     "y": 25
+    },
+    {
+     "name": "Gate to Seireitei",
+     "x": 84,
+     "y": 51
+    },
+    {
+     "name": "Soul Society",
+     "x": 93,
+     "y": 85
+    },
+    {
+     "name": "Las Noches Throne Room",
+     "x": 17,
+     "y": 13
+    },
+    {
+     "name": "Las Noches Meeting Hall",
+     "x": 9,
+     "y": 29
+    },
+    {
+     "name": "Las Noches Courtyard",
+     "x": 17,
+     "y": 37
+    },
+    {
+     "name": "Harribel's Palace",
+     "x": 27,
+     "y": 31
+    },
+    {
+     "name": "Starrk's Palace",
+     "x": 23,
+     "y": 22
+    },
+    {
+     "name": "Baraggan's Throne Hall",
+     "x": 17,
+     "y": 26
+    },
+    {
+     "name": "Szayelaporro's Laboratory",
+     "x": 11,
+     "y": 21
+    },
+    {
+     "name": "Tres Cifras Ruins",
+     "x": 5,
+     "y": 43
+    },
+    {
+     "name": "White Desert",
+     "x": 13,
+     "y": 62
+    },
+    {
+     "name": "Forest of Menos",
+     "x": 20,
+     "y": 78
+    },
+    {
+     "name": "Hueco Mundo",
+     "x": 9,
+     "y": 90
+    },
+    {
+     "name": "Bount Mansion",
+     "x": 63,
+     "y": 16
+    },
+    {
+     "name": "Shrine on the Hill",
+     "x": 39,
+     "y": 15
+    },
+    {
+     "name": "Karakura Riverside",
+     "x": 41,
+     "y": 27
+    },
+    {
+     "name": "Karakura High School",
+     "x": 49,
+     "y": 42
+    },
+    {
+     "name": "Karakura High Classroom",
+     "x": 41.5,
+     "y": 35
+    },
+    {
+     "name": "Karakura High Hallway",
+     "x": 45,
+     "y": 33.5
+    },
+    {
+     "name": "Karakura High Library",
+     "x": 48.5,
+     "y": 32.5
+    },
+    {
+     "name": "Karakura High Rooftop",
+     "x": 52,
+     "y": 32.5
+    },
+    {
+     "name": "Karakura High Cafeteria",
+     "x": 55.5,
+     "y": 33.5
+    },
+    {
+     "name": "Karakura High Gym",
+     "x": 58,
+     "y": 38
+    },
+    {
+     "name": "Karakura High Nurse's Office",
+     "x": 42.5,
+     "y": 40
+    },
+    {
+     "name": "Karakura High Pool",
+     "x": 57,
+     "y": 43
+    },
+    {
+     "name": "Kurosaki Clinic",
+     "x": 36.5,
+     "y": 58.5
+    },
+    {
+     "name": "Urahara Shop",
+     "x": 36.5,
+     "y": 66
+    },
+    {
+     "name": "Karakura Hospital",
+     "x": 61,
+     "y": 64
+    },
+    {
+     "name": "Karakura Park",
+     "x": 54,
+     "y": 48.5
+    },
+    {
+     "name": "Karakura Beach",
+     "x": 57,
+     "y": 77
+    },
+    {
+     "name": "Lighthouse",
+     "x": 65.5,
+     "y": 82
+    },
+    {
+     "name": "Harbour",
+     "x": 38,
+     "y": 87
+    },
+    {
+     "name": "Vizard Warehouse",
+     "x": 35,
+     "y": 78
+    },
+    {
+     "name": "Karakura Station",
+     "x": 41,
+     "y": 73
+    },
+    {
+     "name": "Shopping Street",
+     "x": 50.5,
+     "y": 57
+    },
+    {
+     "name": "Arcade",
+     "x": 46,
+     "y": 54
+    },
+    {
+     "name": "Convenience Store",
+     "x": 55,
+     "y": 54
+    },
+    {
+     "name": "Ramen Shop",
+     "x": 46,
+     "y": 50
+    },
+    {
+     "name": "Movie Theater",
+     "x": 65.5,
+     "y": 68
+    },
+    {
+     "name": "Movie Theater Lobby",
+     "x": 62,
+     "y": 71
+    }
+   ]
+  },
+  {
    "name": "Karakura Town",
    "type": "bleach",
    "picture": "bleach-karakura-town.webp",
