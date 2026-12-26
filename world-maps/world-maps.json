@@ -821,6 +821,413 @@
      "y": 21
     }
    ]
+  },
+  {
+   "name": "Fódlan",
+   "type": "fe",
+   "picture": "fire-emblem-fodlan.webp",
+   "pins": [
+    {
+     "name": "Fhirdiad",
+     "x": 49.8,
+     "y": 23.0
+    },
+    {
+     "name": "Enbarr",
+     "x": 42.9,
+     "y": 80.2
+    },
+    {
+     "name": "Derdriu",
+     "x": 66.8,
+     "y": 35.6
+    },
+    {
+     "name": "Garreg Mach Monastery",
+     "x": 50.8,
+     "y": 50.5,
+     "map": "Garreg Mach"
+    },
+    {
+     "name": "Arianrhod",
+     "x": 37.2,
+     "y": 42.6
+    },
+    {
+     "name": "Fort Merceus",
+     "x": 49.7,
+     "y": 72.3
+    },
+    {
+     "name": "Fódlan's Locket",
+     "x": 81.5,
+     "y": 40.1
+    },
+    {
+     "name": "Gronder Field",
+     "x": 58.1,
+     "y": 61.6
+    },
+    {
+     "name": "Ailell",
+     "x": 63.0,
+     "y": 36.1
+    },
+    {
+     "name": "Remire Village",
+     "x": 37.0,
+     "y": 57.6
+    },
+    {
+     "name": "Great Bridge of Myrddin",
+     "x": 64.7,
+     "y": 57.6
+    },
+    {
+     "name": "Tailtean Plains",
+     "x": 48.7,
+     "y": 27.9
+    },
+    {
+     "name": "Conand Tower",
+     "x": 58.8,
+     "y": 29.9
+    },
+    {
+     "name": "Gautier",
+     "x": 59.4,
+     "y": 7.9
+    },
+    {
+     "name": "Fraldarius",
+     "x": 59.7,
+     "y": 18.0
+    },
+    {
+     "name": "Galatea",
+     "x": 56.8,
+     "y": 35.8
+    },
+    {
+     "name": "Charon",
+     "x": 53.2,
+     "y": 41.1
+    },
+    {
+     "name": "Rowe",
+     "x": 32.5,
+     "y": 37.6
+    },
+    {
+     "name": "Gaspard",
+     "x": 36.0,
+     "y": 48.5
+    },
+    {
+     "name": "Duscur",
+     "x": 40.3,
+     "y": 14.9
+    },
+    {
+     "name": "Mateus",
+     "x": 37.7,
+     "y": 27.9
+    },
+    {
+     "name": "Gideon",
+     "x": 42.9,
+     "y": 41.1
+    },
+    {
+     "name": "Edmund",
+     "x": 70.8,
+     "y": 26.7
+    },
+    {
+     "name": "Goneril",
+     "x": 76.3,
+     "y": 47.0
+    },
+    {
+     "name": "Gloucester",
+     "x": 69.2,
+     "y": 43.6
+    },
+    {
+     "name": "Ordelia",
+     "x": 70.1,
+     "y": 52.3
+    },
+    {
+     "name": "Daphnel",
+     "x": 62.3,
+     "y": 40.6
+    },
+    {
+     "name": "Nuvelle",
+     "x": 14.6,
+     "y": 48.8
+    },
+    {
+     "name": "Arundel",
+     "x": 34.4,
+     "y": 52.7
+    },
+    {
+     "name": "Ochs",
+     "x": 23.7,
+     "y": 60.9
+    },
+    {
+     "name": "Hevring",
+     "x": 30.5,
+     "y": 64.9
+    },
+    {
+     "name": "Varley",
+     "x": 49.4,
+     "y": 60.4
+    },
+    {
+     "name": "Bergliez",
+     "x": 53.2,
+     "y": 66.8
+    },
+    {
+     "name": "Aegir",
+     "x": 56.5,
+     "y": 70.0
+    },
+    {
+     "name": "Hrym",
+     "x": 67.5,
+     "y": 64.9
+    },
+    {
+     "name": "Rusalka",
+     "x": 55.8,
+     "y": 79.2
+    },
+    {
+     "name": "Boramas",
+     "x": 53.2,
+     "y": 85.1
+    },
+    {
+     "name": "Almyra",
+     "x": 92.5,
+     "y": 36.8
+    },
+    {
+     "name": "Sreng",
+     "x": 68.2,
+     "y": 6.6
+    },
+    {
+     "name": "Albinea",
+     "x": 7.8,
+     "y": 27.9
+    },
+    {
+     "name": "Brigid",
+     "x": 8.4,
+     "y": 75.2
+    },
+    {
+     "name": "Morfis",
+     "x": 92.9,
+     "y": 90.3
+    }
+   ]
+  },
+  {
+   "name": "The world beyond the walls",
+   "type": "aot",
+   "picture": "attack-on-titan-world.webp",
+   "pins": [
+    {
+     "name": "Liberio",
+     "x": 32,
+     "y": 44
+    },
+    {
+     "name": "Marley",
+     "x": 21,
+     "y": 47.5
+    },
+    {
+     "name": "Fort Slava",
+     "x": 19,
+     "y": 21.5
+    },
+    {
+     "name": "Fort Salta",
+     "x": 20,
+     "y": 82
+    },
+    {
+     "name": "Mid-East Allied Forces",
+     "x": 29.5,
+     "y": 30
+    },
+    {
+     "name": "Hizuru",
+     "x": 86,
+     "y": 18
+    },
+    {
+     "name": "Mitras",
+     "x": 74,
+     "y": 62
+    },
+    {
+     "name": "Trost District",
+     "x": 74.2,
+     "y": 76.5
+    },
+    {
+     "name": "Shiganshina District",
+     "x": 74.2,
+     "y": 84.5
+    },
+    {
+     "name": "Harbour",
+     "x": 73.5,
+     "y": 92
+    },
+    {
+     "name": "Paradis Island",
+     "x": 61,
+     "y": 50,
+     "map": "Paradis"
+    }
+   ]
+  },
+  {
+   "name": "Brindlemoor",
+   "type": "",
+   "picture": "brindlemoor.webp",
+   "pins": [
+    {
+     "name": "Fen Watch House",
+     "x": 9.7,
+     "y": 70
+    },
+    {
+     "name": "Apothecaries' Hall",
+     "x": 87,
+     "y": 51
+    },
+    {
+     "name": "Eel Market",
+     "x": 74,
+     "y": 65
+    },
+    {
+     "name": "Ferry Landing",
+     "x": 60,
+     "y": 77
+    },
+    {
+     "name": "Herb Gardens",
+     "x": 52.5,
+     "y": 57
+    },
+    {
+     "name": "Graveyard Hill",
+     "x": 78,
+     "y": 11
+    },
+    {
+     "name": "Hut in the Fen",
+     "x": 8.5,
+     "y": 19
+    },
+    {
+     "name": "Stilt House",
+     "x": 56.5,
+     "y": 20
+    },
+    {
+     "name": "Town Lanes",
+     "x": 67,
+     "y": 38
+    },
+    {
+     "name": "Boardwalk",
+     "x": 32,
+     "y": 24
+    }
+   ],
+   "worlds": [
+    "Brindlemoor"
+   ]
+  },
+  {
+   "name": "Lantern Coast",
+   "type": "",
+   "picture": "lantern-coast.webp",
+   "pins": [
+    {
+     "name": "Lantern Guard House",
+     "x": 24,
+     "y": 41
+    },
+    {
+     "name": "Great Lantern",
+     "x": 55,
+     "y": 26
+    },
+    {
+     "name": "Market Stair",
+     "x": 57,
+     "y": 48
+    },
+    {
+     "name": "Dockside Tavern",
+     "x": 75.5,
+     "y": 57
+    },
+    {
+     "name": "Smugglers' Cave",
+     "x": 89.5,
+     "y": 39
+    },
+    {
+     "name": "Duel Ring",
+     "x": 44,
+     "y": 78
+    },
+    {
+     "name": "Gathering Dock",
+     "x": 23.5,
+     "y": 68
+    },
+    {
+     "name": "Crooked Stairs",
+     "x": 76,
+     "y": 32
+    },
+    {
+     "name": "The Bay",
+     "x": 29.5,
+     "y": 20
+    },
+    {
+     "name": "Old Town",
+     "x": 12,
+     "y": 84
+    },
+    {
+     "name": "Far Pier",
+     "x": 10.5,
+     "y": 28
+    }
+   ],
+   "worlds": [
+    "Lantern Coast",
+    "Lantern Coast Skirmishes"
+   ]
   }
  ]
 }
